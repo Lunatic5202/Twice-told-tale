@@ -5,7 +5,7 @@
 label prologue_0_1:
 
     scene bg annex_night with scene_fade
-    $ show_title("PROLOGUE \u00b7 MARGINALIA\n\nSCENE 0.1 \u00b7 The Archive Annex \u00b7 Midnight")
+    $ show_title(_("PROLOGUE \u00b7 MARGINALIA\n\nSCENE 0.1 \u00b7 The Archive Annex \u00b7 Midnight"))
 
     ## The title theme is already playing from the menu; only start it if the
     ## music channel is silent (e.g. the player muted and restored, or loaded in).
@@ -84,7 +84,7 @@ label prologue_0_1:
     # MC (name entry): the player types a name here. The Echo ignores it for
     # the rest of the prologue.
     python:
-        _entered = renpy.input("{i}What is your name?{/i}", default="", length=24, exclude="{}[]").strip()
+        _entered = renpy.input(_("{i}What is your name?{/i}"), default="", length=24, exclude="{}[]").strip()
         if _entered:
             mc_name = _entered
     echo "Quill, then." 
@@ -123,7 +123,7 @@ label prologue_0_1:
 label prologue_0_2:
 
     scene bg annex_predawn with scene_fade
-    $ show_title("SCENE 0.2 \u00b7 The Archive Annex \u00b7 Before Dawn")
+    $ show_title(_("SCENE 0.2 \u00b7 The Archive Annex \u00b7 Before Dawn"))
 
     play music audio.marginalia_dawn fadein 2.0
     show echo cold at at_left with soft_dissolve

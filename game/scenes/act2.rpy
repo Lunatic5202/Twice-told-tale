@@ -6,8 +6,8 @@ label act2_2_1:
     scene bg corridor_mist
     with act_wipe
     $ set_page(21, 9)
-    $ show_act("II", "The Warm Table")
-    $ show_title("DAY 9 · SCENE 2.1\nThe Margin Door")
+    $ show_act("II", _("The Warm Table"))
+    $ show_title(_("DAY 9 · SCENE 2.1\nThe Margin Door"))
     play music audio.page_walk fadein 2.0  # “Page-Walk”: a harp, glass chimes, very far away.
     nahida "(voice only, from the other side) You can look. You cannot change what happened."
     mc "And if we try?"
@@ -32,7 +32,7 @@ label act2_2_1:
 
 label act2_2_2:
     # SCENE 2.2 · The Sleeping Room
-    $ show_title("SCENE 2.2\nThe Sleeping Room")
+    $ show_title(_("SCENE 2.2\nThe Sleeping Room"))
     scene bg tatami_room
     with slide_left
     $ show_cg_achievement("sleeping_puppet")
@@ -113,7 +113,7 @@ label act2_2_2:
 label act2_2_3:
     # DAY 10 · SCENE 2.3 · The Threshold
     $ set_page(20, 10)
-    $ show_title("DAY 10 · SCENE 2.3\nThe Threshold")
+    $ show_title(_("DAY 10 · SCENE 2.3\nThe Threshold"))
     scene bg veranda
     with scene_fade
     play music audio.what_he_kept fadein 2.0  # “What He Kept”: low strings.
@@ -131,7 +131,7 @@ label act2_2_3:
 label act2_2_4:
     # DAY 11 · SCENE 2.4 · The Archive Annex · Night
     $ set_page(19, 11)
-    $ show_title("DAY 11 · SCENE 2.4\nThe Archive Annex · Night")
+    $ show_title(_("DAY 11 · SCENE 2.4\nThe Archive Annex · Night"))
     scene bg annex_night
     with scene_fade
     play music audio.three_hundred_and_eleven fadein 2.0  # “Three Hundred and Eleven”: a music box, played badly on purpose.
@@ -171,7 +171,7 @@ label act2_2_4:
     # A quiet return to the present before the next memory.
     scene bg annex_night
     with scene_fade
-    $ show_title("INTERLUDE · What the Memory Leaves Behind")
+    $ show_title(_("INTERLUDE · What the Memory Leaves Behind"))
     play music audio.the_table fadein 1.5
 
     n "When the page releases you, the room seems too ordinary to be trusted. A lamp. A table. Rain tapping the high windows. The Echo has both hands around his cup, though the tea has gone cold."
@@ -236,7 +236,7 @@ label act2_2_4:
 label act2_2_5:
     # DAY 13 · SCENE 2.5 · The Margin Door, Second Page
     $ set_page(17, 13)
-    $ show_title("DAY 13 · SCENE 2.5\nThe Margin Door, Second Page")
+    $ show_title(_("DAY 13 · SCENE 2.5\nThe Margin Door, Second Page"))
     scene bg cinders_path
     with door_blinds
     play music audio.tatarasuna fadein 2.0  # “Tatarasuna”: low taiko pulse, a hammer keeping time.
@@ -251,7 +251,7 @@ label act2_2_5:
 
 label act2_2_6:
     # SCENE 2.6 · The Forge
-    $ show_title("SCENE 2.6\nThe Forge")
+    $ show_title(_("SCENE 2.6\nThe Forge"))
     # A man with a tied-back topknot and a worn yoriki’s coat leads a barefoot puppet into the yard. A red feather is stitched into his collar.
     katsuragi "Found him wandering by the shore. No name, no people. Poor thing doesn’t even know where he’s from."
     # His smile stays in place until the workers turn away.
@@ -282,7 +282,7 @@ label act2_2_6:
 
 label act2_2_7:
     # SCENE 2.7 · The Night of the Blade
-    $ show_title("SCENE 2.7\nThe Night of the Blade")
+    $ show_title(_("SCENE 2.7\nThe Night of the Blade"))
     scene bg furnace_yard_night
     with scene_fade
     play music audio.sword_dance fadein 2.0  # “Sword Dance”: shamisen and drum, joyous and a little reckless.
@@ -315,7 +315,7 @@ label act2_2_7:
 
 label act2_2_8:
     # SCENE 2.8 · A Visitor with a Kind Face
-    $ show_title("SCENE 2.8\nA Visitor with a Kind Face")
+    $ show_title(_("SCENE 2.8\nA Visitor with a Kind Face"))
     scene bg furnace_morning
     with scene_fade
     play music audio.escher fadein 2.0  # “Escher”: a clean, polite piano motif with something wrong underneath.
@@ -333,7 +333,7 @@ label act2_2_8:
 label act2_2_9:
     # DAY 14 · SCENE 2.9 · The Plague of Tatarasuna
     $ set_page(16, 14)
-    $ show_title("DAY 14 · SCENE 2.9\nThe Plague of Tatarasuna")
+    $ show_title(_("DAY 14 · SCENE 2.9\nThe Plague of Tatarasuna"))
     scene bg sickward
     with scene_fade
     play music audio.smoke fadein 2.0  # “Smoke”: a single bowed string, distorted.
@@ -360,7 +360,7 @@ label act2_2_9:
 label act2_2_10:
     # DAY 15 · SCENE 2.10 · The Page as He Remembers It
     $ set_page(15, 15)
-    $ show_title("DAY 15 · SCENE 2.10\nThe Page as He Remembers It")
+    $ show_title(_("DAY 15 · SCENE 2.10\nThe Page as He Remembers It"))
     scene bg furnace_yard_warped
     with soft_wipe
     play music audio.what_i_remember fadein 2.0  # “What I Remember”: the Escher motif, played slowly and wrongly.
@@ -385,7 +385,7 @@ label act2_2_10:
 label act2_2_11:
     # DAY 16 · SCENE 2.11 · The Truth Page
     $ set_page(14, 16)
-    $ show_title("DAY 16 · SCENE 2.11\nThe Truth Page")
+    $ show_title(_("DAY 16 · SCENE 2.11\nThe Truth Page"))
     # The red fades. The ink on the page turns white, then silver. The warping stops. Everything is suddenly, painfully clear.
     play music audio.what_was_written fadein 2.0  # “What Was Written”: solo cello, bare.
     scene bg furnace_room
@@ -447,7 +447,7 @@ label act2_2_11:
 label act2_2_12:
     # DAY 17 · SCENE 2.12 · The Archive Annex · Dawn
     $ set_page(13, 17)
-    $ show_title("DAY 17 · SCENE 2.12\nThe Archive Annex · Dawn")
+    $ show_title(_("DAY 17 · SCENE 2.12\nThe Archive Annex · Dawn"))
     scene bg annex_dawn
     with scene_fade
     play music audio.quiet fadein 2.0  # “Quiet”: almost silence, a faint wind.
@@ -482,7 +482,7 @@ label act2_2_12:
 label act2_2_13:
     # DAY 18 · SCENE 2.13 · The Margin Door, Third Page
     $ set_page(12, 18)
-    $ show_title("DAY 18 · SCENE 2.13\nThe Margin Door, Third Page")
+    $ show_title(_("DAY 18 · SCENE 2.13\nThe Margin Door, Third Page"))
     scene bg corridor_mist_snow
     with door_blinds
     play music audio.the_boy fadein 2.0  # “The Boy”: a lullaby on a thin flute, almost too slow to follow.
@@ -496,7 +496,7 @@ label act2_2_13:
 label act2_2_14:
     # DAY 19 · SCENE 2.14 · A House at the Edge of Tatarasuna
     $ set_page(11, 19)
-    $ show_title("DAY 19 · SCENE 2.14\nA House at the Edge of Tatarasuna")
+    $ show_title(_("DAY 19 · SCENE 2.14\nA House at the Edge of Tatarasuna"))
     scene bg small_house
     with scene_fade
     # A boy of about eight sits propped against pillows, wrapped in a blanket twice his size. A barefoot puppet is trying, and failing, to cook rice.
@@ -530,7 +530,7 @@ label act2_2_14:
 label act2_2_15:
     # DAY 20 · SCENE 2.15 · The Long Winter
     $ set_page(10, 20)
-    $ show_title("DAY 20 · SCENE 2.15\nThe Long Winter")
+    $ show_title(_("DAY 20 · SCENE 2.15\nThe Long Winter"))
     scene bg montage
     with scene_fade
     play music audio.six_days fadein 2.0  # “Six Days”: the lullaby, now with a heartbeat under it, getting faster.
@@ -573,7 +573,7 @@ label act2_2_15:
 
 label act2_2_16:
     # SCENE 2.16 · The Promise
-    $ show_title("SCENE 2.16\nThe Promise")
+    $ show_title(_("SCENE 2.16\nThe Promise"))
     scene bg house_dawn
     with scene_fade
     play music audio.a_smaller_promise fadein 2.0  # “A Smaller Promise”: solo flute, one clear line.
@@ -618,7 +618,7 @@ label act2_2_16:
 label act2_2_17:
     # DAY 21 · SCENE 2.17 · The Archive Annex · Night
     $ set_page(9, 21)
-    $ show_title("DAY 21 · SCENE 2.17\nThe Archive Annex · Night")
+    $ show_title(_("DAY 21 · SCENE 2.17\nThe Archive Annex · Night"))
     scene bg annex_night
     with scene_fade
     play music audio.warm_table fadein 2.0  # “Warm Table”: the cello from the dining scene, brighter now.

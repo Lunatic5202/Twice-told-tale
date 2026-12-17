@@ -6,8 +6,8 @@ label act3_3_1:
     scene bg akademiya_dawn
     with act_wipe
     $ set_page(8, 22)
-    $ show_act("III", "The Second Box")
-    $ show_title("DAY 22 · SCENE 3.1\nSumeru City, the Akademiya Steps · Morning")
+    $ show_act("III", _("The Second Box"))
+    $ show_title(_("DAY 22 · SCENE 3.1\nSumeru City, the Akademiya Steps · Morning"))
     play music audio.clean_instruments fadein 2.0  # “Clean Instruments”: sterile piano, a metronome underneath.
     # The Wanderer is walking half a step ahead of you. The Echo is a shade at your shoulder, visible only as a tint in the air where he stands.
     wanderer "Stay between us. And don’t talk to anyone in a white coat."
@@ -70,7 +70,7 @@ label act3_3_1:
 
 label act3_3_2:
     # SCENE 3.2 · The Annex · Afternoon
-    $ show_title("SCENE 3.2\nThe Annex · Afternoon")
+    $ show_title(_("SCENE 3.2\nThe Annex · Afternoon"))
     scene bg annex_day
     with scene_fade
     tighnari "It’s a trap. The cleanest, most transparent trap in Sumeru. Do not go."
@@ -122,7 +122,7 @@ label act3_3_2:
 label act3_3_2b:
     # DAY 23 · SCENE 3.2B · The Annex · Late Afternoon
     $ set_page(7, 23)
-    $ show_title("DAY 23 · SCENE 3.2B\nThe Archive Annex · Late Afternoon")
+    $ show_title(_("DAY 23 · SCENE 3.2B\nThe Archive Annex · Late Afternoon"))
     scene bg annex_day
     with soft_dissolve
     stop music fadeout 1.0
@@ -173,7 +173,7 @@ label act3_3_2b:
 label act3_3_3:
     # DAY 24 · SCENE 3.3 · The Hall of Science · Night
     $ set_page(6, 24)
-    $ show_title("DAY 24 · SCENE 3.3\nThe Hall of Science · Night")
+    $ show_title(_("DAY 24 · SCENE 3.3\nThe Hall of Science · Night"))
     scene bg lab_white
     with squares_wipe
     show dottore pleasant at at_center
@@ -250,7 +250,7 @@ label act3_3_3:
 
 label act3_3_4:
     # SCENE 3.4 · The Locked Room
-    $ show_title("SCENE 3.4\nThe Locked Room")
+    $ show_title(_("SCENE 3.4\nThe Locked Room"))
     play sound audio.sfx_glass  # Glass, rotating. A hiss. A door sealing.
     scene bg lab_glasscube
     with scene_fade
@@ -321,7 +321,7 @@ label act3_3_4:
 
 label act3_3_5:
     # SCENE 3.5 · The Echo Breaks the Glass
-    $ show_title("SCENE 3.5\nThe Echo Breaks the Glass")
+    $ show_title(_("SCENE 3.5\nThe Echo Breaks the Glass"))
     scene bg lab_flicker
     with scene_fade
     echo "I can’t do this alone."
@@ -356,7 +356,7 @@ label act3_3_5:
 label act3_3_6:
     # DAY 25 · SCENE 3.6 · The Annex · Dawn
     $ set_page(5, 25)
-    $ show_title("DAY 25 · SCENE 3.6\nThe Annex · Dawn")
+    $ show_title(_("DAY 25 · SCENE 3.6\nThe Annex · Dawn"))
     scene bg annex_dawn
     with scene_fade
     play music audio.what_we_can_t_take_back fadein 2.0  # “What We Can’t Take Back”: a single low cello.
@@ -407,7 +407,7 @@ label act3_3_6:
 label act3_3_6b:
     # DAY 26 · SCENE 3.6B · The Akademiya Rooftop · Dusk
     $ set_page(4, 26)
-    $ show_title("DAY 26 · SCENE 3.6B\nThe Akademiya Rooftop · Dusk")
+    $ show_title(_("DAY 26 · SCENE 3.6B\nThe Akademiya Rooftop · Dusk"))
     scene bg rooftop_night
     with scene_fade
     play music audio.three_pages fadein 2.0
@@ -468,7 +468,7 @@ label act3_3_6b:
 label act3_3_7:
     # DAY 27 · SCENE 3.7 · The Rooftop of the Annex · Evening
     $ set_page(3, 27)
-    $ show_title("DAY 27 · SCENE 3.7\nThe Rooftop of the Annex · Evening")
+    $ show_title(_("DAY 27 · SCENE 3.7\nThe Rooftop of the Annex · Evening"))
     scene bg rooftop_night
     with scene_fade
     play music audio.three_pages fadein 2.0  # “Three Pages”: piano, spare, patient.

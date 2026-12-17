@@ -239,11 +239,11 @@ screen choice(items):
                     if persistent.reduce_motion:
                         textbutton i.caption:
                             action i.action
-                            text_size (26 if len(i.caption) <= 25 else 20 if len(i.caption) <= 35 else 18 if len(i.caption) <= 45 else 16 if len(i.caption) <= 60 else 14)
+                            text_size choice_text_size(i.caption)
                     else:
                         textbutton i.caption:
                             action i.action
-                            text_size (26 if len(i.caption) <= 25 else 20 if len(i.caption) <= 35 else 18 if len(i.caption) <= 45 else 16 if len(i.caption) <= 60 else 14)
+                            text_size choice_text_size(i.caption)
                             at choice_in(idx * 0.06), focus_lift
 
 
@@ -538,7 +538,7 @@ screen main_menu():
                 xalign 1.0
                 at rise_in(0.4, 0, 0.8)
 
-            text "Thirty days. Thirty pages.":
+            text _("Thirty days. Thirty pages."):
                 style "main_menu_tagline"
                 xalign 1.0
                 at rise_in(0.5, 8, 0.7)
@@ -955,6 +955,8 @@ screen preferences():
                         label _("Display")
                         textbutton _("Window") action Preference("display", "window")
                         textbutton _("Fullscreen") action Preference("display", "fullscreen")
+
+                use language_picker
 
                 vbox:
                     style_prefix "check"

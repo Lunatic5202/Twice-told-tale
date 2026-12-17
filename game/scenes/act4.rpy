@@ -6,8 +6,8 @@ label act4_4_1:
     scene bg annex_evening
     with act_wipe
     $ set_page(2, 28)
-    $ show_act("IV", "The Doctor's Hour")
-    $ show_title("DAY 28 · SCENE 4.1\nThe Archive Annex · Evening")
+    $ show_act("IV", _("The Doctor's Hour"))
+    $ show_title(_("DAY 28 · SCENE 4.1\nThe Archive Annex · Evening"))
     play music audio.what_i_never_said fadein 2.0  # “What I Never Said”: solo piano, slow, one hand.
     if pen >= 3:
         # The Folio's warning is part of the story; no unimplemented stat penalty is implied.
@@ -73,7 +73,7 @@ label act4_4_1:
 label act4_4_2:
     # DAY 29 · SCENE 4.2 · The Roof of the Archive · Night
     $ set_page(1, 29)
-    $ show_title("DAY 29 · SCENE 4.2\nThe Roof of the Archive · Night")
+    $ show_title(_("DAY 29 · SCENE 4.2\nThe Roof of the Archive · Night"))
     scene bg rooftop_night
     with scene_fade
     play music audio.the_last_evening fadein 2.0  # “The Last Evening”: the lullaby from Act 2, now in a major key. It is almost unbearable.
@@ -133,7 +133,7 @@ label act4_4_2:
 label act4_4_3:
     # DAY 30 · SCENE 4.3 · The Archive Door · Dawn
     $ set_page(1, 30)
-    $ show_title("DAY 30 · SCENE 4.3\nThe Archive Door · Dawn")
+    $ show_title(_("DAY 30 · SCENE 4.3\nThe Archive Door · Dawn"))
     scene bg annex_dawn
     with scene_fade
     play music audio.the_old_dawn fadein 2.0  # “The Old Dawn”: strings rising from nothing, a drumbeat, soft, in the distance.
@@ -162,7 +162,7 @@ label act4_4_3:
 
 label act4_4_4:
     # SCENE 4.4 · The Last Page · The Choice
-    $ show_title("SCENE 4.4\nThe Last Page · The Choice")
+    $ show_title(_("SCENE 4.4\nThe Last Page · The Choice"))
     scene bg white_page_street
     with scene_fade
     play music audio.the_old_dawn fadein 2.0

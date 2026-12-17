@@ -6,8 +6,8 @@ label act1_1_1:
 
     scene bg annex_day with act_wipe
     $ set_page(29, 1)
-    $ show_act("I", "Two at the Same Table")
-    $ show_title("DAY 1 \u00b7 SCENE 1.1\nThe Archive Annex \u00b7 Morning")
+    $ show_act("I", _("Two at the Same Table"))
+    $ show_title(_("DAY 1 \u00b7 SCENE 1.1\nThe Archive Annex \u00b7 Morning"))
 
     play music audio.double_trouble fadein 2.0
     show echo sneer at at_left with soft_dissolve
@@ -123,7 +123,7 @@ label act1_1_2:
 
     $ set_page(28, 2)
     scene bg courtyard_day with scene_fade
-    $ show_title("DAY 2 \u00b7 SCENE 1.2\nAkademiya Courtyard \u00b7 Noon")
+    $ show_title(_("DAY 2 \u00b7 SCENE 1.2\nAkademiya Courtyard \u00b7 Noon"))
 
     play music audio.hat_guy fadein 2.0
     show echo amused at at_far_left_crowd with soft_dissolve
@@ -195,7 +195,7 @@ label act1_1_3:
 
     $ set_page(27, 3)
     scene bg dining_evening with scene_fade
-    $ show_title("DAY 3 \u00b7 SCENE 1.3\nThe Dining Hall \u00b7 Evening")
+    $ show_title(_("DAY 3 \u00b7 SCENE 1.3\nThe Dining Hall \u00b7 Evening"))
 
     play music audio.the_table fadein 2.0
 
@@ -274,7 +274,7 @@ label act1_1_4:
 
     $ set_page(26, 4)
     scene bg annex_night with scene_fade
-    $ show_title("DAY 4 \u00b7 SCENE 1.4\nThe Archive Annex \u00b7 Night")
+    $ show_title(_("DAY 4 \u00b7 SCENE 1.4\nThe Archive Annex \u00b7 Night"))
 
     play music audio.mechanical_ears fadein 2.0
 
@@ -327,7 +327,7 @@ label act1_1_5:
 
     $ set_page(25, 5)
     scene bg annex_night with scene_fade
-    $ show_title("DAY 5 \u00b7 SCENE 1.5\nThe Archive Annex \u00b7 Night")
+    $ show_title(_("DAY 5 \u00b7 SCENE 1.5\nThe Archive Annex \u00b7 Night"))
 
     play music audio.what_he_can_t_read fadein 2.0
     show echo cold at at_left with soft_dissolve
@@ -376,7 +376,7 @@ label act1_1_5:
 
 label act1_1_5b:
     # DAY 5 · SCENE 1.5B · The Archive Annex · Later That Night
-    $ show_title("DAY 5 · SCENE 1.5B\nAn Unfinished Inventory")
+    $ show_title(_("DAY 5 · SCENE 1.5B\nAn Unfinished Inventory"))
     scene bg annex_night
     with soft_dissolve
     play music audio.what_he_can_t_read fadein 1.5
@@ -442,7 +442,7 @@ label act1_montage:
 
     $ set_page(24, 6)
     scene bg annex_day with scene_fade
-    $ show_title("DAY 6 \u00b7 MONTAGE\n\u201cThree Small Disasters\u201d")
+    $ show_title(_("DAY 6 \u00b7 MONTAGE\n\u201cThree Small Disasters\u201d"))
 
     play music audio.hat_guy_reprise fadein 2.0
     show echo amused at at_left with soft_dissolve
@@ -462,7 +462,7 @@ label act1_1_6:
 
     $ set_page(23, 7)
     scene bg rooftop_night with scene_fade
-    $ show_title("DAY 7 \u00b7 SCENE 1.6\nThe Akademiya Rooftop \u00b7 Night")
+    $ show_title(_("DAY 7 \u00b7 SCENE 1.6\nThe Akademiya Rooftop \u00b7 Night"))
 
     play music audio.which_of_us fadein 2.0
     show wanderer soft at at_center with soft_dissolve
@@ -516,7 +516,7 @@ label act1_1_7:
 
     $ set_page(22, 8)
     scene bg annex_dawn with scene_fade
-    $ show_title("DAY 8 \u00b7 SCENE 1.7\nThe Archive Annex \u00b7 Dawn")
+    $ show_title(_("DAY 8 \u00b7 SCENE 1.7\nThe Archive Annex \u00b7 Dawn"))
 
     play music audio.the_margin_door fadein 2.0
     show nahida serious at at_center with soft_dissolve

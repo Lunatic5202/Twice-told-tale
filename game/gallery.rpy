@@ -60,68 +60,68 @@ init python:
 init python:
 
     ENDINGS = [
-        dict(id="wanderer", code="A", title="Her Name", tone="Warm",
+        dict(id="wanderer", code="A", title=_("Her Name"), tone=_("Warm"),
              cg="ending_wanderer",
-             line="You wrote the Wanderer's name, and the ink held."),
-        dict(id="scaramouche", code="B", title="The Lamp-Keeper", tone="Bittersweet",
+             line=_("You wrote the Wanderer's name, and the ink held.")),
+        dict(id="scaramouche", code="B", title=_("The Lamp-Keeper"), tone=_("Bittersweet"),
              cg="ending_scaramouche",
-             line="You wrote the Echo's true name, and gave the hat away."),
-        dict(id="true", code="C", title="The Passenger", tone="Golden",
+             line=_("You wrote the Echo's true name, and gave the hat away.")),
+        dict(id="true", code="C", title=_("The Passenger"), tone=_("Golden"),
              cg="ending_true",
-             line="You set the pen down and let them write it together."),
-        dict(id="gnosis_box", code="F", title="The Gnosis Box", tone="Horror",
+             line=_("You set the pen down and let them write it together.")),
+        dict(id="gnosis_box", code="F", title=_("The Gnosis Box"), tone=_("Horror"),
              cg="gnosis_violet",
-             line="You wanted to know what was inside."),
-        dict(id="burned_pages", code="G", title="Burned Pages", tone="Tragedy",
+             line=_("You wanted to know what was inside.")),
+        dict(id="burned_pages", code="G", title=_("Burned Pages"), tone=_("Tragedy"),
              cg="first_page_burn",
-             line="You reached for the door and left them to finish the page."),
-        dict(id="blank_page", code="H", title="Blank Page", tone="Existential",
+             line=_("You reached for the door and left them to finish the page.")),
+        dict(id="blank_page", code="H", title=_("Blank Page"), tone=_("Existential"),
              cg="blank_dot",
-             line="Nothing was written. The page remains."),
-        dict(id="neutral", code="N", title="Margins", tone="Open",
+             line=_("Nothing was written. The page remains.")),
+        dict(id="neutral", code="N", title=_("Margins"), tone=_("Open"),
              cg="folio_page",
-             line="The Echo finished it, in his own hand."),
-        dict(id="archivist", code="1", title="The Archivist's Fee", tone="Cold",
+             line=_("The Echo finished it, in his own hand.")),
+        dict(id="archivist", code="1", title=_("The Archivist's Fee"), tone=_("Cold"),
              cg="folio_black",
-             line="The Doctor kept a very small fee: one page."),
-        dict(id="burn_it_down", code="2", title="Burn It Down", tone="Violent",
+             line=_("The Doctor kept a very small fee: one page.")),
+        dict(id="burn_it_down", code="2", title=_("Burn It Down"), tone=_("Violent"),
              cg="margin_door_shut",
-             line="You pulled the Folio apart. The paper screamed."),
-        dict(id="quiet_page", code="3", title="The Quiet Page", tone="Still",
+             line=_("You pulled the Folio apart. The paper screamed.")),
+        dict(id="quiet_page", code="3", title=_("The Quiet Page"), tone=_("Still"),
              cg="empty_bed",
-             line="The Echo waited at the door. You were not there."),
+             line=_("The Echo waited at the door. You were not there.")),
     ]
 
     CGS = [
-        dict(name="prologue_echo", title="The Echo"),
-        dict(name="prologue_tea", title="The Tea"),
-        dict(name="folio_page", title="The Folio Page"),
-        dict(name="first_page_burn", title="The First Page Burns"),
-        dict(name="nahida_between", title="Nahida Between Them"),
-        dict(name="wanderer_soup", title="Wanderer's Soup"),
-        dict(name="margin_door", title="The Margin Door"),
-        dict(name="gold_feather", title="The Gold Feather"),
-        dict(name="sword_dance", title="The Sword Dance"),
-        dict(name="puppet_furnace", title="The Puppet in the Furnace"),
-        dict(name="sleeping_puppet", title="The Sleeping Puppet"),
-        dict(name="raiden_yae", title="Raiden & Yae"),
-        dict(name="niwa_note", title="Niwa's Note"),
-        dict(name="child_drawing", title="The Child's Drawing"),
-        dict(name="hooked_pinkies", title="Hooked Pinkies"),
-        dict(name="empty_bed", title="The Empty Bed"),
-        dict(name="black_case", title="The Black Case"),
-        dict(name="gnosis_violet", title="The Gnosis, Violet"),
-        dict(name="glass_cell", title="The Glass Cell"),
-        dict(name="two_palms", title="Two Palms"),
-        dict(name="doctor_lane", title="The Doctor's Lane"),
-        dict(name="echo_bowed", title="The Bow"),
-        dict(name="wanderer_echo_on_page", title="Wanderer & Echo, on the Page"),
-        dict(name="ending_wanderer", title="Ending · Her Name"),
-        dict(name="ending_scaramouche", title="Ending · The Lamp-Keeper"),
-        dict(name="ending_true", title="Ending · The Passenger"),
-        dict(name="folio_black", title="The Folio Goes Black"),
-        dict(name="margin_door_shut", title="The Margin Door, Shut"),
-        dict(name="blank_dot", title="The Blank Dot"),
+        dict(name="prologue_echo", title=_("The Echo")),
+        dict(name="prologue_tea", title=_("The Tea")),
+        dict(name="folio_page", title=_("The Folio Page")),
+        dict(name="first_page_burn", title=_("The First Page Burns")),
+        dict(name="nahida_between", title=_("Nahida Between Them")),
+        dict(name="wanderer_soup", title=_("Wanderer's Soup")),
+        dict(name="margin_door", title=_("The Margin Door")),
+        dict(name="gold_feather", title=_("The Gold Feather")),
+        dict(name="sword_dance", title=_("The Sword Dance")),
+        dict(name="puppet_furnace", title=_("The Puppet in the Furnace")),
+        dict(name="sleeping_puppet", title=_("The Sleeping Puppet")),
+        dict(name="raiden_yae", title=_("Raiden & Yae")),
+        dict(name="niwa_note", title=_("Niwa's Note")),
+        dict(name="child_drawing", title=_("The Child's Drawing")),
+        dict(name="hooked_pinkies", title=_("Hooked Pinkies")),
+        dict(name="empty_bed", title=_("The Empty Bed")),
+        dict(name="black_case", title=_("The Black Case")),
+        dict(name="gnosis_violet", title=_("The Gnosis, Violet")),
+        dict(name="glass_cell", title=_("The Glass Cell")),
+        dict(name="two_palms", title=_("Two Palms")),
+        dict(name="doctor_lane", title=_("The Doctor's Lane")),
+        dict(name="echo_bowed", title=_("The Bow")),
+        dict(name="wanderer_echo_on_page", title=_("Wanderer & Echo, on the Page")),
+        dict(name="ending_wanderer", title=_("Ending · Her Name")),
+        dict(name="ending_scaramouche", title=_("Ending · The Lamp-Keeper")),
+        dict(name="ending_true", title=_("Ending · The Passenger")),
+        dict(name="folio_black", title=_("The Folio Goes Black")),
+        dict(name="margin_door_shut", title=_("The Margin Door, Shut")),
+        dict(name="blank_dot", title=_("The Blank Dot")),
     ]
 
     CG_BY_NAME = set(c["name"] for c in CGS)
@@ -183,7 +183,7 @@ screen endings_gallery():
         vbox:
             spacing 18
 
-            text "The Folio keeps every ending you reach. [endings_found()] of [len(ENDINGS)] pages collected."
+            text _("The Folio keeps every ending you reach. [endings_found()] of [len(ENDINGS)] pages collected.")
 
             for e in ENDINGS:
 
@@ -206,14 +206,14 @@ screen endings_gallery():
                         vbox:
                             spacing 4
                             if _seen:
-                                text "%s  ·  %s" % (e["title"], e["tone"]):
+                                text "%s  ·  %s" % (__(e["title"]), __(e["tone"])):
                                     color "#e6dfd0"
                                     size 32
                                 text e["line"]:
                                     color "#a49b8b"
                                     size 24
                             else:
-                                text "· · ·  not yet written":
+                                text _("· · ·  not yet written"):
                                     color "#5a5560"
                                     size 30
 
@@ -231,7 +231,7 @@ screen cg_gallery():
         vbox:
             spacing 16
 
-            text "Illustrations you've seen. [cgs_found()] of [len(CGS)] collected."
+            text _("Illustrations you've seen. [cgs_found()] of [len(CGS)] collected.")
 
             for row in range(0, len(CGS), 3):
 
@@ -279,7 +279,7 @@ screen cg_viewer(name=None):
         yfill True
         action Hide("cg_viewer")
 
-    text "click anywhere to close":
+    text _("click anywhere to close"):
         xalign 0.5
         yalign 0.985
         size 18
@@ -299,7 +299,7 @@ screen music_room():
         vbox:
             spacing 10
 
-            text "The score, as you unlock it. [music_found()] of [len(MUSIC)] tracks."
+            text _("The score, as you unlock it. [music_found()] of [len(MUSIC)] tracks.")
 
             textbutton _("Stop the music"):
                 action Stop("music")
@@ -313,7 +313,7 @@ screen music_room():
                 if _seen:
                     textbutton m["title"] action Play("music", m["path"])
                 else:
-                    text "· · ·  %s" % m["title"]:
+                    text "· · ·  %s" % __(m["title"]):
                         color "#3a3a44"
 
 

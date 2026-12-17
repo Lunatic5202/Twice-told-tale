@@ -35,57 +35,57 @@ init python:
         if stat == "w":
             store.w += amount
             if amount > 0:
-                toast_stat("The Wanderer is willing to hear you out.", "#6fd3c7")
+                toast_stat(_("The Wanderer is willing to hear you out."), "#6fd3c7")
             elif amount < 0:
-                toast_stat("The Wanderer draws back.", "#6fd3c7")
+                toast_stat(_("The Wanderer draws back."), "#6fd3c7")
         elif stat == "b":
             store.b += amount
             if amount > 0:
-                toast_stat("The Echo lets you closer.", "#b06bd6")
+                toast_stat(_("The Echo lets you closer."), "#b06bd6")
             elif amount < 0:
-                toast_stat("The Echo shuts you out.", "#b06bd6")
+                toast_stat(_("The Echo shuts you out."), "#b06bd6")
         elif stat == "m":
             store.m += amount
             if amount > 0:
-                toast_stat("The page settles beneath your hand.", "#8f8f9f")
+                toast_stat(_("The page settles beneath your hand."), "#8f8f9f")
             elif amount < 0:
-                toast_stat("A seam in the page comes loose.", "#8f8f9f")
+                toast_stat(_("A seam in the page comes loose."), "#8f8f9f")
         elif stat == "pen":
             store.pen += amount
-            toast_stat("The page keeps the mark.", "#e0c060")
+            toast_stat(_("The page keeps the mark."), "#e0c060")
         else:
             raise Exception("Unknown stat: %r" % (stat,))
 
     CG_ACHIEVEMENTS = {
-        "folio_page": ("The First Page", "A blank folio waits for a story to take shape.", "✧"),
-        "prologue_echo": ("A Voice in the Margin", "Something in the page has begun to answer.", "❧"),
-        "first_page_burn": ("What the Fire Kept", "Some stories begin with what survives the flame.", "✦"),
-        "prologue_tea": ("Tea for Two", "For a moment, the silence has company.", "❖"),
-        "nahida_between": ("A Gentle Interruption", "A small kindness makes room for a different answer.", "✿"),
-        "wanderer_soup": ("A Bowl Left Warm", "Care can arrive without asking to be named.", "❖"),
-        "margin_door": ("The Door in the Margin", "There is a way forward, if you choose to look.", "✧"),
-        "sleeping_puppet": ("While the World Sleeps", "Even a puppet can look painfully young at rest.", "❧"),
-        "raiden_yae": ("Those Who Watch Over", "Two old powers pause beside a fragile dream.", "✦"),
-        "gold_feather": ("A Feather Held Close", "A small keepsake turns between careful fingers.", "✧"),
-        "sword_dance": ("Steel in Step", "For one bright instant, the blades move as one.", "✦"),
-        "puppet_furnace": ("Into the Heart of the Furnace", "A choice is made beneath the furnace light.", "✦"),
-        "niwa_note": ("A Promise in Ink", "A familiar hand leaves words meant to be believed.", "❧"),
-        "child_drawing": ("A House by the Sea", "A child's drawing holds more than its simple lines.", "✿"),
-        "hooked_pinkies": ("A Little Finger Promise", "Two little fingers make a promise without words.", "❖"),
-        "empty_bed": ("The Shape of Someone Missing", "A place is kept for the one who is gone.", "❧"),
-        "black_case": ("For the Archivist", "A brass hasp guards whatever waits inside.", "✧"),
-        "gnosis_violet": ("The Violet Answer", "Power glimmers where certainty begins to fracture.", "✦"),
-        "glass_cell": ("Behind the Glass", "Close enough to see. Not close enough to reach.", "❖"),
-        "two_palms": ("Two Open Hands", "What is offered, and what is accepted, are not always the same.", "✧"),
-        "echo_bowed": ("The Echo Bows", "Even an echo can choose what it carries forward.", "❧"),
-        "doctor_lane": ("A Convenient Offer", "The gentlest voice can still ask for too much.", "✦"),
-        "ending_wanderer": ("A Name Chosen Freely", "The road ahead belongs to the one who walks it.", "❖"),
-        "ending_scaramouche": ("No Longer an Echo", "A self can begin where an old name ends.", "✦"),
-        "wanderer_echo_on_page": ("A Story, Rewritten", "The page holds two versions—and room for another.", "❧"),
-        "ending_true": ("The Page We Keep", "Not every wound needs to become the ending.", "✧"),
-        "blank_dot": ("A Blank That Remains", "Not every answer arrives as words.", "○"),
-        "folio_black": ("The Folio Falls Silent", "Even a closed book leaves something behind.", "❧"),
-        "margin_door_shut": ("A Door Left Closed", "Some choices are made by turning away.", "✧"),
+        "folio_page": (_("The First Page"), _("A blank folio waits for a story to take shape."), "✧"),
+        "prologue_echo": (_("A Voice in the Margin"), _("Something in the page has begun to answer."), "❧"),
+        "first_page_burn": (_("What the Fire Kept"), _("Some stories begin with what survives the flame."), "✦"),
+        "prologue_tea": (_("Tea for Two"), _("For a moment, the silence has company."), "❖"),
+        "nahida_between": (_("A Gentle Interruption"), _("A small kindness makes room for a different answer."), "✿"),
+        "wanderer_soup": (_("A Bowl Left Warm"), _("Care can arrive without asking to be named."), "❖"),
+        "margin_door": (_("The Door in the Margin"), _("There is a way forward, if you choose to look."), "✧"),
+        "sleeping_puppet": (_("While the World Sleeps"), _("Even a puppet can look painfully young at rest."), "❧"),
+        "raiden_yae": (_("Those Who Watch Over"), _("Two old powers pause beside a fragile dream."), "✦"),
+        "gold_feather": (_("A Feather Held Close"), _("A small keepsake turns between careful fingers."), "✧"),
+        "sword_dance": (_("Steel in Step"), _("For one bright instant, the blades move as one."), "✦"),
+        "puppet_furnace": (_("Into the Heart of the Furnace"), _("A choice is made beneath the furnace light."), "✦"),
+        "niwa_note": (_("A Promise in Ink"), _("A familiar hand leaves words meant to be believed."), "❧"),
+        "child_drawing": (_("A House by the Sea"), _("A child's drawing holds more than its simple lines."), "✿"),
+        "hooked_pinkies": (_("A Little Finger Promise"), _("Two little fingers make a promise without words."), "❖"),
+        "empty_bed": (_("The Shape of Someone Missing"), _("A place is kept for the one who is gone."), "❧"),
+        "black_case": (_("For the Archivist"), _("A brass hasp guards whatever waits inside."), "✧"),
+        "gnosis_violet": (_("The Violet Answer"), _("Power glimmers where certainty begins to fracture."), "✦"),
+        "glass_cell": (_("Behind the Glass"), _("Close enough to see. Not close enough to reach."), "❖"),
+        "two_palms": (_("Two Open Hands"), _("What is offered, and what is accepted, are not always the same."), "✧"),
+        "echo_bowed": (_("The Echo Bows"), _("Even an echo can choose what it carries forward."), "❧"),
+        "doctor_lane": (_("A Convenient Offer"), _("The gentlest voice can still ask for too much."), "✦"),
+        "ending_wanderer": (_("A Name Chosen Freely"), _("The road ahead belongs to the one who walks it."), "❖"),
+        "ending_scaramouche": (_("No Longer an Echo"), _("A self can begin where an old name ends."), "✦"),
+        "wanderer_echo_on_page": (_("A Story, Rewritten"), _("The page holds two versions—and room for another."), "❧"),
+        "ending_true": (_("The Page We Keep"), _("Not every wound needs to become the ending."), "✧"),
+        "blank_dot": (_("A Blank That Remains"), _("Not every answer arrives as words."), "○"),
+        "folio_black": (_("The Folio Falls Silent"), _("Even a closed book leaves something behind."), "❧"),
+        "margin_door_shut": (_("A Door Left Closed"), _("Some choices are made by turning away."), "✧"),
     }
 
     def show_cg_achievement(cg_key):
@@ -130,7 +130,7 @@ init python:
         renpy.pause(delay, hard=False)
         renpy.hide_screen("scene_title")
 
-    def show_act(roman, title, kicker="ACT", delay=2.4):
+    def show_act(roman, title, kicker=_("ACT"), delay=2.4):
         """Show the ceremonial act-boundary card (screens_extra.rpy) and wait
         for it to clear. Skippable, like show_title()."""
         renpy.show_screen("act_title", roman=roman, title=title, kicker=kicker)

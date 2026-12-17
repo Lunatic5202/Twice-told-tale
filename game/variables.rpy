@@ -6,7 +6,7 @@
 ## they are reset at the start of a new game and carried by saves.
 
 ## The player-named heroine. The Echo calls her "Quill" regardless.
-default mc_name = "Quill"
+default mc_name = _("Quill")
 
 ## Bonds. W and B are visible to the player; M is hidden ("Mend").
 default w = 0                # Wanderer Bond
