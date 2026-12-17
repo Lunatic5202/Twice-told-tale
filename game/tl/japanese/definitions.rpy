@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 translate japanese strings:
 
     # game/definitions.rpy:13

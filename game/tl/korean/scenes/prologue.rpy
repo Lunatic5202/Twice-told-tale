@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/prologue.rpy:15
 translate korean prologue_0_1_2cad1583:
 

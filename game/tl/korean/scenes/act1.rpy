@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/act1.rpy:16
 translate korean act1_1_1_4128a1a5:
 
@@ -330,17 +329,6 @@ translate korean act1_1_2_c44dac88:
     # cyno "It needed a little more time."
     cyno "숙성이 덜 됐군."
 
-# game/scenes/act1.rpy:160
-translate korean act1_1_2_c42c5ac9:
-
-    # echo "You look well."
-    echo "좋아 보이는군."
-
-# game/scenes/act1.rpy:162
-translate korean act1_1_2_c280649b:
-
-    # tighnari "Should we have?"
-    tighnari "……우리가 구면이었던가요?"
 
 # game/scenes/act1.rpy:164
 translate korean act1_1_2_e2c9d18c:
@@ -726,11 +714,6 @@ translate korean act1_1_5b_38f30585:
     # n "You find the Wanderer in the narrow aisle between the shelves. He has taken the Folio from the table but has not opened it. The Echo stands at the far end of the aisle, pretending to inspect a book whose title is upside down."
     n "방랑자는 서가 사이 좁은 통로에 있다. 탁자에서 폴리오를 가져왔지만 펼치지는 않았다. 잔향은 통로 맨 끝에 서서 책 한 권을 살펴보는 척하고 있다. 제목이 거꾸로 된 책이다."
 
-# game/scenes/act1.rpy:388
-translate korean act1_1_5b_728d9729:
-
-    # mc "You both managed one honest sentence. What am I supposed to do with that?"
-    mc "둘 다 솔직한 말 한마디씩은 해냈어. 그럼 다음엔 뭘 하면 돼?"
 
 # game/scenes/act1.rpy:390
 translate korean act1_1_5b_80e11331:
@@ -1179,10 +1162,6 @@ translate korean strings:
     new "“저 사람 말이 맞아. 넌 아직 준비가 안 됐어.”"
 
     # game/scenes/act1.rpy:355
-    old "“He’s right. It’s his story. He should read it.”"
-    new "“맞아. 자기 이야기니까 직접 읽어야 해.”"
-
-    # game/scenes/act1.rpy:355
     old "“Both of you. Nobody leaves till you say one honest thing each.”"
     new "“둘 다. 솔직한 말 하나씩 하기 전엔 아무도 못 나가.”"
 
@@ -1245,4 +1224,35 @@ translate korean strings:
     # game/scenes/act1.rpy:553
     old "Step through first."
     new "먼저 문을 넘는다."
+
+
+# game/scenes/act1.rpy:160
+translate korean act1_1_2_4ebf7cd9:
+
+    # echo "You don’t remember me."
+    echo "날 기억 못 하는군."
+
+# game/scenes/act1.rpy:162
+translate korean act1_1_2_f51f2a22:
+
+    # tighnari "Should I?"
+    tighnari "기억해야 해요?"
+
+# game/scenes/act1.rpy:313
+translate korean choice_1_4_d0afbdf8:
+
+    # n "The ringing stops at once. In the Folio, a page curls up and burns, a day early."
+    n "울림이 단번에 멎는다. 폴리오 속에서 페이지 한 장이 오그라들며 타 버린다. 하루 일찍."
+
+# game/scenes/act1.rpy:390
+translate korean act1_1_5b_e2f69a91:
+
+    # mc "So. What happens next?"
+    mc "그래서. 다음엔 뭘 해?"
+
+translate korean strings:
+
+    # game/scenes/act1.rpy:357
+    old "“It’s his story too. He should read it.”"
+    new "“자기 이야기이기도 하잖아. 직접 읽어야 해.”"
 

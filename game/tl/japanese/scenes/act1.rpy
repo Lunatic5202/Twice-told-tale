@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/act1.rpy:16
 translate japanese act1_1_1_4128a1a5:
 
@@ -330,17 +329,6 @@ translate japanese act1_1_2_c44dac88:
     # cyno "It needed a little more time."
     cyno "……もう少し寝かせるべきだったか。"
 
-# game/scenes/act1.rpy:160
-translate japanese act1_1_2_c42c5ac9:
-
-    # echo "You look well."
-    echo "元気そうだね。"
-
-# game/scenes/act1.rpy:162
-translate japanese act1_1_2_c280649b:
-
-    # tighnari "Should we have?"
-    tighnari "……前に会ったことが？"
 
 # game/scenes/act1.rpy:164
 translate japanese act1_1_2_e2c9d18c:
@@ -726,11 +714,6 @@ translate japanese act1_1_5b_38f30585:
     # n "You find the Wanderer in the narrow aisle between the shelves. He has taken the Folio from the table but has not opened it. The Echo stands at the far end of the aisle, pretending to inspect a book whose title is upside down."
     n "放浪者は書棚のあいだの細い通路にいた。テーブルからフォリオを持ち出してはいるが、開いてはいない。残響は通路の奥に立ち、題名が逆さまの本を熱心に調べるふりをしている。"
 
-# game/scenes/act1.rpy:388
-translate japanese act1_1_5b_728d9729:
-
-    # mc "You both managed one honest sentence. What am I supposed to do with that?"
-    mc "ふたりとも本音をひと言ずつ言えたね。で、私はそれをどうすればいいの？"
 
 # game/scenes/act1.rpy:390
 translate japanese act1_1_5b_80e11331:
@@ -1179,10 +1162,6 @@ translate japanese strings:
     new "「彼の言うとおり。あなたにはまだ早い」"
 
     # game/scenes/act1.rpy:355
-    old "“He’s right. It’s his story. He should read it.”"
-    new "「彼の物語だもの。彼が読むべきだよ」"
-
-    # game/scenes/act1.rpy:355
     old "“Both of you. Nobody leaves till you say one honest thing each.”"
     new "「ふたりとも。本音をひとつずつ言うまで帰さないから」"
 
@@ -1245,4 +1224,35 @@ translate japanese strings:
     # game/scenes/act1.rpy:553
     old "Step through first."
     new "先に足を踏み入れる"
+
+
+# game/scenes/act1.rpy:160
+translate japanese act1_1_2_4ebf7cd9:
+
+    # echo "You don’t remember me."
+    echo "僕のこと、覚えてないんだね。"
+
+# game/scenes/act1.rpy:162
+translate japanese act1_1_2_f51f2a22:
+
+    # tighnari "Should I?"
+    tighnari "……覚えてなきゃいけなかった？"
+
+# game/scenes/act1.rpy:313
+translate japanese choice_1_4_d0afbdf8:
+
+    # n "The ringing stops at once. In the Folio, a page curls up and burns, a day early."
+    n "耳鳴りはたちまち止んだ。フォリオの中で、一枚のページが丸まって燃えていく。一日早く。"
+
+# game/scenes/act1.rpy:390
+translate japanese act1_1_5b_e2f69a91:
+
+    # mc "So. What happens next?"
+    mc "……で。次はどうするの？"
+
+translate japanese strings:
+
+    # game/scenes/act1.rpy:357
+    old "“It’s his story too. He should read it.”"
+    new "「彼の物語でもあるでしょ。彼が読むべきだよ」"
 

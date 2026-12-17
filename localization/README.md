@@ -54,9 +54,44 @@ Every adapted joke and pun is listed in `notes/<language>/`.
 - The Japanese "Accessibility Options" label is shortened to アクセシビリティ
   so it fits on one line in Preferences.
 
+## Story fixes
+
+An audit of the English found these inconsistencies. Each one is fixed in the
+English and in all three translations.
+
+- **1.2:** the Echo's "You look well." and Tighnari's "Should we have?" did
+  not answer each other. Now "You don't remember me." / "Should I?".
+- **1.4 and 2.11:** the Pen option said a page burns a day early, but the
+  counter did not change. It now drops by one.
+- **1.5:** two options both opened with "He's right." about different
+  people. The Echo's side now reads "It's his story too. He should read it."
+- **1.5b:** the first line assumed one particular choice in 1.5. It now
+  works after any choice.
+- **2.11:** the Wanderer's "I did that." speech played only after option C.
+  It now plays after every choice.
+- **Act 2 interlude:** a repeated smell line and a scene title written as
+  narration. The title now shows as a title card.
+- **Leaked notes:** "Act 2, Page-Walk Three...", "Act 3: The Second Box...",
+  the "Act 4: The Fourth Page" teaser (Act 4 is "The Doctor's Hour"),
+  "Neutral and Bad Endings, and the Epilogue", the "END CARD:" prefixes and
+  the menu choice's "Always available." were shown to players. All removed.
+- **Act 3:** the Doctor's note asked for "tomorrow night", but the visit is two
+  days later. Several lines in 3.2, 3.2B, 3.3 and 3.4 assumed a choice the
+  player may not have made. Tighnari said the Doctor removed the case, though
+  the Wanderer brings the empty case home; he now took the Gnosis out of it.
+- **Scene titles:** 3.7 and 4.2 named the rooftop differently from the rest of
+  the game. Both now say "The Akademiya Rooftop".
+- **Neutral ending:** "You know I don't like it sweet" contradicted the
+  Echo's sugar in Act 1. It now says "bitter".
+- **Gallery:** ending B said "you gave the hat away", but the Wanderer hands
+  it over. It now says the hat changed hands.
+- **Music room:** track names like "The Doctor S Hour" lost their
+  apostrophes. They now read correctly in every language.
+- **Page counter:** "1 PAGES LEFT" now reads "LAST PAGE".
+
 ## Checked
 
-- Ren'Py lint: no errors; all 881 dialogue blocks translated in each language.
+- Ren'Py lint: no errors; all 875 dialogue blocks translated in each language.
 - Regenerating translations finds no missing entries.
 - Screenshots of the main menu, preferences, scene titles, act cards, choices
   and the ending card in each language.

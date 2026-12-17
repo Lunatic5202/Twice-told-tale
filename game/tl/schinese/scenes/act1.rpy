@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/act1.rpy:16
 translate schinese act1_1_1_4128a1a5:
 
@@ -330,17 +329,6 @@ translate schinese act1_1_2_c44dac88:
     # cyno "It needed a little more time."
     cyno "这个梗，火候还差一点。"
 
-# game/scenes/act1.rpy:160
-translate schinese act1_1_2_c42c5ac9:
-
-    # echo "You look well."
-    echo "你气色不错。"
-
-# game/scenes/act1.rpy:162
-translate schinese act1_1_2_c280649b:
-
-    # tighnari "Should we have?"
-    tighnari "我们……该认识吗？"
 
 # game/scenes/act1.rpy:164
 translate schinese act1_1_2_e2c9d18c:
@@ -726,11 +714,6 @@ translate schinese act1_1_5b_38f30585:
     # n "You find the Wanderer in the narrow aisle between the shelves. He has taken the Folio from the table but has not opened it. The Echo stands at the far end of the aisle, pretending to inspect a book whose title is upside down."
     n "你在书架间那条窄窄的过道里找到了流浪者。他从桌上拿走了书册，却没有翻开。回响站在过道另一头，假装在端详一本书——书名是倒着的。"
 
-# game/scenes/act1.rpy:388
-translate schinese act1_1_5b_728d9729:
-
-    # mc "You both managed one honest sentence. What am I supposed to do with that?"
-    mc "你们俩都挤出了一句真心话。下一步呢？我该拿它怎么办？"
 
 # game/scenes/act1.rpy:390
 translate schinese act1_1_5b_80e11331:
@@ -1179,10 +1162,6 @@ translate schinese strings:
     new "“他说得对。你还没准备好。”"
 
     # game/scenes/act1.rpy:355
-    old "“He’s right. It’s his story. He should read it.”"
-    new "“他说得对。这是他的故事，他该读。”"
-
-    # game/scenes/act1.rpy:355
     old "“Both of you. Nobody leaves till you say one honest thing each.”"
     new "“你们俩，各说一句真心话，不说完谁也别走。”"
 
@@ -1245,4 +1224,35 @@ translate schinese strings:
     # game/scenes/act1.rpy:553
     old "Step through first."
     new "第一个踏进门去。"
+
+
+# game/scenes/act1.rpy:160
+translate schinese act1_1_2_4ebf7cd9:
+
+    # echo "You don’t remember me."
+    echo "你不记得我了。"
+
+# game/scenes/act1.rpy:162
+translate schinese act1_1_2_f51f2a22:
+
+    # tighnari "Should I?"
+    tighnari "我该记得吗？"
+
+# game/scenes/act1.rpy:313
+translate schinese choice_1_4_d0afbdf8:
+
+    # n "The ringing stops at once. In the Folio, a page curls up and burns, a day early."
+    n "耳鸣顿时止住了。书册里，一页纸卷起边，烧掉了，比该烧的日子早了一天。"
+
+# game/scenes/act1.rpy:390
+translate schinese act1_1_5b_e2f69a91:
+
+    # mc "So. What happens next?"
+    mc "所以……下一步呢？"
+
+translate schinese strings:
+
+    # game/scenes/act1.rpy:357
+    old "“It’s his story too. He should read it.”"
+    new "“这也是他的故事。他该自己读。”"
 

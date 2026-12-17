@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/endings.rpy:11
 translate korean ending_shared_beat_5055e1e8:
 
@@ -438,17 +437,6 @@ translate korean ending_gnosis_box_084678ba:
     # echo "Put it away, Quill. Not because it’s harmless. Because you don’t know what question you asked it."
     echo "치워, 깃펜. 무해해서가 아니야. 네가 그것한테 무슨 질문을 던졌는지 모르니까."
 
-# game/scenes/endings.rpy:200
-translate korean ending_gnosis_box_bedaa5d6:
-
-    # n "END CARD: THE GNOSIS BOX"
-    n "엔딩 카드: 신의 마음이 든 상자"
-
-# game/scenes/endings.rpy:201
-translate korean ending_gnosis_box_ff139a7d:
-
-    # n "END CARD: You wanted to know what was inside. You never asked what opening it would make of you."
-    n "엔딩 카드: 안에 무엇이 들었는지는 알고 싶어 했으면서, 그것을 연 당신이 무엇이 될지는 끝내 묻지 않았다."
 
 # game/scenes/endings.rpy:222
 translate korean ending_burned_pages_d0b5c770:
@@ -528,17 +516,6 @@ translate korean ending_burned_pages_7559944d:
     # wanderer "Don’t. You don’t get to take it back just because you regret it."
     wanderer "그만둬. 후회한다고 없던 일로 할 수 있는 게 아니야."
 
-# game/scenes/endings.rpy:243
-translate korean ending_burned_pages_99f365dc:
-
-    # n "END CARD: BURNED PAGES"
-    n "엔딩 카드: 불탄 페이지"
-
-# game/scenes/endings.rpy:244
-translate korean ending_burned_pages_a5ce4cc1:
-
-    # n "END CARD: Some promises are broken by the people who make them. Others are broken by the moment we choose to leave. The page is gone. The promise is not."
-    n "엔딩 카드: 어떤 약속은 약속한 사람이 깬다. 어떤 약속은 떠나기로 한 순간에 깨진다. 페이지는 사라졌다. 약속은 사라지지 않았다."
 
 # game/scenes/endings.rpy:266
 translate korean ending_blank_page_bfd31ea2:
@@ -612,23 +589,6 @@ translate korean ending_blank_page_bcabd07e:
     # wanderer "And if you write nothing, don’t call it mercy on our behalf. Let it be your choice—and let us be more than the thing you leave blank."
     wanderer "아무것도 안 쓴다면, 우릴 위한 자비라고 부르지 마. 그건 네 선택이어야 해―그리고 우리가 그저 네가 비워 둔 빈칸으로만 남게 하지는 마."
 
-# game/scenes/endings.rpy:285
-translate korean ending_blank_page_f8973fba:
-
-    # n "END CARD: BLANK PAGE"
-    n "엔딩 카드: 빈 페이지"
-
-# game/scenes/endings.rpy:286
-translate korean ending_blank_page_b3200b01:
-
-    # n "END CARD: The story does not tell you what happened. For once, it does not pretend that silence is an answer."
-    n "엔딩 카드: 이야기는 무슨 일이 일어났는지 말해 주지 않는다. 이번만큼은, 침묵이 대답인 척하지 않는다."
-
-# game/scenes/endings.rpy:288
-translate korean ending_blank_page_1d20d6aa:
-
-    # n "Neutral and Bad Endings, and the Epilogue"
-    n "중립 엔딩과 배드 엔딩, 그리고 에필로그"
 
 # game/scenes/endings.rpy:308
 translate korean ending_neutral_d3e669c5:
@@ -678,11 +638,6 @@ translate korean ending_neutral_05047b20:
     # wanderer "Tea?"
     wanderer "차 마실래?"
 
-# game/scenes/endings.rpy:321
-translate korean ending_neutral_08f50be8:
-
-    # echo "You know I don’t like it sweet."
-    echo "나 단 거 싫어하는 거 알잖아."
 
 # game/scenes/endings.rpy:322
 translate korean ending_neutral_555cf390:
@@ -791,4 +746,29 @@ translate korean ending_epilogue_87039d56:
 
     # n "TWICE-TOLD TALE"
     n "TWICE-TOLD TALE"
+
+
+# game/scenes/endings.rpy:200
+translate korean ending_gnosis_box_52102821:
+
+    # n "You wanted to know what was inside. You never asked what opening it would make of you."
+    n "안에 무엇이 들었는지는 알고 싶어 했으면서, 그것을 연 당신이 무엇이 될지는 끝내 묻지 않았다."
+
+# game/scenes/endings.rpy:242
+translate korean ending_burned_pages_e87504ab:
+
+    # n "Some promises are broken by the people who make them. Others are broken by the moment we choose to leave. The page is gone. The promise is not."
+    n "어떤 약속은 약속한 사람이 깬다. 어떤 약속은 떠나기로 한 순간에 깨진다. 페이지는 사라졌다. 약속은 사라지지 않았다."
+
+# game/scenes/endings.rpy:283
+translate korean ending_blank_page_abb6a13e:
+
+    # n "The story does not tell you what happened. For once, it does not pretend that silence is an answer."
+    n "이야기는 무슨 일이 일어났는지 말해 주지 않는다. 이번만큼은, 침묵이 대답인 척하지 않는다."
+
+# game/scenes/endings.rpy:317
+translate korean ending_neutral_f13e6783:
+
+    # echo "You know I don’t like it bitter."
+    echo "나 쓴 거 싫어하는 거 알잖아."
 

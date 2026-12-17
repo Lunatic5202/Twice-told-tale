@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 translate schinese strings:
 
     # game/gallery.rpy:62
@@ -21,10 +20,6 @@ translate schinese strings:
     # game/gallery.rpy:62
     old "Bittersweet"
     new "苦甜参半"
-
-    # game/gallery.rpy:62
-    old "You wrote the Echo's true name, and gave the hat away."
-    new "你写下了回响的真名，那顶帽子也换了主人。"
 
     # game/gallery.rpy:62
     old "The Passenger"
@@ -261,4 +256,11 @@ translate schinese strings:
     # game/gallery.rpy:304
     old "Stop the music"
     new "停止播放"
+
+
+translate schinese strings:
+
+    # game/gallery.rpy:77
+    old "You wrote the Echo's true name, and the hat changed hands."
+    new "你写下了回响的真名，那顶帽子也换了主人。"
 

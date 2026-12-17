@@ -1,4 +1,3 @@
-# TODO: Translation updated at 2026-12-17 19:55
 
 translate korean strings:
 

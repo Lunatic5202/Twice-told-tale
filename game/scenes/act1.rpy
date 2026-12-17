@@ -157,9 +157,9 @@ label act1_1_2:
     #  know him at all.]
     # [The Echo's smile slips for half a second.]
 
-    echo "You look well."
+    echo "You don’t remember me."
 
-    tighnari "Should we have?"
+    tighnari "Should I?"
 
     echo "...No. Sorry."
 
@@ -310,6 +310,8 @@ label act1_1_4:
             $ bump("m", -1)
             # [The ringing stops at once. A page in the Folio curls up and
             #  burns, a day early.]
+            n "The ringing stops at once. In the Folio, a page curls up and burns, a day early."
+            $ set_page(pages_left - 1)
             echo "(lowering his hand) That was fast."
             echo "You did not ask."
             wanderer "(flatly) That\u2019s the Pen for you."
@@ -360,7 +362,7 @@ label act1_1_5:
             echo "Ah. So you\u2019re his."
             wanderer "(not meeting her eyes) ...That isn\u2019t what she said."
 
-        "\u201cHe\u2019s right. It\u2019s his story. He should read it.\u201d":
+        "\u201cIt\u2019s his story too. He should read it.\u201d":
             $ bump("b", 1)
             wanderer "(low) You don\u2019t know what you\u2019re asking."
             echo "(to MC, with a wicked little smile) I\u2019m beginning to like her."
@@ -385,7 +387,7 @@ label act1_1_5b:
 
     n "You find the Wanderer in the narrow aisle between the shelves. He has taken the Folio from the table but has not opened it. The Echo stands at the far end of the aisle, pretending to inspect a book whose title is upside down."
 
-    mc "You both managed one honest sentence. What am I supposed to do with that?"
+    mc "So. What happens next?"
 
     wanderer "There isn't a next. There is a list of things we don't touch."
     echo "His list. Very thorough. Names, doors, anything he can’t answer in one word."

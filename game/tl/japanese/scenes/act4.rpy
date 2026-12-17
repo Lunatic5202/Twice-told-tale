@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/act4.rpy:14
 translate japanese act4_4_1_4c683aa8:
 
@@ -458,10 +457,6 @@ translate japanese strings:
     old "Put a hand on the Wanderer’s sleeve."
     new "放浪者の袖にそっと手を添える"
 
-    # game/scenes/act4.rpy:76
-    old "DAY 29 · SCENE 4.2\nThe Roof of the Archive · Night"
-    new "29日目 · シーン4.2\n資料館の屋上 · 夜"
-
     # game/scenes/act4.rpy:97
     old "“Don’t hide behind it. Own what you did, and I’ll stand beside you while you do.”"
     new "「逃げないで。自分のしたことを背負って。そのあいだ、私が隣にいるから」"
@@ -503,10 +498,6 @@ translate japanese strings:
     new "ページに委ねる。自分で辿り着いた結末へ"
 
     # game/scenes/act4.rpy:173
-    old "Hand the pen to the Doctor. Always available."
-    new "博士にペンを渡す（いつでも選べる）"
-
-    # game/scenes/act4.rpy:173
     old "Tear the Folio in half."
     new "フォリオを真っ二つに引き裂く"
 
@@ -525,4 +516,15 @@ translate japanese strings:
     # game/scenes/act4.rpy:173
     old "Leave before the last page is written."
     new "最後のページが書かれる前に立ち去る"
+
+
+translate japanese strings:
+
+    # game/scenes/act4.rpy:76
+    old "DAY 29 · SCENE 4.2\nThe Akademiya Rooftop · Night"
+    new "29日目 · シーン4.2\n教令院の屋上 · 夜"
+
+    # game/scenes/act4.rpy:173
+    old "Hand the pen to the Doctor."
+    new "博士にペンを渡す"
 

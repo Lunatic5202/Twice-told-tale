@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/act4.rpy:14
 translate korean act4_4_1_4c683aa8:
 
@@ -458,10 +457,6 @@ translate korean strings:
     old "Put a hand on the Wanderer’s sleeve."
     new "방랑자의 소매에 손을 얹는다."
 
-    # game/scenes/act4.rpy:76
-    old "DAY 29 · SCENE 4.2\nThe Roof of the Archive · Night"
-    new "29일째 · 장면 4.2\n기록 보관소 옥상 · 밤"
-
     # game/scenes/act4.rpy:97
     old "“Don’t hide behind it. Own what you did, and I’ll stand beside you while you do.”"
     new "“그 뒤에 숨지 마. 네가 한 일을 인정해. 내가 옆에 있을게.”"
@@ -503,10 +498,6 @@ translate korean strings:
     new "페이지에 맡긴다. 지금까지 쌓아 온 결말을 따른다."
 
     # game/scenes/act4.rpy:173
-    old "Hand the pen to the Doctor. Always available."
-    new "박사에게 펜을 넘긴다. 언제든 고를 수 있다."
-
-    # game/scenes/act4.rpy:173
     old "Tear the Folio in half."
     new "폴리오를 반으로 찢는다."
 
@@ -525,4 +516,15 @@ translate korean strings:
     # game/scenes/act4.rpy:173
     old "Leave before the last page is written."
     new "마지막 페이지가 쓰이기 전에 떠난다."
+
+
+translate korean strings:
+
+    # game/scenes/act4.rpy:76
+    old "DAY 29 · SCENE 4.2\nThe Akademiya Rooftop · Night"
+    new "29일째 · 장면 4.2\n교령원 옥상 · 밤"
+
+    # game/scenes/act4.rpy:173
+    old "Hand the pen to the Doctor."
+    new "박사에게 펜을 넘긴다."
 

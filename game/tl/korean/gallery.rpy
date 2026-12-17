@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 translate korean strings:
 
     # game/gallery.rpy:62
@@ -21,10 +20,6 @@ translate korean strings:
     # game/gallery.rpy:62
     old "Bittersweet"
     new "달콤씁쓸"
-
-    # game/gallery.rpy:62
-    old "You wrote the Echo's true name, and gave the hat away."
-    new "잔향의 진짜 이름을 적었다. 모자는 새 주인을 찾았다."
 
     # game/gallery.rpy:62
     old "The Passenger"
@@ -261,4 +256,11 @@ translate korean strings:
     # game/gallery.rpy:304
     old "Stop the music"
     new "음악 멈추기"
+
+
+translate korean strings:
+
+    # game/gallery.rpy:77
+    old "You wrote the Echo's true name, and the hat changed hands."
+    new "잔향의 진짜 이름을 적었다. 모자는 새 주인을 찾았다."
 

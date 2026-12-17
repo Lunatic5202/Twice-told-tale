@@ -65,12 +65,9 @@
 | the old dawn | 古き夜明け |
 | A door is not a home. | 『扉は、家ではない』 |
 
-## Known issues in the English source (translated as written)
-- Act 3's last narration calls Act 4 “The Fourth Page”; act4.rpy titles it “The Doctor's Hour”.
-- The choice “Hand the pen to the Doctor. Always available.” → 博士にペンを渡す（いつでも選べる）. Narration lines starting “END CARD:” → 終幕：. The heading “Neutral and Bad Endings, and the Epilogue” → ノーマルエンドとバッドエンド、そしてエピローグ.
-- The Neutral ending's “You know I don't like it sweet” contradicts Act 1's sugar choice.
-- Act 3: Tighnari says the Doctor removed the case, but a few lines earlier the Wanderer says “He left us the case.”
-- Act 2's closing narration has no punctuation between the act title and the next sentence (“The Second Box The Doctor…”).
+## Issues in the English source
+
+The English inconsistencies once listed here were fixed in the English and in every language. See "Story fixes" in `localization/README.md`.
 
 ## Open questions for the creator
 - 笠っち is the official Japanese nickname, so it is used for the music title too. Say if you'd prefer a plainer title for the track.

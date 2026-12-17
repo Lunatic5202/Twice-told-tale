@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/act3.rpy:13
 translate japanese act3_3_1_487b08ac:
 
@@ -60,11 +59,6 @@ translate japanese act3_3_1_42726767:
     # wanderer "Then we don’t leave it in his hands."
     wanderer "なら、あいつの手に預けておくわけにはいかないな。"
 
-# game/scenes/act3.rpy:46
-translate japanese act3_3_1_0de887cf:
-
-    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science tonight. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
-    note "司書さん。あなたは私の書きかけの本を盗み、私には帳簿だけを残していきましたね。今夜、科学館へお越しください。お一人で。さもなくば、神の心は私の引き出しにしまったままです。ただお話がしたいだけですよ。――D"
 
 # game/scenes/act3.rpy:48
 translate japanese act3_3_1_ed37e38b:
@@ -84,11 +78,6 @@ translate japanese act3_3_1_d04d8741:
     # wanderer "I know. I’m not taking it from you."
     wanderer "わかってる。君から取り上げるつもりはない。"
 
-# game/scenes/act3.rpy:56
-translate japanese act3_3_1_0de887cf_1:
-
-    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science tonight. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
-    note "司書さん。あなたは私の書きかけの本を盗み、私には帳簿だけを残していきましたね。今夜、科学館へお越しください。お一人で。さもなくば、神の心は私の引き出しにしまったままです。ただお話がしたいだけですよ。――D"
 
 # game/scenes/act3.rpy:62
 translate japanese act3_3_1_7b66b21a:
@@ -108,11 +97,6 @@ translate japanese act3_3_1_6e747790:
     # echo "(a sound that is almost a laugh) Don’t. Don’t make it ours now."
     echo "（笑い声になりかけた音を漏らして）やめろ。今さら『僕たちの』にするな。"
 
-# game/scenes/act3.rpy:69
-translate japanese act3_3_1_0de887cf_2:
-
-    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science tonight. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
-    note "司書さん。あなたは私の書きかけの本を盗み、私には帳簿だけを残していきましたね。今夜、科学館へお越しください。お一人で。さもなくば、神の心は私の引き出しにしまったままです。ただお話がしたいだけですよ。――D"
 
 # game/scenes/act3.rpy:76
 translate japanese act3_3_2_a50ea3a2:
@@ -222,23 +206,6 @@ translate japanese act3_3_2_9e8d72ea:
     # mc "I won’t ask you to be anyone else."
     mc "ほかの誰かになれなんて、言わないから。"
 
-# game/scenes/act3.rpy:116
-translate japanese act3_3_2_6d613602:
-
-    # wanderer "You came without telling us. I can see that."
-    wanderer "黙って来たんだな。見ればわかる。"
-
-# game/scenes/act3.rpy:117
-translate japanese act3_3_2_11259793:
-
-    # echo "And you still brought the book. That’s enough for him."
-    echo "それでも本は持ってきた。あいつにはそれで十分だ。"
-
-# game/scenes/act3.rpy:131
-translate japanese act3_3_2b_71cf1cbf:
-
-    # n "The case sits in the middle of the table. Nobody has touched it since the courier left. The room has arranged itself around it: three cups, three chairs, and one thing none of them will name."
-    n "箱はテーブルの真ん中に置かれている。使いの男が去ってから、誰も触れていない。部屋のほうがそれを囲んで並び直したかのようだ。カップが三つ、椅子が三脚、そして誰も名前を口にしない、ひとつのもの。"
 
 # game/scenes/act3.rpy:133
 translate japanese act3_3_2b_5d0e6155:
@@ -390,11 +357,6 @@ translate japanese act3_3_2b_0bb35c82:
     # echo "And yet it sounds like something I would have said."
     echo "なのに、いかにも僕が言いそうな台詞だ。"
 
-# game/scenes/act3.rpy:170
-translate japanese act3_3_2b_437c6d4d:
-
-    # n "Outside, the Akademiya bells mark the hour. The case remains closed. For the first time since it arrived, nobody is waiting for it to open."
-    n "外で、教令院の鐘が時を告げる。箱は閉じたままだ。届いてから初めて、誰もそれが開くのを待っていない。"
 
 # game/scenes/act3.rpy:182
 translate japanese act3_3_3_b32da5df:
@@ -420,17 +382,6 @@ translate japanese act3_3_3_99fe05d1:
     # dottore "I’m looking at the room. You happen to be the most interesting thing missing from it."
     dottore "部屋を見ているだけですよ。この部屋に欠けているもののうち、たまたまあなたが一番興味深い、というだけで。"
 
-# game/scenes/act3.rpy:188
-translate japanese act3_3_3_e84bd7c8:
-
-    # n "You came alone. The corridor behind you is empty. Somewhere beyond the wall, a second lock turns."
-    n "ひとりで来た。背後の廊下には誰もいない。壁の向こうのどこかで、二つ目の錠が回る。"
-
-# game/scenes/act3.rpy:189
-translate japanese act3_3_3_ea9b8df9:
-
-    # n "The Doctor notices you listening and says nothing."
-    n "耳を澄ませたことに、博士は気づいている。そして何も言わない。"
 
 # game/scenes/act3.rpy:190
 translate japanese act3_3_3_bcba07cd:
@@ -636,11 +587,6 @@ translate japanese act3_3_4_68ec10d7:
     # mc "I don't."
     mc "させない。"
 
-# game/scenes/act3.rpy:274
-translate japanese act3_3_4_c01b2efd:
-
-    # n "Footsteps stop beyond the glass. The Wanderer and Echo must have followed after all; neither looks pleased to have been right about the trap."
-    n "ガラスの向こうで足音が止まる。放浪者と残響は、結局あとを追ってきたらしい。罠の読みが当たったことを喜ぶ顔は、どちらにもない。"
 
 # game/scenes/act3.rpy:275
 translate japanese act3_3_4_b87f1ef1:
@@ -955,10 +901,10 @@ translate japanese act3_3_6b_a53b8a56:
     mc "何があったか、証明できますか？"
 
 # game/scenes/act3.rpy:423
-translate japanese act3_3_6b_255c773b:
+translate japanese act3_3_6b_1aa82761:
 
-    # tighnari "I can prove the glass was broken from the inside. I can prove the Doctor removed the case before the guards arrived. I cannot prove what the witnesses saw when the two of them stood together."
-    tighnari "ガラスが内側から割られたことは証明できる。衛兵が着く前に、博士が箱を持ち去ったことも。でも、ふたりが並んで立ったとき、目撃者が何を見たのかは証明できない。"
+    # tighnari "I can prove the glass was broken from the inside. I can prove the Doctor took the Gnosis out of the case before the guards arrived. I cannot prove what the witnesses saw when the two of them stood together."
+    tighnari "ガラスが内側から割られたことは証明できる。衛兵が着く前に、博士が箱から神の心を抜き取ったことも。でも、ふたりが並んで立ったとき、目撃者が何を見たのかは証明できない。"
 
 # game/scenes/act3.rpy:424
 translate japanese act3_3_6b_f259d7ff:
@@ -1188,11 +1134,6 @@ translate japanese act3_3_7_f57df91d:
     # echo "He’s already writing."
     echo "あいつはもう書き始めてる。"
 
-# game/scenes/act3.rpy:488
-translate japanese act3_3_7_1be55fc1:
-
-    # n "Act 4: The Fourth Page Two confessions and one dawn. The Rule of Three says a thing changes on the fourth."
-    n "第四幕『四ページ目』――二つの告白と、ひとつの夜明け。『三度目の正直』なんて言うけれど、物語が変わるのは四つ目だ。"
 
 translate japanese strings:
 
@@ -1332,7 +1273,70 @@ translate japanese strings:
     old "Tell the Wanderer that guilt cannot be his only way forward."
     new "放浪者に、罪悪感だけが前へ進む道じゃないと伝える"
 
+
+# game/scenes/act3.rpy:46
+translate japanese act3_3_1_36a5e5e0:
+
+    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
+    note "司書さん。あなたは私の書きかけの本を盗み、私には帳簿だけを残していきましたね。明後日の夜、科学館へお越しください。お一人で。さもなくば、神の心は私の引き出しにしまったままです。ただお話がしたいだけですよ。――D"
+
+# game/scenes/act3.rpy:56
+translate japanese act3_3_1_36a5e5e0_1:
+
+    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
+    note "司書さん。あなたは私の書きかけの本を盗み、私には帳簿だけを残していきましたね。明後日の夜、科学館へお越しください。お一人で。さもなくば、神の心は私の引き出しにしまったままです。ただお話がしたいだけですよ。――D"
+
+# game/scenes/act3.rpy:69
+translate japanese act3_3_1_36a5e5e0_2:
+
+    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
+    note "司書さん。あなたは私の書きかけの本を盗み、私には帳簿だけを残していきましたね。明後日の夜、科学館へお越しください。お一人で。さもなくば、神の心は私の引き出しにしまったままです。ただお話がしたいだけですよ。――D"
+
+# game/scenes/act3.rpy:116
+translate japanese act3_3_2_dba51759:
+
+    # wanderer "You’ve already decided something. I can see that."
+    wanderer "もう何か決めたんだな。見ればわかる。"
+
+# game/scenes/act3.rpy:117
+translate japanese act3_3_2_3fe04bf1:
+
+    # echo "Whatever it is, you’ll bring the book. That’s enough for him."
+    echo "何にせよ、本は持っていくんだろ。あいつにはそれで十分だ。"
+
+# game/scenes/act3.rpy:131
+translate japanese act3_3_2b_5efa5a33:
+
+    # n "The case sits in the middle of the table. Nobody has touched it since the lid closed on that violet glow. The room has arranged itself around it: three cups, three chairs, and one thing none of them will name."
+    n "箱はテーブルの真ん中に置かれている。あの紫の光を閉じ込めて蓋が下りてから、誰も触れていない。部屋のほうがそれを囲んで並び直したかのようだ。カップが三つ、椅子が三脚、そして誰も名前を口にしない、ひとつのもの。"
+
+# game/scenes/act3.rpy:170
+translate japanese act3_3_2b_c66fb50e:
+
+    # n "Outside, the Akademiya bells mark the hour. The lid stays shut. For the first time since it arrived, nobody is waiting to open it again."
+    n "外で、教令院の鐘が時を告げる。蓋は閉じたままだ。届いてから初めて、もう一度開けようと待っている者は誰もいない。"
+
+# game/scenes/act3.rpy:184
+translate japanese act3_3_3_d94ec83c:
+
+    # n "You told no one. The Echo came anyway, because the book did. The Wanderer came after the Echo, and caught up at the last door."
+    n "誰にも言わなかった。それでも残響はついてきた。本が来たのだから。放浪者は残響を追ってきて、最後の扉の手前で追いついた。"
+
+# game/scenes/act3.rpy:185
+translate japanese act3_3_3_a0edd439:
+
+    # n "Somewhere beyond the wall, a second lock turns. The Doctor notices you listening and says nothing."
+    n "壁の向こうのどこかで、二つ目の錠が回る。耳を澄ませたことに、博士は気づいている。そして何も言わない。"
+
+# game/scenes/act3.rpy:274
+translate japanese act3_3_4_3cf79caa:
+
+    # n "Beyond the glass, the Wanderer and the Echo stand where the Doctor left them. Neither looks pleased to have been right about the trap."
+    n "ガラスの向こうで、放浪者と残響は、博士に置き去りにされた場所に立っている。罠の読みが当たったことを喜ぶ顔は、どちらにもない。"
+
+translate japanese strings:
+
     # game/scenes/act3.rpy:471
-    old "DAY 27 · SCENE 3.7\nThe Rooftop of the Annex · Evening"
-    new "27日目 · シーン3.7\n別館の屋上 · 夕方"
+    old "DAY 27 · SCENE 3.7\nThe Akademiya Rooftop · Evening"
+    new "27日目 · シーン3.7\n教令院の屋上 · 夕方"
 

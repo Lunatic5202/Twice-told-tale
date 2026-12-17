@@ -43,7 +43,7 @@ label act3_3_1:
         play sound audio.sfx_chime
         echo "That’s mine."
         wanderer "Then we don’t leave it in his hands."
-        note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science tonight. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
+        note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
     elif _sel_8 == 'B':
         wanderer "(taking it, surprised) ...Thank you."
         # He opens it with two fingers, as one handles something dead.
@@ -53,7 +53,7 @@ label act3_3_1:
         play sound audio.sfx_chime
         echo "That’s mine."
         wanderer "I know. I’m not taking it from you."
-        note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science tonight. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
+        note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
     elif _sel_8 == 'C':
         $ box = True
         # Behind the pillar the latch pops easily. You’re alone with it for four seconds. It is
@@ -66,7 +66,7 @@ label act3_3_1:
         scene cg gnosis_violet
         with iris_open
         # A note lies folded beneath it.
-        note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science tonight. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
+        note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
 
 label act3_3_2:
     # SCENE 3.2 · The Annex · Afternoon
@@ -113,8 +113,8 @@ label act3_3_2:
         echo "You chose me. Don’t make me regret trusting that."
         mc "I won’t ask you to be anyone else."
     elif _sel_9 == 'D':
-        wanderer "You came without telling us. I can see that."
-        echo "And you still brought the book. That’s enough for him."
+        wanderer "You’ve already decided something. I can see that."
+        echo "Whatever it is, you’ll bring the book. That’s enough for him."
 
     # Whichever approach you choose, the Doctor has already planned for it.
 
@@ -128,7 +128,7 @@ label act3_3_2b:
     stop music fadeout 1.0
     play music audio.the_table fadein 2.0
 
-    n "The case sits in the middle of the table. Nobody has touched it since the courier left. The room has arranged itself around it: three cups, three chairs, and one thing none of them will name."
+    n "The case sits in the middle of the table. Nobody has touched it since the lid closed on that violet glow. The room has arranged itself around it: three cups, three chairs, and one thing none of them will name."
 
     wanderer "We should give it to Nahida."
     echo "And tell her what? That the Doctor mailed me a piece of myself like a party invitation?"
@@ -167,7 +167,7 @@ label act3_3_2b:
     mc "Did either of you write that?"
     wanderer "No."
     echo "And yet it sounds like something I would have said."
-    n "Outside, the Akademiya bells mark the hour. The case remains closed. For the first time since it arrived, nobody is waiting for it to open."
+    n "Outside, the Akademiya bells mark the hour. The lid stays shut. For the first time since it arrived, nobody is waiting to open it again."
 
 
 label act3_3_3:
@@ -180,13 +180,13 @@ label act3_3_3:
     with soft_dissolve
     play music audio.the_doctor_s_hour fadein 2.0  # “The Doctor’s Hour”: a clean harpsichord line, played perfectly and with no warmth.
     dottore "(without turning) You came. I wasn’t sure you would."
+    if _sel_9 == "D":
+        n "You told no one. The Echo came anyway, because the book did. The Wanderer came after the Echo, and caught up at the last door."
+        n "Somewhere beyond the wall, a second lock turns. The Doctor notices you listening and says nothing."
     dottore "(turning) The Folio-mender. The Wanderer. And the rather interesting gap beside you."
     echo "(from the air) Stop staring at it."
     dottore "I’m looking at the room. You happen to be the most interesting thing missing from it."
     # He smiles. The smile goes nowhere near his eyes.
-    if _sel_9 == "D":
-        n "You came alone. The corridor behind you is empty. Somewhere beyond the wall, a second lock turns."
-        n "The Doctor notices you listening and says nothing."
     dottore "I have the Gnosis you came for. You have the book I want. We could save ourselves a great deal of time."
     wanderer "No."
     dottore "You haven’t heard the offer."
@@ -271,7 +271,7 @@ label act3_3_4:
         echo "(from the other side of the glass, voice thin) You chose me. Don't make me regret trusting that."
         mc "I don't."
     else:
-        n "Footsteps stop beyond the glass. The Wanderer and Echo must have followed after all; neither looks pleased to have been right about the trap."
+        n "Beyond the glass, the Wanderer and the Echo stand where the Doctor left them. Neither looks pleased to have been right about the trap."
         wanderer "(muffled) You came alone. You still brought the book."
         echo "And you thought we wouldn't notice you were gone?"
         mc "I didn't want you dragged into this."
@@ -420,7 +420,7 @@ label act3_3_6b:
     cyno "Those are not mutually exclusive."
 
     mc "Can you prove what happened?"
-    tighnari "I can prove the glass was broken from the inside. I can prove the Doctor removed the case before the guards arrived. I cannot prove what the witnesses saw when the two of them stood together."
+    tighnari "I can prove the glass was broken from the inside. I can prove the Doctor took the Gnosis out of the case before the guards arrived. I cannot prove what the witnesses saw when the two of them stood together."
     cyno "I can prove that several witnesses have suddenly remembered appointments elsewhere."
     wanderer "He'll make sure no one can testify."
     echo "No. He'll make sure they can testify to anything except what happened."
@@ -468,7 +468,7 @@ label act3_3_6b:
 label act3_3_7:
     # DAY 27 · SCENE 3.7 · The Rooftop of the Annex · Evening
     $ set_page(3, 27)
-    $ show_title(_("DAY 27 · SCENE 3.7\nThe Rooftop of the Annex · Evening"))
+    $ show_title(_("DAY 27 · SCENE 3.7\nThe Akademiya Rooftop · Evening"))
     scene bg rooftop_night
     with scene_fade
     play music audio.three_pages fadein 2.0  # “Three Pages”: piano, spare, patient.
@@ -485,7 +485,6 @@ label act3_3_7:
         n "As Nahida disappears down the stair, a thin orange line wakes along the Folio’s margin. The Echo sees it. His expression closes."
         echo "He’s already writing."
     # END OF ACT 3
-    n "Act 4: The Fourth Page Two confessions and one dawn. The Rule of Three says a thing changes on the fourth."
 
     jump act4_4_1
 

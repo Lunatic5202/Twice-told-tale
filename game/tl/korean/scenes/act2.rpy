@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/act2.rpy:12
 translate korean act2_2_1_bd9d8837:
 
@@ -624,17 +623,6 @@ translate korean act2_2_4_228e2019:
     # n "The Folio lies open between you. Its next page smells faintly of iron and salt. Nobody reaches for it until the rain changes direction."
     n "폴리오가 모두의 사이에 펼쳐져 있다. 다음 페이지에서 쇠와 소금 냄새가 희미하게 풍긴다. 빗줄기가 방향을 바꿀 때까지, 아무도 그쪽으로 손을 뻗지 않는다."
 
-# game/scenes/act2.rpy:222
-translate korean act2_2_4_f4e7c71c:
-
-    # n "The next page smells of iron, salt, and old smoke. Tatarasuna is waiting on the other side."
-    n "다음 페이지에서는 쇠와 소금, 그리고 묵은 연기 냄새가 난다. 그 너머에서 타타라스나가 기다리고 있다."
-
-# game/scenes/act2.rpy:224
-translate korean act2_2_4_7aafa7d4:
-
-    # n "DAY 12 · INTERLUDE · The Akademiya Corridor (18 pages left)"
-    n "12일째 · 막간 · 교령원 복도 (남은 페이지 18장)"
 
 # game/scenes/act2.rpy:229
 translate korean act2_2_4_125652fa:
@@ -1116,11 +1104,6 @@ translate korean act2_2_12_0ccf539a:
     # mc "Into a furnace, apparently."
     mc "보다시피 용광로 속까지도."
 
-# game/scenes/act2.rpy:480
-translate korean act2_2_12_be07d37d:
-
-    # n "Act 2, Page-Walk Three: The Boy. A promise made by a child, and the life that cannot keep it. All three of you enter together."
-    n "2막, 페이지 걷기 세 번째: 소년. 아이가 한 약속, 그리고 그 약속을 지킬 수 없는 삶. 이번에는 셋이 함께 들어간다."
 
 # game/scenes/act2.rpy:489
 translate korean act2_2_13_c4a55033:
@@ -1458,11 +1441,6 @@ translate korean act2_2_17_79cbcb00:
     # nahida "And the Doctor is in Sumeru City. He asked for the archive by name."
     nahida "그리고 박사가 수메르 시티에 왔어. 기록 보관소를 콕 집어서 찾았대."
 
-# game/scenes/act2.rpy:639
-translate korean act2_2_17_6a69da93:
-
-    # n "Act 3: The Second Box The Doctor wants the Folio. Everyone has a price, and he knows yours."
-    n "3막: 두 번째 상자. 박사는 폴리오를 원한다. 누구에게나 값이 있고, 그는 당신의 값을 알고 있다."
 
 translate korean strings:
 
@@ -1637,4 +1615,23 @@ translate korean strings:
     # game/scenes/act2.rpy:621
     old "DAY 21 · SCENE 2.17\nThe Archive Annex · Night"
     new "21일째 · 장면 2.17\n기록 보관소 별관 · 밤"
+
+
+# game/scenes/act2.rpy:222
+translate korean act2_2_4_86dfad25:
+
+    # n "Tatarasuna is waiting on the other side."
+    n "그 너머에서 타타라스나가 기다리고 있다."
+
+# game/scenes/act2.rpy:433
+translate korean act2_2_11_4933ca1f:
+
+    # n "The page locks. The Echo freezes, his hand a finger-width from it. Deeper in the Folio, another page curls and burns."
+    n "페이지가 그대로 굳는다. 잔향도 페이지에서 손가락 하나 거리에서 얼어붙는다. 폴리오 깊은 곳에서 또 한 장이 오그라들며 타 버린다."
+
+translate korean strings:
+
+    # game/scenes/act2.rpy:226
+    old "DAY 12 · INTERLUDE\nThe Akademiya Corridor"
+    new "12일째 · 막간\n교령원 복도"
 

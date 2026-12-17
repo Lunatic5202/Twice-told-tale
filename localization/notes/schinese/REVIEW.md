@@ -65,13 +65,11 @@ Scope: every file in `game/tl/schinese/`, read in story order with the English b
 | draft / original | 草稿 / 原版 |
 | Dottore's address | 你 (group: 诸位); Escher to Niwa: 您 |
 
-## Source issues (translated as written)
+## Issues in the English source
 
-- Act 3's last narration calls Act 4 “The Fourth Page” (第四页), but act4.rpy titles it “The Doctor's Hour” (博士的时刻).
-- Leaked design notes are kept, translated: “把笔交给博士。（始终可选）”, the “结局：” END CARD lines, and “中立结局、坏结局与尾声”.
+The English inconsistencies once listed here were fixed in the English and in every language. See "Story fixes" in `localization/README.md`.
 
 ## Open questions for the creator
 
-- Should the act3 narration say 第四页 at all, once the English Act 4 name is settled?
 - Music “Page Walk” is kept as the poetic 页间漫步. The in-story term is 入页. Should it be 入页 for strict consistency?
 - Ending C “The Passenger” → 同舟人 (the two share one body). 同行者 is the plainer alternative.

@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/act2.rpy:12
 translate schinese act2_2_1_bd9d8837:
 
@@ -624,17 +623,6 @@ translate schinese act2_2_4_228e2019:
     # n "The Folio lies open between you. Its next page smells faintly of iron and salt. Nobody reaches for it until the rain changes direction."
     n "书册摊开在你们之间。下一页隐约透出铁与盐的气味。直到雨换了方向，才有人伸手去碰它。"
 
-# game/scenes/act2.rpy:222
-translate schinese act2_2_4_f4e7c71c:
-
-    # n "The next page smells of iron, salt, and old smoke. Tatarasuna is waiting on the other side."
-    n "下一页有铁、盐，还有陈年烟火的气味。踏鞴砂在另一头等着。"
-
-# game/scenes/act2.rpy:224
-translate schinese act2_2_4_7aafa7d4:
-
-    # n "DAY 12 · INTERLUDE · The Akademiya Corridor (18 pages left)"
-    n "第12天 · 幕间 · 教令院走廊（还剩18页）"
 
 # game/scenes/act2.rpy:229
 translate schinese act2_2_4_125652fa:
@@ -1116,11 +1104,6 @@ translate schinese act2_2_12_0ccf539a:
     # mc "Into a furnace, apparently."
     mc "看样子，火炉我都跟你进过了。"
 
-# game/scenes/act2.rpy:480
-translate schinese act2_2_12_be07d37d:
-
-    # n "Act 2, Page-Walk Three: The Boy. A promise made by a child, and the life that cannot keep it. All three of you enter together."
-    n "第二幕，第三次入页：少年。一个孩子许下的约定，和一段无法兑现它的人生。这一次，你们三人一同走了进去。"
 
 # game/scenes/act2.rpy:489
 translate schinese act2_2_13_c4a55033:
@@ -1458,11 +1441,6 @@ translate schinese act2_2_17_79cbcb00:
     # nahida "And the Doctor is in Sumeru City. He asked for the archive by name."
     nahida "还有，博士已经到了须弥城。他点名要找档案馆。"
 
-# game/scenes/act2.rpy:639
-translate schinese act2_2_17_6a69da93:
-
-    # n "Act 3: The Second Box The Doctor wants the Folio. Everyone has a price, and he knows yours."
-    n "第三幕：第二只匣子。博士想要书册。人人都有价码，而他知道你的。"
 
 translate schinese strings:
 
@@ -1637,4 +1615,23 @@ translate schinese strings:
     # game/scenes/act2.rpy:621
     old "DAY 21 · SCENE 2.17\nThe Archive Annex · Night"
     new "第21天 · 场景2.17\n档案馆附楼 · 夜"
+
+
+# game/scenes/act2.rpy:222
+translate schinese act2_2_4_86dfad25:
+
+    # n "Tatarasuna is waiting on the other side."
+    n "踏鞴砂就在另一头等着。"
+
+# game/scenes/act2.rpy:433
+translate schinese act2_2_11_4933ca1f:
+
+    # n "The page locks. The Echo freezes, his hand a finger-width from it. Deeper in the Folio, another page curls and burns."
+    n "书页定住了。回响僵在原地，手离纸面只差一指。书册深处，又有一页卷起边，烧掉了。"
+
+translate schinese strings:
+
+    # game/scenes/act2.rpy:226
+    old "DAY 12 · INTERLUDE\nThe Akademiya Corridor"
+    new "第12天 · 幕间\n教令院走廊"
 

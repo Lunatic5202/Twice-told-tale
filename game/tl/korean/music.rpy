@@ -15,13 +15,13 @@ translate korean strings:
     old "Hat Guy"
     new "모자 양반"
 
-    old "Hat Guy Reprise"
+    old "Hat Guy (Reprise)"
     new "모자 양반 (리프라이즈)"
 
     old "Warm Table"
     new "따뜻한 식탁"
 
-    old "Warm Table Reprise"
+    old "Warm Table (Reprise)"
     new "따뜻한 식탁 (리프라이즈)"
 
     old "A Smaller Promise"
@@ -30,11 +30,9 @@ translate korean strings:
     old "Clean Instruments"
     new "소독된 도구들"
 
-    old "Reprise Clean Instruments"
+    old "Reprise: Clean Instruments"
     new "소독된 도구들 (리프라이즈)"
 
-    old "The Doctor 's Hour"
-    new "박사의 시간"
 
     old "The Old Dawn"
     new "옛 새벽"
@@ -54,16 +52,16 @@ translate korean strings:
     old "The Last Evening"
     new "마지막 저녁"
 
-    old "What We Can 't Take Back"
+    old "What We Can't Take Back"
     new "되돌릴 수 없는 것"
 
-    old "A Name Is A Small Thing"
+    old "A Name Is a Small Thing"
     new "이름이란 사소한 것"
 
     old "What He Built From Nothing"
     new "빈손으로 일궈 낸 것"
 
-    old "Page Walk"
+    old "Page-Walk"
     new "페이지 걷기"
 
     old "Mechanical Ears"
@@ -90,10 +88,10 @@ translate korean strings:
     old "The Table"
     new "식탁"
 
-    old "Three Hundred And Eleven"
+    old "Three Hundred and Eleven"
     new "삼백열하나"
 
-    old "What He Can 't Read"
+    old "What He Can't Read"
     new "그가 읽지 못하는 것"
 
     old "What He Kept"
@@ -105,5 +103,5 @@ translate korean strings:
     old "What Was Written"
     new "쓰여 있던 것"
 
-    old "Which Of Us"
+    old "Which of Us"
     new "우리 중 누가"

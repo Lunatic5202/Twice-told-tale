@@ -15,13 +15,13 @@ translate schinese strings:
     old "Hat Guy"
     new "帽子哥"
 
-    old "Hat Guy Reprise"
+    old "Hat Guy (Reprise)"
     new "帽子哥（再现）"
 
     old "Warm Table"
     new "餐桌尚温"
 
-    old "Warm Table Reprise"
+    old "Warm Table (Reprise)"
     new "餐桌尚温（再现）"
 
     old "A Smaller Promise"
@@ -30,11 +30,9 @@ translate schinese strings:
     old "Clean Instruments"
     new "无菌器械"
 
-    old "Reprise Clean Instruments"
+    old "Reprise: Clean Instruments"
     new "无菌器械（再现）"
 
-    old "The Doctor 's Hour"
-    new "博士的时刻"
 
     old "The Old Dawn"
     new "旧日的黎明"
@@ -54,16 +52,16 @@ translate schinese strings:
     old "The Last Evening"
     new "最后的黄昏"
 
-    old "What We Can 't Take Back"
+    old "What We Can't Take Back"
     new "覆水难收"
 
-    old "A Name Is A Small Thing"
+    old "A Name Is a Small Thing"
     new "名字不过是小事"
 
     old "What He Built From Nothing"
     new "他白手筑起的"
 
-    old "Page Walk"
+    old "Page-Walk"
     new "页间漫步"
 
     old "Mechanical Ears"
@@ -90,10 +88,10 @@ translate schinese strings:
     old "The Table"
     new "桌边"
 
-    old "Three Hundred And Eleven"
+    old "Three Hundred and Eleven"
     new "三百一十一"
 
-    old "What He Can 't Read"
+    old "What He Can't Read"
     new "他读不懂的"
 
     old "What He Kept"
@@ -105,5 +103,5 @@ translate schinese strings:
     old "What Was Written"
     new "已写下的"
 
-    old "Which Of Us"
+    old "Which of Us"
     new "我们中的哪一个"

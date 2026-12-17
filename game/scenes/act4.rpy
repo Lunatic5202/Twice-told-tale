@@ -73,7 +73,7 @@ label act4_4_1:
 label act4_4_2:
     # DAY 29 · SCENE 4.2 · The Roof of the Archive · Night
     $ set_page(1, 29)
-    $ show_title(_("DAY 29 · SCENE 4.2\nThe Roof of the Archive · Night"))
+    $ show_title(_("DAY 29 · SCENE 4.2\nThe Akademiya Rooftop · Night"))
     scene bg rooftop_night
     with scene_fade
     play music audio.the_last_evening fadein 2.0  # “The Last Evening”: the lullaby from Act 2, now in a major key. It is almost unbearable.
@@ -182,7 +182,7 @@ label act4_4_4:
             jump ending_true
         "Let the page decide. Follow the ending you have earned.":
             jump ending_router
-        "Hand the pen to the Doctor. Always available.":
+        "Hand the pen to the Doctor.":
             $ _sel_15 = "D"
             jump ending_archivist
         "Tear the Folio in half." if gate_burn_it_down():

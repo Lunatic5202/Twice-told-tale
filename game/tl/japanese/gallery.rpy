@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 translate japanese strings:
 
     # game/gallery.rpy:62
@@ -21,10 +20,6 @@ translate japanese strings:
     # game/gallery.rpy:62
     old "Bittersweet"
     new "ほろ苦さ"
-
-    # game/gallery.rpy:62
-    old "You wrote the Echo's true name, and gave the hat away."
-    new "残響の本当の名を記し、笠は彼の手に託された。"
 
     # game/gallery.rpy:62
     old "The Passenger"
@@ -261,4 +256,11 @@ translate japanese strings:
     # game/gallery.rpy:304
     old "Stop the music"
     new "音楽を止める"
+
+
+translate japanese strings:
+
+    # game/gallery.rpy:77
+    old "You wrote the Echo's true name, and the hat changed hands."
+    new "残響の本当の名を記し、笠は彼の手に託された。"
 

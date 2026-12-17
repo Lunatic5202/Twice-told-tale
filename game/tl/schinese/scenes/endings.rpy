@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/endings.rpy:11
 translate schinese ending_shared_beat_5055e1e8:
 
@@ -438,17 +437,6 @@ translate schinese ending_gnosis_box_084678ba:
     # echo "Put it away, Quill. Not because it’s harmless. Because you don’t know what question you asked it."
     echo "收起来，羽笔。不是因为它无害。是因为你根本不知道，自己问了它什么。"
 
-# game/scenes/endings.rpy:200
-translate schinese ending_gnosis_box_bedaa5d6:
-
-    # n "END CARD: THE GNOSIS BOX"
-    n "结局：匣中神之心"
-
-# game/scenes/endings.rpy:201
-translate schinese ending_gnosis_box_ff139a7d:
-
-    # n "END CARD: You wanted to know what was inside. You never asked what opening it would make of you."
-    n "结局：你想知道里面装着什么，却从没问过，打开它会让你变成什么。"
 
 # game/scenes/endings.rpy:222
 translate schinese ending_burned_pages_d0b5c770:
@@ -528,17 +516,6 @@ translate schinese ending_burned_pages_7559944d:
     # wanderer "Don’t. You don’t get to take it back just because you regret it."
     wanderer "别。不是你后悔了，就能收回的。"
 
-# game/scenes/endings.rpy:243
-translate schinese ending_burned_pages_99f365dc:
-
-    # n "END CARD: BURNED PAGES"
-    n "结局：焚毁的书页"
-
-# game/scenes/endings.rpy:244
-translate schinese ending_burned_pages_a5ce4cc1:
-
-    # n "END CARD: Some promises are broken by the people who make them. Others are broken by the moment we choose to leave. The page is gone. The promise is not."
-    n "结局：有些诺言，毁于许诺的人；有些，毁于我们选择离开的那一刻。书页已经烧尽，诺言却还在。"
 
 # game/scenes/endings.rpy:266
 translate schinese ending_blank_page_bfd31ea2:
@@ -612,23 +589,6 @@ translate schinese ending_blank_page_bcabd07e:
     # wanderer "And if you write nothing, don’t call it mercy on our behalf. Let it be your choice—and let us be more than the thing you leave blank."
     wanderer "如果你什么都不写，也别说那是替我们着想的仁慈。让它是你自己的选择——也别让我们只是你留下的一片空白。"
 
-# game/scenes/endings.rpy:285
-translate schinese ending_blank_page_f8973fba:
-
-    # n "END CARD: BLANK PAGE"
-    n "结局：空白的一页"
-
-# game/scenes/endings.rpy:286
-translate schinese ending_blank_page_b3200b01:
-
-    # n "END CARD: The story does not tell you what happened. For once, it does not pretend that silence is an answer."
-    n "结局：故事没有告诉你发生了什么。只有这一次，它没有假装沉默就是答案。"
-
-# game/scenes/endings.rpy:288
-translate schinese ending_blank_page_1d20d6aa:
-
-    # n "Neutral and Bad Endings, and the Epilogue"
-    n "中立结局、坏结局与尾声"
 
 # game/scenes/endings.rpy:308
 translate schinese ending_neutral_d3e669c5:
@@ -678,11 +638,6 @@ translate schinese ending_neutral_05047b20:
     # wanderer "Tea?"
     wanderer "喝茶吗？"
 
-# game/scenes/endings.rpy:321
-translate schinese ending_neutral_08f50be8:
-
-    # echo "You know I don’t like it sweet."
-    echo "你知道我不喜欢甜的。"
 
 # game/scenes/endings.rpy:322
 translate schinese ending_neutral_555cf390:
@@ -791,4 +746,29 @@ translate schinese ending_epilogue_87039d56:
 
     # n "TWICE-TOLD TALE"
     n "TWICE-TOLD TALE"
+
+
+# game/scenes/endings.rpy:200
+translate schinese ending_gnosis_box_52102821:
+
+    # n "You wanted to know what was inside. You never asked what opening it would make of you."
+    n "你想知道里面装着什么，却从没问过，打开它会让你变成什么。"
+
+# game/scenes/endings.rpy:242
+translate schinese ending_burned_pages_e87504ab:
+
+    # n "Some promises are broken by the people who make them. Others are broken by the moment we choose to leave. The page is gone. The promise is not."
+    n "有些诺言，毁于许诺的人；有些，毁于我们选择离开的那一刻。书页已经烧尽，诺言却还在。"
+
+# game/scenes/endings.rpy:283
+translate schinese ending_blank_page_abb6a13e:
+
+    # n "The story does not tell you what happened. For once, it does not pretend that silence is an answer."
+    n "故事没有告诉你发生了什么。只有这一次，它没有假装沉默就是答案。"
+
+# game/scenes/endings.rpy:317
+translate schinese ending_neutral_f13e6783:
+
+    # echo "You know I don’t like it bitter."
+    echo "你知道我不喜欢苦的。"
 

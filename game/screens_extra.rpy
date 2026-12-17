@@ -519,9 +519,14 @@ screen page_counter():
             xalign 0.99
             yalign 0.015
             padding (16, 8)
-            text _("[pages_left] PAGES LEFT"):
-                size 20
-                color "#d8d0c0"
+            if pages_left == 1:
+                text _("LAST PAGE"):
+                    size 20
+                    color "#d8d0c0"
+            else:
+                text _("[pages_left] PAGES LEFT"):
+                    size 20
+                    color "#d8d0c0"
 
 
 ## ----------------------------------------------------------------------------

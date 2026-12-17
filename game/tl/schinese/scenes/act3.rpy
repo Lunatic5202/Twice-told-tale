@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/act3.rpy:13
 translate schinese act3_3_1_487b08ac:
 
@@ -60,11 +59,6 @@ translate schinese act3_3_1_42726767:
     # wanderer "Then we don’t leave it in his hands."
     wanderer "那就更不能留在他手里。"
 
-# game/scenes/act3.rpy:46
-translate schinese act3_3_1_0de887cf:
-
-    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science tonight. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
-    note "档案员。你偷走了我写到一半的书，只给我留下一本账簿。今晚来科学馆。一个人来，否则神之心就继续躺在我的抽屉里。我只是想谈谈。——D"
 
 # game/scenes/act3.rpy:48
 translate schinese act3_3_1_ed37e38b:
@@ -84,11 +78,6 @@ translate schinese act3_3_1_d04d8741:
     # wanderer "I know. I’m not taking it from you."
     wanderer "我知道。我不会从你手里拿走它。"
 
-# game/scenes/act3.rpy:56
-translate schinese act3_3_1_0de887cf_1:
-
-    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science tonight. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
-    note "档案员。你偷走了我写到一半的书，只给我留下一本账簿。今晚来科学馆。一个人来，否则神之心就继续躺在我的抽屉里。我只是想谈谈。——D"
 
 # game/scenes/act3.rpy:62
 translate schinese act3_3_1_7b66b21a:
@@ -108,11 +97,6 @@ translate schinese act3_3_1_6e747790:
     # echo "(a sound that is almost a laugh) Don’t. Don’t make it ours now."
     echo "（一声近乎笑的气音）别。别偏偏这时候说成“我们的”。"
 
-# game/scenes/act3.rpy:69
-translate schinese act3_3_1_0de887cf_2:
-
-    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science tonight. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
-    note "档案员。你偷走了我写到一半的书，只给我留下一本账簿。今晚来科学馆。一个人来，否则神之心就继续躺在我的抽屉里。我只是想谈谈。——D"
 
 # game/scenes/act3.rpy:76
 translate schinese act3_3_2_a50ea3a2:
@@ -222,23 +206,6 @@ translate schinese act3_3_2_9e8d72ea:
     # mc "I won’t ask you to be anyone else."
     mc "我不会要你变成别人。"
 
-# game/scenes/act3.rpy:116
-translate schinese act3_3_2_6d613602:
-
-    # wanderer "You came without telling us. I can see that."
-    wanderer "你没告诉我们就来了。我看得出来。"
-
-# game/scenes/act3.rpy:117
-translate schinese act3_3_2_11259793:
-
-    # echo "And you still brought the book. That’s enough for him."
-    echo "而你还是带着书。对他来说，这就够了。"
-
-# game/scenes/act3.rpy:131
-translate schinese act3_3_2b_71cf1cbf:
-
-    # n "The case sits in the middle of the table. Nobody has touched it since the courier left. The room has arranged itself around it: three cups, three chairs, and one thing none of them will name."
-    n "匣子摆在桌子正中。自从信使走后，就没人碰过它。整个房间都围着它摆开了阵势：三只杯子，三把椅子，还有一样谁都不肯说破的东西。"
 
 # game/scenes/act3.rpy:133
 translate schinese act3_3_2b_5d0e6155:
@@ -390,11 +357,6 @@ translate schinese act3_3_2b_0bb35c82:
     # echo "And yet it sounds like something I would have said."
     echo "可听起来，倒像是我会说的话。"
 
-# game/scenes/act3.rpy:170
-translate schinese act3_3_2b_437c6d4d:
-
-    # n "Outside, the Akademiya bells mark the hour. The case remains closed. For the first time since it arrived, nobody is waiting for it to open."
-    n "窗外，教令院的钟声报了时。匣子依旧合着。自它送来以后，这是头一回，没有人在等它打开。"
 
 # game/scenes/act3.rpy:182
 translate schinese act3_3_3_b32da5df:
@@ -420,17 +382,6 @@ translate schinese act3_3_3_99fe05d1:
     # dottore "I’m looking at the room. You happen to be the most interesting thing missing from it."
     dottore "我只是在打量房间。碰巧，这房间里缺的东西当中，数你最有意思。"
 
-# game/scenes/act3.rpy:188
-translate schinese act3_3_3_e84bd7c8:
-
-    # n "You came alone. The corridor behind you is empty. Somewhere beyond the wall, a second lock turns."
-    n "你是一个人来的。身后的走廊空空荡荡。墙的另一头，又一道锁咔哒一声转上了。"
-
-# game/scenes/act3.rpy:189
-translate schinese act3_3_3_ea9b8df9:
-
-    # n "The Doctor notices you listening and says nothing."
-    n "博士察觉你在听，什么也没说。"
 
 # game/scenes/act3.rpy:190
 translate schinese act3_3_3_bcba07cd:
@@ -636,11 +587,6 @@ translate schinese act3_3_4_68ec10d7:
     # mc "I don't."
     mc "我不后悔。"
 
-# game/scenes/act3.rpy:274
-translate schinese act3_3_4_c01b2efd:
-
-    # n "Footsteps stop beyond the glass. The Wanderer and Echo must have followed after all; neither looks pleased to have been right about the trap."
-    n "玻璃外，脚步声停了。流浪者和回响终究还是跟了过来；猜中了这是个陷阱，两人却谁也高兴不起来。"
 
 # game/scenes/act3.rpy:275
 translate schinese act3_3_4_b87f1ef1:
@@ -955,10 +901,10 @@ translate schinese act3_3_6b_a53b8a56:
     mc "你们能证明当时发生了什么吗？"
 
 # game/scenes/act3.rpy:423
-translate schinese act3_3_6b_255c773b:
+translate schinese act3_3_6b_1aa82761:
 
-    # tighnari "I can prove the glass was broken from the inside. I can prove the Doctor removed the case before the guards arrived. I cannot prove what the witnesses saw when the two of them stood together."
-    tighnari "我能证明玻璃是从里面打碎的，能证明博士在卫兵赶到前拿走了匣子。可那两个人并肩站在一起时，目击者究竟看到了什么，我证明不了。"
+    # tighnari "I can prove the glass was broken from the inside. I can prove the Doctor took the Gnosis out of the case before the guards arrived. I cannot prove what the witnesses saw when the two of them stood together."
+    tighnari "我能证明玻璃是从里面打碎的，能证明博士在卫兵赶到前就从匣子里取走了神之心。可那两个人并肩站在一起时，目击者究竟看到了什么，我证明不了。"
 
 # game/scenes/act3.rpy:424
 translate schinese act3_3_6b_f259d7ff:
@@ -1188,11 +1134,6 @@ translate schinese act3_3_7_f57df91d:
     # echo "He’s already writing."
     echo "他已经在写了。"
 
-# game/scenes/act3.rpy:488
-translate schinese act3_3_7_1be55fc1:
-
-    # n "Act 4: The Fourth Page Two confessions and one dawn. The Rule of Three says a thing changes on the fourth."
-    n "第四幕：第四页。两段告白，一个黎明。事不过三——到了第四次，总有什么会变。"
 
 translate schinese strings:
 
@@ -1332,7 +1273,70 @@ translate schinese strings:
     old "Tell the Wanderer that guilt cannot be his only way forward."
     new "告诉流浪者，愧疚不该是他唯一的出路。"
 
+
+# game/scenes/act3.rpy:46
+translate schinese act3_3_1_36a5e5e0:
+
+    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
+    note "档案员。你偷走了我写到一半的书，只给我留下一本账簿。后天晚上来科学馆。一个人来，否则神之心就继续躺在我的抽屉里。我只是想谈谈。——D"
+
+# game/scenes/act3.rpy:56
+translate schinese act3_3_1_36a5e5e0_1:
+
+    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
+    note "档案员。你偷走了我写到一半的书，只给我留下一本账簿。后天晚上来科学馆。一个人来，否则神之心就继续躺在我的抽屉里。我只是想谈谈。——D"
+
+# game/scenes/act3.rpy:69
+translate schinese act3_3_1_36a5e5e0_2:
+
+    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
+    note "档案员。你偷走了我写到一半的书，只给我留下一本账簿。后天晚上来科学馆。一个人来，否则神之心就继续躺在我的抽屉里。我只是想谈谈。——D"
+
+# game/scenes/act3.rpy:116
+translate schinese act3_3_2_dba51759:
+
+    # wanderer "You’ve already decided something. I can see that."
+    wanderer "你已经拿定了什么主意。我看得出来。"
+
+# game/scenes/act3.rpy:117
+translate schinese act3_3_2_3fe04bf1:
+
+    # echo "Whatever it is, you’ll bring the book. That’s enough for him."
+    echo "不管是什么，你都会带着书。对他来说，这就够了。"
+
+# game/scenes/act3.rpy:131
+translate schinese act3_3_2b_5efa5a33:
+
+    # n "The case sits in the middle of the table. Nobody has touched it since the lid closed on that violet glow. The room has arranged itself around it: three cups, three chairs, and one thing none of them will name."
+    n "匣子摆在桌子正中。自从盖子合上、掩住那道紫光，就没人碰过它。整个房间都围着它摆开了阵势：三只杯子，三把椅子，还有一样谁都不肯说破的东西。"
+
+# game/scenes/act3.rpy:170
+translate schinese act3_3_2b_c66fb50e:
+
+    # n "Outside, the Akademiya bells mark the hour. The lid stays shut. For the first time since it arrived, nobody is waiting to open it again."
+    n "窗外，教令院的钟声报了时。盖子依旧合着。自它送来以后，这是头一回，没有人等着再打开它。"
+
+# game/scenes/act3.rpy:184
+translate schinese act3_3_3_d94ec83c:
+
+    # n "You told no one. The Echo came anyway, because the book did. The Wanderer came after the Echo, and caught up at the last door."
+    n "你谁也没告诉。可回响还是来了，因为书来了。流浪者跟着回响，在最后一道门前追了上来。"
+
+# game/scenes/act3.rpy:185
+translate schinese act3_3_3_a0edd439:
+
+    # n "Somewhere beyond the wall, a second lock turns. The Doctor notices you listening and says nothing."
+    n "墙的另一头，又一道锁咔哒一声转上了。博士察觉你在听，什么也没说。"
+
+# game/scenes/act3.rpy:274
+translate schinese act3_3_4_3cf79caa:
+
+    # n "Beyond the glass, the Wanderer and the Echo stand where the Doctor left them. Neither looks pleased to have been right about the trap."
+    n "玻璃外，流浪者和回响还站在博士撇下他们的地方。猜中了这是个陷阱，两人却谁也高兴不起来。"
+
+translate schinese strings:
+
     # game/scenes/act3.rpy:471
-    old "DAY 27 · SCENE 3.7\nThe Rooftop of the Annex · Evening"
-    new "第27天 · 场景3.7\n档案馆附楼屋顶 · 傍晚"
+    old "DAY 27 · SCENE 3.7\nThe Akademiya Rooftop · Evening"
+    new "第27天 · 场景3.7\n教令院屋顶 · 傍晚"
 

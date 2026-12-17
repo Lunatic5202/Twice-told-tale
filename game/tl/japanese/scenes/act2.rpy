@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/act2.rpy:12
 translate japanese act2_2_1_bd9d8837:
 
@@ -624,17 +623,6 @@ translate japanese act2_2_4_228e2019:
     # n "The Folio lies open between you. Its next page smells faintly of iron and salt. Nobody reaches for it until the rain changes direction."
     n "フォリオは、みんなのあいだで開いたままだ。次のページからは、かすかに鉄と潮の匂いがする。雨の向きが変わるまで、誰も手を伸ばさない。"
 
-# game/scenes/act2.rpy:222
-translate japanese act2_2_4_f4e7c71c:
-
-    # n "The next page smells of iron, salt, and old smoke. Tatarasuna is waiting on the other side."
-    n "次のページは、鉄と潮と古い煙の匂いがする。その向こうで、たたら砂が待っている。"
-
-# game/scenes/act2.rpy:224
-translate japanese act2_2_4_7aafa7d4:
-
-    # n "DAY 12 · INTERLUDE · The Akademiya Corridor (18 pages left)"
-    n "12日目 · 幕間 · 教令院の廊下（残り18ページ）"
 
 # game/scenes/act2.rpy:229
 translate japanese act2_2_4_125652fa:
@@ -1116,11 +1104,6 @@ translate japanese act2_2_12_0ccf539a:
     # mc "Into a furnace, apparently."
     mc "どうやら、炉の中にまでね。"
 
-# game/scenes/act2.rpy:480
-translate japanese act2_2_12_be07d37d:
-
-    # n "Act 2, Page-Walk Three: The Boy. A promise made by a child, and the life that cannot keep it. All three of you enter together."
-    n "第二幕、ページ渡りその三――少年。子どもが交わした約束と、それを守れない命。今度は三人そろって足を踏み入れる。"
 
 # game/scenes/act2.rpy:489
 translate japanese act2_2_13_c4a55033:
@@ -1458,11 +1441,6 @@ translate japanese act2_2_17_79cbcb00:
     # nahida "And the Doctor is in Sumeru City. He asked for the archive by name."
     nahida "それから、博士がスメールシティに来ているわ。資料館を名指しで訪ねてきたそうよ。"
 
-# game/scenes/act2.rpy:639
-translate japanese act2_2_17_6a69da93:
-
-    # n "Act 3: The Second Box The Doctor wants the Folio. Everyone has a price, and he knows yours."
-    n "第三幕『二つ目の箱』――博士はフォリオを狙っている。誰にでも値段はある。そして彼は、あなたの値段を知っている。"
 
 translate japanese strings:
 
@@ -1637,4 +1615,23 @@ translate japanese strings:
     # game/scenes/act2.rpy:621
     old "DAY 21 · SCENE 2.17\nThe Archive Annex · Night"
     new "21日目 · シーン2.17\n資料館別館 · 夜"
+
+
+# game/scenes/act2.rpy:222
+translate japanese act2_2_4_86dfad25:
+
+    # n "Tatarasuna is waiting on the other side."
+    n "その向こうで、たたら砂が待っている。"
+
+# game/scenes/act2.rpy:433
+translate japanese act2_2_11_4933ca1f:
+
+    # n "The page locks. The Echo freezes, his hand a finger-width from it. Deeper in the Folio, another page curls and burns."
+    n "ページがぴたりと止まる。残響も、ページまであと指一本のところで凍りつく。フォリオの奥で、また一枚、ページが丸まって燃えていく。"
+
+translate japanese strings:
+
+    # game/scenes/act2.rpy:226
+    old "DAY 12 · INTERLUDE\nThe Akademiya Corridor"
+    new "12日目 · 幕間\n教令院の廊下"
 

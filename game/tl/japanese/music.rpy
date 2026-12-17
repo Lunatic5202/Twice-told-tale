@@ -15,13 +15,13 @@ translate japanese strings:
     old "Hat Guy"
     new "笠っち"
 
-    old "Hat Guy Reprise"
+    old "Hat Guy (Reprise)"
     new "笠っち（リプライズ）"
 
     old "Warm Table"
     new "温かな食卓"
 
-    old "Warm Table Reprise"
+    old "Warm Table (Reprise)"
     new "温かな食卓（リプライズ）"
 
     old "A Smaller Promise"
@@ -30,11 +30,9 @@ translate japanese strings:
     old "Clean Instruments"
     new "消毒済みの器具"
 
-    old "Reprise Clean Instruments"
+    old "Reprise: Clean Instruments"
     new "消毒済みの器具（リプライズ）"
 
-    old "The Doctor 's Hour"
-    new "博士の刻"
 
     old "The Old Dawn"
     new "古き夜明け"
@@ -54,16 +52,16 @@ translate japanese strings:
     old "The Last Evening"
     new "最後の夕べ"
 
-    old "What We Can 't Take Back"
+    old "What We Can't Take Back"
     new "取り消せないもの"
 
-    old "A Name Is A Small Thing"
+    old "A Name Is a Small Thing"
     new "名前なんて、小さなもの"
 
     old "What He Built From Nothing"
     new "彼が無から築いたもの"
 
-    old "Page Walk"
+    old "Page-Walk"
     new "ページ渡り"
 
     old "Mechanical Ears"
@@ -90,10 +88,10 @@ translate japanese strings:
     old "The Table"
     new "食卓"
 
-    old "Three Hundred And Eleven"
+    old "Three Hundred and Eleven"
     new "三百十一"
 
-    old "What He Can 't Read"
+    old "What He Can't Read"
     new "彼に読めないもの"
 
     old "What He Kept"
@@ -105,5 +103,5 @@ translate japanese strings:
     old "What Was Written"
     new "書かれたこと"
 
-    old "Which Of Us"
+    old "Which of Us"
     new "僕らのどちらが"

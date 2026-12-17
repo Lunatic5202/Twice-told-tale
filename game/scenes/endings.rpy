@@ -197,8 +197,7 @@ label ending_gnosis_box:
     # Silence. The case gives a small, dry click from the inside. Nobody touches it.
     echo "Put it away, Quill. Not because it’s harmless. Because you don’t know what question you asked it."
     # You close the cabinet around the case. The violet line remains visible through the keyhole.
-    n "END CARD: THE GNOSIS BOX"
-    n "END CARD: You wanted to know what was inside. You never asked what opening it would make of you."
+    n "You wanted to know what was inside. You never asked what opening it would make of you."
     # END · The Gnosis Box
 
     # The closing ritual: the name of the ending fades up, then the
@@ -240,8 +239,7 @@ label ending_burned_pages:
     # Later, MC reaches for the Pen to rewrite the page. The nib will not touch the paper. The Wanderer, appearing in the doorway, gently closes the Folio.
     wanderer "Don’t. You don’t get to take it back just because you regret it."
     # He leaves the book with you. No one writes on the page again.
-    n "END CARD: BURNED PAGES"
-    n "END CARD: Some promises are broken by the people who make them. Others are broken by the moment we choose to leave. The page is gone. The promise is not."
+    n "Some promises are broken by the people who make them. Others are broken by the moment we choose to leave. The page is gone. The promise is not."
     # END · Burned Pages
 
     # The closing ritual: the name of the ending fades up, then the
@@ -282,10 +280,8 @@ label ending_blank_page:
     # It falls. For a moment, the dot is the only mark in the world.
     # The dot vanishes. Nothing is written.
     # The page remains. The figures are not visible; the page may simply be too white to show them. There is no sound of a door closing. There is no sound of a book closing.
-    n "END CARD: BLANK PAGE"
-    n "END CARD: The story does not tell you what happened. For once, it does not pretend that silence is an answer."
+    n "The story does not tell you what happened. For once, it does not pretend that silence is an answer."
     # END · Blank Page
-    n "Neutral and Bad Endings, and the Epilogue"
 
     # The closing ritual: the name of the ending fades up, then the
     # ending plate, then the credits.
@@ -318,7 +314,7 @@ label ending_neutral:
     with scene_fade
     play music audio.warm_table fadein 2.0
     wanderer "Tea?"
-    echo "You know I don’t like it sweet."
+    echo "You know I don’t like it bitter."
     wanderer "I know."
     echo "Then why ask?"
     wanderer "Because sometimes you say yes."

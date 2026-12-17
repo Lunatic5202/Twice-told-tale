@@ -31,11 +31,26 @@ init python:
             persistent.endings_seen.add(eid)
             renpy.save_persistent()
 
+    ## Titles that can't be rebuilt from the cue id: apostrophes, small
+    ## words and punctuation, spelled as the score's own titles.
+    _MUSIC_TITLES = {
+        "hat_guy_reprise": "Hat Guy (Reprise)",
+        "warm_table_reprise": "Warm Table (Reprise)",
+        "reprise_clean_instruments": "Reprise: Clean Instruments",
+        "the_doctor_s_hour": "The Doctor's Hour",
+        "what_we_can_t_take_back": "What We Can't Take Back",
+        "a_name_is_a_small_thing": "A Name Is a Small Thing",
+        "page_walk": "Page-Walk",
+        "three_hundred_and_eleven": "Three Hundred and Eleven",
+        "what_he_can_t_read": "What He Can't Read",
+        "which_of_us": "Which of Us",
+    }
+
     def _pretty_cue(cue):
-        """Turn a cue id into a display title, e.g. the_doctor_s_hour."""
-        t = cue.replace("_s_", "_'s_").replace("_t_", "_'t_")
-        words = [w if w.startswith("'") else (w[:1].upper() + w[1:]) for w in t.split("_")]
-        return " ".join(words)
+        """Turn a cue id into a display title, e.g. six_days -> Six Days."""
+        if cue in _MUSIC_TITLES:
+            return _MUSIC_TITLES[cue]
+        return " ".join(w[:1].upper() + w[1:] for w in cue.split("_"))
 
     def _track_discoveries():
         """Runs at the start of every interaction; records CGs on screen and
@@ -65,7 +80,7 @@ init python:
              line=_("You wrote the Wanderer's name, and the ink held.")),
         dict(id="scaramouche", code="B", title=_("The Lamp-Keeper"), tone=_("Bittersweet"),
              cg="ending_scaramouche",
-             line=_("You wrote the Echo's true name, and gave the hat away.")),
+             line=_("You wrote the Echo's true name, and the hat changed hands.")),
         dict(id="true", code="C", title=_("The Passenger"), tone=_("Golden"),
              cg="ending_true",
              line=_("You set the pen down and let them write it together.")),

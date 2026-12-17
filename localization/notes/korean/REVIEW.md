@@ -61,13 +61,11 @@ The whole game was read in story order with the English beside the Korean (prolo
 | END CARD: | 엔딩 카드: |
 | A Tale Told Once, and Well. | 단 한 번, 제대로 들려준 이야기. |
 
-## Known issues in the English source (translated as written)
-- Act 3's last narration calls Act 4 "The Fourth Page"; act4.rpy titles it "The Doctor's Hour" (네 번째 페이지 / 박사의 시간).
-- Lines that look like leaked design notes are shown to players: the menu choice ending "Always available." (언제든 고를 수 있다.), the narration lines starting "END CARD:" (엔딩 카드:), and "Neutral and Bad Endings, and the Epilogue" (중립 엔딩과 배드 엔딩, 그리고 에필로그).
-- The gallery line for ending B says "you gave the hat away", but in the scene the Wanderer hands the hat over. The Korean reads 모자는 새 주인을 찾았다.
+## Issues in the English source
+
+The English inconsistencies once listed here were fixed in the English and in every language. See "Story fixes" in `localization/README.md`.
 
 ## Open questions for the creator
 - Official Korean names of the Futsu / Hyakume / Senju schools could not be verified. The last may be 센쥬 in HoYoverse's Korean text.
 - The official Korean name of the Shakkei Pavilion was not found. The game only says "The Pavilion", so 정자 is used.
 - Prologue "her": is it meant to be Nahida, Ei, or left open? The Korean leaves it open (그 여자).
-- Should the "END CARD:" prefixes and "Always available." be removed from the source in every language?

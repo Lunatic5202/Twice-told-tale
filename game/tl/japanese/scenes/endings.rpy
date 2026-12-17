@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/endings.rpy:11
 translate japanese ending_shared_beat_5055e1e8:
 
@@ -438,17 +437,6 @@ translate japanese ending_gnosis_box_084678ba:
     # echo "Put it away, Quill. Not because it’s harmless. Because you don’t know what question you asked it."
     echo "しまっておけ、羽ペン。害がないからじゃない。君がそれに何を問うたのか、君自身わかっていないからだ。"
 
-# game/scenes/endings.rpy:200
-translate japanese ending_gnosis_box_bedaa5d6:
-
-    # n "END CARD: THE GNOSIS BOX"
-    n "終幕：神の心の箱"
-
-# game/scenes/endings.rpy:201
-translate japanese ending_gnosis_box_ff139a7d:
-
-    # n "END CARD: You wanted to know what was inside. You never asked what opening it would make of you."
-    n "終幕：中に何があるのか、知りたかった。開けることで自分が何に変わるのかは、問いもしなかった。"
 
 # game/scenes/endings.rpy:222
 translate japanese ending_burned_pages_d0b5c770:
@@ -528,17 +516,6 @@ translate japanese ending_burned_pages_7559944d:
     # wanderer "Don’t. You don’t get to take it back just because you regret it."
     wanderer "やめろ。後悔したからって、なかったことにはできない。"
 
-# game/scenes/endings.rpy:243
-translate japanese ending_burned_pages_99f365dc:
-
-    # n "END CARD: BURNED PAGES"
-    n "終幕：焼け落ちたページ"
-
-# game/scenes/endings.rpy:244
-translate japanese ending_burned_pages_a5ce4cc1:
-
-    # n "END CARD: Some promises are broken by the people who make them. Others are broken by the moment we choose to leave. The page is gone. The promise is not."
-    n "終幕：約束は、交わした本人の手で破られることもある。立ち去ると決めた、その一瞬に破れることもある。ページは燃え尽きた。けれど約束は、消えていない。"
 
 # game/scenes/endings.rpy:266
 translate japanese ending_blank_page_bfd31ea2:
@@ -612,23 +589,6 @@ translate japanese ending_blank_page_bcabd07e:
     # wanderer "And if you write nothing, don’t call it mercy on our behalf. Let it be your choice—and let us be more than the thing you leave blank."
     wanderer "何も書かないなら、それを僕たちのための慈悲だなんて呼ぶな。君自身の選択にしろ――そして僕たちを、君が空白のまま残したものなんかで終わらせるな。"
 
-# game/scenes/endings.rpy:285
-translate japanese ending_blank_page_f8973fba:
-
-    # n "END CARD: BLANK PAGE"
-    n "終幕：白紙"
-
-# game/scenes/endings.rpy:286
-translate japanese ending_blank_page_b3200b01:
-
-    # n "END CARD: The story does not tell you what happened. For once, it does not pretend that silence is an answer."
-    n "終幕：物語は、何が起きたのかを語らない。今度ばかりは、沈黙を答えに見せかけることもしない。"
-
-# game/scenes/endings.rpy:288
-translate japanese ending_blank_page_1d20d6aa:
-
-    # n "Neutral and Bad Endings, and the Epilogue"
-    n "ノーマルエンドとバッドエンド、そしてエピローグ"
 
 # game/scenes/endings.rpy:308
 translate japanese ending_neutral_d3e669c5:
@@ -678,11 +638,6 @@ translate japanese ending_neutral_05047b20:
     # wanderer "Tea?"
     wanderer "茶でも飲むか？"
 
-# game/scenes/endings.rpy:321
-translate japanese ending_neutral_08f50be8:
-
-    # echo "You know I don’t like it sweet."
-    echo "甘いのは嫌いだって知ってるだろ。"
 
 # game/scenes/endings.rpy:322
 translate japanese ending_neutral_555cf390:
@@ -791,4 +746,29 @@ translate japanese ending_epilogue_87039d56:
 
     # n "TWICE-TOLD TALE"
     n "TWICE-TOLD TALE"
+
+
+# game/scenes/endings.rpy:200
+translate japanese ending_gnosis_box_52102821:
+
+    # n "You wanted to know what was inside. You never asked what opening it would make of you."
+    n "中に何があるのか、知りたかった。開けることで自分が何に変わるのかは、問いもしなかった。"
+
+# game/scenes/endings.rpy:242
+translate japanese ending_burned_pages_e87504ab:
+
+    # n "Some promises are broken by the people who make them. Others are broken by the moment we choose to leave. The page is gone. The promise is not."
+    n "約束は、交わした本人の手で破られることもある。立ち去ると決めた、その一瞬に破れることもある。ページは燃え尽きた。けれど約束は、消えていない。"
+
+# game/scenes/endings.rpy:283
+translate japanese ending_blank_page_abb6a13e:
+
+    # n "The story does not tell you what happened. For once, it does not pretend that silence is an answer."
+    n "物語は、何が起きたのかを語らない。今度ばかりは、沈黙を答えに見せかけることもしない。"
+
+# game/scenes/endings.rpy:317
+translate japanese ending_neutral_f13e6783:
+
+    # echo "You know I don’t like it bitter."
+    echo "苦いのは嫌いだって知ってるだろ。"
 

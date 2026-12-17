@@ -219,11 +219,11 @@ label act2_2_4:
 
     n "The Folio lies open between you. Its next page smells faintly of iron and salt. Nobody reaches for it until the rain changes direction."
 
-    n "The next page smells of iron, salt, and old smoke. Tatarasuna is waiting on the other side."
+    n "Tatarasuna is waiting on the other side."
     $ set_page(18, 12)
-    n "DAY 12 · INTERLUDE · The Akademiya Corridor (18 pages left)"
     scene bg green_corridor
     with slide_left
+    $ show_title(_("DAY 12 · INTERLUDE\nThe Akademiya Corridor"))
     play music audio.rumors fadein 2.0  # “Rumors”: a clarinet, thin and wary.
     # Two students whisper at a window.
     student "...a Fatui doctor. Asking about old Irminsul records. Nobody’s seen his face."
@@ -430,19 +430,22 @@ label act2_2_11:
         echo "Quill—"
         mc "I said no."
     elif _sel_4 == 'B':
-        # The page locks. The Echo freezes with his hand a finger-width from it. A page in the
+        n "The page locks. The Echo freezes, his hand a finger-width from it. Deeper in the Folio, another page curls and burns."
+        $ set_page(pages_left - 1)
         echo "(slowly) You held me still."
         echo "You held me still."
     elif _sel_4 == 'C':
-        # She steps back. The Wanderer crosses the threshold completely, for the first time,
-        # In all three cases, the Wanderer arrives in the next beat.
-        wanderer "I did that."
-        wanderer "I reached for the page and I tore myself out of it. I thought I’d fix it. The world just wrote itself again, the same, without me. Every person I’d hurt was still hurt. Niwa was still dead."
-        wanderer "The only thing that changed was that I had to come back and live with it. Alone. With no one who knew my name."
-        echo "(hoarse) Then what was any of it for?"
-        wanderer "I don’t know. I’m still looking for that. But I can tell you the answer isn’t going away."
-        # The Echo’s knees go. The Wanderer goes down with him, one hand still around his arm. The ink beneath them steadies.
-        play music audio.warm_table fadein 3.0
+        # She steps back. The Wanderer crosses the threshold completely, for the first time.
+        pass
+
+    # In all three cases, the Wanderer arrives in the next beat.
+    wanderer "I did that."
+    wanderer "I reached for the page and I tore myself out of it. I thought I’d fix it. The world just wrote itself again, the same, without me. Every person I’d hurt was still hurt. Niwa was still dead."
+    wanderer "The only thing that changed was that I had to come back and live with it. Alone. With no one who knew my name."
+    echo "(hoarse) Then what was any of it for?"
+    wanderer "I don’t know. I’m still looking for that. But I can tell you the answer isn’t going away."
+    # The Echo’s knees go. The Wanderer goes down with him, one hand still around his arm. The ink beneath them steadies.
+    play music audio.warm_table fadein 3.0
 
 label act2_2_12:
     # DAY 17 · SCENE 2.12 · The Archive Annex · Dawn
@@ -476,8 +479,8 @@ label act2_2_12:
     elif _sel_5 == 'C':
         echo "(startled) ...You’d follow me."
         mc "Into a furnace, apparently."
-        # END OF PAGE-WALK TWO
-    n "Act 2, Page-Walk Three: The Boy. A promise made by a child, and the life that cannot keep it. All three of you enter together."
+
+    # END OF PAGE-WALK TWO
 
 label act2_2_13:
     # DAY 18 · SCENE 2.13 · The Margin Door, Third Page
@@ -636,7 +639,6 @@ label act2_2_17:
     nahida "And the Doctor is in Sumeru City. He asked for the archive by name."
     stop music fadeout 1.0
     # END OF ACT 2
-    n "Act 3: The Second Box The Doctor wants the Folio. Everyone has a price, and he knows yours."
 
     jump act3_3_1
 

@@ -1,5 +1,4 @@
-﻿# TODO: Translation updated at 2026-12-17 19:55
-
+﻿
 # game/scenes/act3.rpy:13
 translate korean act3_3_1_487b08ac:
 
@@ -60,11 +59,6 @@ translate korean act3_3_1_42726767:
     # wanderer "Then we don’t leave it in his hands."
     wanderer "그럼 그자 손에 둘 순 없지."
 
-# game/scenes/act3.rpy:46
-translate korean act3_3_1_0de887cf:
-
-    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science tonight. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
-    note "기록관. 쓰다 만 제 책은 훔쳐 가시고 장부만 남겨 주셨더군요. 오늘 밤 과학관으로 오십시오. 혼자 오지 않으시면 신의 마음은 제 서랍에서 나오지 않습니다. 그저 이야기를 나누고 싶을 뿐입니다. ―D."
 
 # game/scenes/act3.rpy:48
 translate korean act3_3_1_ed37e38b:
@@ -84,11 +78,6 @@ translate korean act3_3_1_d04d8741:
     # wanderer "I know. I’m not taking it from you."
     wanderer "알아. 너한테서 뺏으려는 거 아니야."
 
-# game/scenes/act3.rpy:56
-translate korean act3_3_1_0de887cf_1:
-
-    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science tonight. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
-    note "기록관. 쓰다 만 제 책은 훔쳐 가시고 장부만 남겨 주셨더군요. 오늘 밤 과학관으로 오십시오. 혼자 오지 않으시면 신의 마음은 제 서랍에서 나오지 않습니다. 그저 이야기를 나누고 싶을 뿐입니다. ―D."
 
 # game/scenes/act3.rpy:62
 translate korean act3_3_1_7b66b21a:
@@ -108,11 +97,6 @@ translate korean act3_3_1_6e747790:
     # echo "(a sound that is almost a laugh) Don’t. Don’t make it ours now."
     echo "(웃음에 가까운 소리를 내며) 그러지 마. 이제 와서 ‘우리’ 거라고 하지 마."
 
-# game/scenes/act3.rpy:69
-translate korean act3_3_1_0de887cf_2:
-
-    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science tonight. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
-    note "기록관. 쓰다 만 제 책은 훔쳐 가시고 장부만 남겨 주셨더군요. 오늘 밤 과학관으로 오십시오. 혼자 오지 않으시면 신의 마음은 제 서랍에서 나오지 않습니다. 그저 이야기를 나누고 싶을 뿐입니다. ―D."
 
 # game/scenes/act3.rpy:76
 translate korean act3_3_2_a50ea3a2:
@@ -222,23 +206,6 @@ translate korean act3_3_2_9e8d72ea:
     # mc "I won’t ask you to be anyone else."
     mc "너한테 다른 누가 되라고는 안 할게."
 
-# game/scenes/act3.rpy:116
-translate korean act3_3_2_6d613602:
-
-    # wanderer "You came without telling us. I can see that."
-    wanderer "말도 없이 나섰군. 다 보여."
-
-# game/scenes/act3.rpy:117
-translate korean act3_3_2_11259793:
-
-    # echo "And you still brought the book. That’s enough for him."
-    echo "그러면서 책은 또 챙겼네. 그자한텐 그거면 충분하지."
-
-# game/scenes/act3.rpy:131
-translate korean act3_3_2b_71cf1cbf:
-
-    # n "The case sits in the middle of the table. Nobody has touched it since the courier left. The room has arranged itself around it: three cups, three chairs, and one thing none of them will name."
-    n "상자는 탁자 한가운데 놓여 있다. 전달자가 떠난 뒤로 아무도 손대지 않았다. 방 안의 모든 것이 그것을 중심으로 자리를 잡았다. 찻잔 셋, 의자 셋, 그리고 누구도 입에 올리지 않는 것 하나."
 
 # game/scenes/act3.rpy:133
 translate korean act3_3_2b_5d0e6155:
@@ -390,11 +357,6 @@ translate korean act3_3_2b_0bb35c82:
     # echo "And yet it sounds like something I would have said."
     echo "그런데 묘하게 내가 했을 법한 말이군."
 
-# game/scenes/act3.rpy:170
-translate korean act3_3_2b_437c6d4d:
-
-    # n "Outside, the Akademiya bells mark the hour. The case remains closed. For the first time since it arrived, nobody is waiting for it to open."
-    n "밖에서 교령원의 종이 정시를 알린다. 상자는 닫힌 그대로다. 상자가 도착한 뒤 처음으로, 아무도 그것이 열리기를 기다리지 않는다."
 
 # game/scenes/act3.rpy:182
 translate korean act3_3_3_b32da5df:
@@ -420,17 +382,6 @@ translate korean act3_3_3_99fe05d1:
     # dottore "I’m looking at the room. You happen to be the most interesting thing missing from it."
     dottore "방을 보고 있는 겁니다. 그쪽이 마침, 이 방에서 빠진 것 중 가장 흥미로울 뿐이지요."
 
-# game/scenes/act3.rpy:188
-translate korean act3_3_3_e84bd7c8:
-
-    # n "You came alone. The corridor behind you is empty. Somewhere beyond the wall, a second lock turns."
-    n "혼자 왔다. 등 뒤의 복도는 텅 비어 있다. 벽 너머 어딘가에서 두 번째 자물쇠가 돌아간다."
-
-# game/scenes/act3.rpy:189
-translate korean act3_3_3_ea9b8df9:
-
-    # n "The Doctor notices you listening and says nothing."
-    n "박사는 귀를 기울이는 기척을 알아채고도 아무 말 하지 않는다."
 
 # game/scenes/act3.rpy:190
 translate korean act3_3_3_bcba07cd:
@@ -636,11 +587,6 @@ translate korean act3_3_4_68ec10d7:
     # mc "I don't."
     mc "후회할 일 없어."
 
-# game/scenes/act3.rpy:274
-translate korean act3_3_4_c01b2efd:
-
-    # n "Footsteps stop beyond the glass. The Wanderer and Echo must have followed after all; neither looks pleased to have been right about the trap."
-    n "유리 너머에서 발소리가 멎는다. 방랑자와 잔향이 결국 따라온 모양이다. 함정이라는 예상이 들어맞았는데도 둘 다 조금도 기뻐 보이지 않는다."
 
 # game/scenes/act3.rpy:275
 translate korean act3_3_4_b87f1ef1:
@@ -955,10 +901,10 @@ translate korean act3_3_6b_a53b8a56:
     mc "무슨 일이 있었는지 증명할 수 있어요?"
 
 # game/scenes/act3.rpy:423
-translate korean act3_3_6b_255c773b:
+translate korean act3_3_6b_1aa82761:
 
-    # tighnari "I can prove the glass was broken from the inside. I can prove the Doctor removed the case before the guards arrived. I cannot prove what the witnesses saw when the two of them stood together."
-    tighnari "유리가 안쪽에서 깨졌다는 건 증명할 수 있어요. 경비가 오기 전에 박사가 상자를 치웠다는 것도요. 하지만 두 사람이 나란히 섰을 때 목격자들이 뭘 봤는지는 증명 못 해요."
+    # tighnari "I can prove the glass was broken from the inside. I can prove the Doctor took the Gnosis out of the case before the guards arrived. I cannot prove what the witnesses saw when the two of them stood together."
+    tighnari "유리가 안쪽에서 깨졌다는 건 증명할 수 있어요. 경비가 오기 전에 박사가 상자에서 신의 마음을 빼 갔다는 것도요. 하지만 두 사람이 나란히 섰을 때 목격자들이 뭘 봤는지는 증명 못 해요."
 
 # game/scenes/act3.rpy:424
 translate korean act3_3_6b_f259d7ff:
@@ -1188,11 +1134,6 @@ translate korean act3_3_7_f57df91d:
     # echo "He’s already writing."
     echo "그자가 벌써 쓰기 시작했어."
 
-# game/scenes/act3.rpy:488
-translate korean act3_3_7_1be55fc1:
-
-    # n "Act 4: The Fourth Page Two confessions and one dawn. The Rule of Three says a thing changes on the fourth."
-    n "4막: 네 번째 페이지 ― 두 번의 고백, 그리고 한 번의 새벽. 삼세번의 법칙에 따르면, 세 번 되풀이된 일은 네 번째에 바뀐다."
 
 translate korean strings:
 
@@ -1332,7 +1273,70 @@ translate korean strings:
     old "Tell the Wanderer that guilt cannot be his only way forward."
     new "방랑자에게 죄책감만이 나아갈 길은 아니라고 말한다."
 
+
+# game/scenes/act3.rpy:46
+translate korean act3_3_1_36a5e5e0:
+
+    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
+    note "기록관. 쓰다 만 제 책은 훔쳐 가시고 장부만 남겨 주셨더군요. 모레 밤 과학관으로 오십시오. 혼자 오지 않으시면 신의 마음은 제 서랍에서 나오지 않습니다. 그저 이야기를 나누고 싶을 뿐입니다. ―D."
+
+# game/scenes/act3.rpy:56
+translate korean act3_3_1_36a5e5e0_1:
+
+    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
+    note "기록관. 쓰다 만 제 책은 훔쳐 가시고 장부만 남겨 주셨더군요. 모레 밤 과학관으로 오십시오. 혼자 오지 않으시면 신의 마음은 제 서랍에서 나오지 않습니다. 그저 이야기를 나누고 싶을 뿐입니다. ―D."
+
+# game/scenes/act3.rpy:69
+translate korean act3_3_1_36a5e5e0_2:
+
+    # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
+    note "기록관. 쓰다 만 제 책은 훔쳐 가시고 장부만 남겨 주셨더군요. 모레 밤 과학관으로 오십시오. 혼자 오지 않으시면 신의 마음은 제 서랍에서 나오지 않습니다. 그저 이야기를 나누고 싶을 뿐입니다. ―D."
+
+# game/scenes/act3.rpy:116
+translate korean act3_3_2_dba51759:
+
+    # wanderer "You’ve already decided something. I can see that."
+    wanderer "벌써 뭔가 정했군. 다 보여."
+
+# game/scenes/act3.rpy:117
+translate korean act3_3_2_3fe04bf1:
+
+    # echo "Whatever it is, you’ll bring the book. That’s enough for him."
+    echo "뭐가 됐든 책은 챙겨 가겠지. 그자한텐 그거면 충분해."
+
+# game/scenes/act3.rpy:131
+translate korean act3_3_2b_5efa5a33:
+
+    # n "The case sits in the middle of the table. Nobody has touched it since the lid closed on that violet glow. The room has arranged itself around it: three cups, three chairs, and one thing none of them will name."
+    n "상자는 탁자 한가운데 놓여 있다. 보랏빛을 가두고 뚜껑이 닫힌 뒤로 아무도 손대지 않았다. 방 안의 모든 것이 그것을 중심으로 자리를 잡았다. 찻잔 셋, 의자 셋, 그리고 누구도 입에 올리지 않는 것 하나."
+
+# game/scenes/act3.rpy:170
+translate korean act3_3_2b_c66fb50e:
+
+    # n "Outside, the Akademiya bells mark the hour. The lid stays shut. For the first time since it arrived, nobody is waiting to open it again."
+    n "밖에서 교령원의 종이 정시를 알린다. 뚜껑은 닫힌 그대로다. 상자가 도착한 뒤 처음으로, 아무도 그것을 다시 열 때만 기다리고 있지 않다."
+
+# game/scenes/act3.rpy:184
+translate korean act3_3_3_d94ec83c:
+
+    # n "You told no one. The Echo came anyway, because the book did. The Wanderer came after the Echo, and caught up at the last door."
+    n "아무에게도 말하지 않았다. 그래도 잔향은 따라왔다. 책이 왔으니까. 방랑자는 잔향을 뒤쫓아 와서 마지막 문 앞에서 따라잡았다."
+
+# game/scenes/act3.rpy:185
+translate korean act3_3_3_a0edd439:
+
+    # n "Somewhere beyond the wall, a second lock turns. The Doctor notices you listening and says nothing."
+    n "벽 너머 어딘가에서 두 번째 자물쇠가 돌아간다. 박사는 귀를 기울이는 기척을 알아채고도 아무 말 하지 않는다."
+
+# game/scenes/act3.rpy:274
+translate korean act3_3_4_3cf79caa:
+
+    # n "Beyond the glass, the Wanderer and the Echo stand where the Doctor left them. Neither looks pleased to have been right about the trap."
+    n "유리 너머, 방랑자와 잔향은 박사가 남겨 두고 간 자리에 서 있다. 함정이라는 예상이 들어맞았는데도 둘 다 조금도 기뻐 보이지 않는다."
+
+translate korean strings:
+
     # game/scenes/act3.rpy:471
-    old "DAY 27 · SCENE 3.7\nThe Rooftop of the Annex · Evening"
-    new "27일째 · 장면 3.7\n별관 옥상 · 저녁"
+    old "DAY 27 · SCENE 3.7\nThe Akademiya Rooftop · Evening"
+    new "27일째 · 장면 3.7\n교령원 옥상 · 저녁"
 
