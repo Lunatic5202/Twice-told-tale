@@ -379,7 +379,7 @@ testcase ending_menu_routes:
     $ store.promise_broken = False
     run Jump("act4_4_4")
     advance until screen "choice"
-    click expression 'Hand the pen to the Doctor. Always available.'
+    click expression 'Hand the pen to the Doctor.'
     advance
     run Function(_assert_ending_seen, "archivist")
 

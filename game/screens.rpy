@@ -239,11 +239,11 @@ screen choice(items):
                     if persistent.reduce_motion:
                         textbutton i.caption:
                             action i.action
-                            text_size (26 if len(i.caption) <= 25 else 20 if len(i.caption) <= 35 else 18 if len(i.caption) <= 45 else 16 if len(i.caption) <= 60 else 14)
+                            text_size choice_text_size(i.caption)
                     else:
                         textbutton i.caption:
                             action i.action
-                            text_size (26 if len(i.caption) <= 25 else 20 if len(i.caption) <= 35 else 18 if len(i.caption) <= 45 else 16 if len(i.caption) <= 60 else 14)
+                            text_size choice_text_size(i.caption)
                             at choice_in(idx * 0.06), focus_lift
 
 
@@ -261,8 +261,10 @@ style choice_button is default:
     properties gui.button_properties("choice_button")
     xsize gui.choice_button_width
     xminimum 0
-    yminimum 64
-    padding (32, 14)
+    ## Same height as the button art, so a two-line choice or a tall CJK
+    ## line stays inside it; the text is centred vertically.
+    ysize 66
+    padding (32, 0)
     background Transform("gui/choice_genshin.png", xysize=(gui.choice_button_width, 66))
     hover_background Transform("gui/choice_hover_genshin.png", xysize=(gui.choice_button_width, 66))
     insensitive_background Transform("gui/choice_genshin.png", xysize=(gui.choice_button_width, 66))
@@ -273,6 +275,7 @@ style choice_button_text is default:
     hover_color "#fff4d2"
     insensitive_color "#777777"
     xoffset 20
+    yalign 0.5
     yoffset 6
     xalign 0.5
     text_align 0.5
@@ -538,7 +541,7 @@ screen main_menu():
                 xalign 1.0
                 at rise_in(0.4, 0, 0.8)
 
-            text "Thirty days. Thirty pages.":
+            text _("Thirty days. Thirty pages."):
                 style "main_menu_tagline"
                 xalign 1.0
                 at rise_in(0.5, 8, 0.7)
@@ -955,6 +958,8 @@ screen preferences():
                         label _("Display")
                         textbutton _("Window") action Preference("display", "window")
                         textbutton _("Fullscreen") action Preference("display", "fullscreen")
+
+                use language_picker
 
                 vbox:
                     style_prefix "check"

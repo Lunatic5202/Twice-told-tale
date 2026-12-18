@@ -478,7 +478,7 @@ screen achievement_unlocked_notify(title="", description="", emblem="✧"):
                 spacing 2
                 yalign 0.5
 
-                text "[title]":
+                text "[title!t]":
                     font gui.title_font
                     size 20
                     color "#fff0c9"
@@ -486,7 +486,7 @@ screen achievement_unlocked_notify(title="", description="", emblem="✧"):
                 add "gui/overlay/rule_gold.png":
                     xysize (300, 1)
 
-                text "[description]":
+                text "[description!t]":
                     font gui.interface_text_font
                     size 14
                     color "#d7d0c2"
@@ -519,9 +519,14 @@ screen page_counter():
             xalign 0.99
             yalign 0.015
             padding (16, 8)
-            text "[pages_left] PAGES LEFT":
-                size 20
-                color "#d8d0c0"
+            if pages_left == 1:
+                text _("LAST PAGE"):
+                    size 20
+                    color "#d8d0c0"
+            else:
+                text _("[pages_left] PAGES LEFT"):
+                    size 20
+                    color "#d8d0c0"
 
 
 ## ----------------------------------------------------------------------------

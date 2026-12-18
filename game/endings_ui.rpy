@@ -40,7 +40,7 @@ screen ending_card(code="", title="", tone="", line=""):
         spacing 6
 
         if code:
-            text "ENDING " + code:
+            text _("ENDING [code]"):
                 xalign 0.5
                 size 24
                 color "#8a8290"

@@ -285,7 +285,7 @@ label splashscreen:
     play music audio.marginalia fadein 2.0
 
     ## Act one: the byline fades in and out.
-    show expression Text("Made by Lunatic", style="splash_byline_text") as byline at splash_byline
+    show expression Text(_("Made by Lunatic"), style="splash_byline_text") as byline at splash_byline
     with None
     $ renpy.pause(2.6, hard=False)
     hide byline
