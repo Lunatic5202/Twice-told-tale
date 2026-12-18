@@ -49,6 +49,9 @@ Every adapted joke and pun is listed in `notes/<language>/`.
   characters as double width (`choice_text_size` in
   `game/localization.rpy`), so long CJK choices shrink like long English
   ones. English sizes are unchanged.
+- Choice buttons are now exactly as tall as their art, with the text centred,
+  so a choice that wraps to two lines (one in English, one in Japanese) and
+  the taller CJK lines stay inside the button instead of spilling past it.
 - 26 menu choices (mostly Japanese and Korean) were reworded shorter so none
   wraps more than its English original.
 - The Japanese "Accessibility Options" label is shortened to アクセシビリティ

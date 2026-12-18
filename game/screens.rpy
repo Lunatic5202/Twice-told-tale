@@ -261,8 +261,10 @@ style choice_button is default:
     properties gui.button_properties("choice_button")
     xsize gui.choice_button_width
     xminimum 0
-    yminimum 64
-    padding (32, 14)
+    ## Same height as the button art, so a two-line choice or a tall CJK
+    ## line stays inside it; the text is centred vertically.
+    ysize 66
+    padding (32, 0)
     background Transform("gui/choice_genshin.png", xysize=(gui.choice_button_width, 66))
     hover_background Transform("gui/choice_hover_genshin.png", xysize=(gui.choice_button_width, 66))
     insensitive_background Transform("gui/choice_genshin.png", xysize=(gui.choice_button_width, 66))
@@ -273,6 +275,7 @@ style choice_button_text is default:
     hover_color "#fff4d2"
     insensitive_color "#777777"
     xoffset 20
+    yalign 0.5
     yoffset 6
     xalign 0.5
     text_align 0.5
