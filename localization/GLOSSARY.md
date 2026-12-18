@@ -76,3 +76,47 @@ false name), not an official Genshin place.
 
 These are set by the translators of each language; the table in each
 language's notes file lists them.
+
+## Traditional Chinese, Spanish and Brazilian Portuguese
+
+The same terms for the second group of languages. Genshin names follow the
+official Traditional Chinese, Spanish and Portuguese game text. Spanish is
+neutral Latin American Spanish; Portuguese is Brazilian.
+
+| English | 繁體中文 | Español | Português (Brasil) |
+|---|---|---|---|
+| Wanderer / the Wanderer | 流浪者 | Trotamundos / el Trotamundos | Andarilho / o Andarilho |
+| Scaramouche (name box) | 散兵 | Scaramouche | Scaramouche |
+| the Echo | 回響 | el Eco | o Eco |
+| Balladeer | 散兵 | el Balladeer | o Balladeer |
+| Nahida | 納西妲 | Nahida | Nahida |
+| Dottore / the Doctor | 多托雷 / 博士 | Dottore / el Doctor | Dottore / o Doutor |
+| Tighnari / Cyno | 提納里 / 賽諾 | Tighnari / Cyno | Tighnari / Cyno |
+| Yae Miko / Ei | 八重神子 / 影 | Yae Miko / Ei | Yae Miko / Ei |
+| the Shogun / Raiden | 雷電將軍 / 雷電 | la Shogun / Raiden | a Shogun / Raiden |
+| Escher / Niwa / Katsuragi | 埃舍爾 / 丹羽 / 桂木 | Escher / Niwa / Katsuragi | Escher / Niwa / Katsuragi |
+| The Puppet / The Boy | 人偶 / 少年 | la Marioneta / el Niño | a Marionete / o Menino |
+| Kabukimono | 傾奇者 | Kabukimono | Kabukimono |
+| Worker / Student | 工人 / 學生 | Obrero / Estudiante | Operário / Estudante |
+| Margin Note / New Line / Note | 頁邊批註 / 新的一行 / 字條 | Nota al margen / Línea nueva / Nota | Nota de margem / Linha nova / Bilhete |
+| Quill (nickname for the heroine) | 羽筆 | Plumilla | Peninha |
+| the Pen | 筆 | la Pluma | a Pena |
+| scribbler | 寫字的 | garabateadora | rabiscadora |
+| the Folio / Folio Zero | 書冊 / 零號書冊 | el Folio / Folio Cero | o Fólio / Fólio Zero |
+| page / pages (the 30-day counter) | 頁 | página / páginas | página / páginas |
+| the Margin Door / margin | 頁邊之門 / 頁邊 | la Puerta del Margen / margen | a Porta da Margem / margem |
+| Archivist (Dottore's name for her) | 檔案員 | Archivista | Arquivista |
+| senior archivists / apprentice | 資深檔案員 / 學徒 | archivistas mayores / aprendiz | arquivistas seniores / aprendiz |
+| the Archive Annex | 檔案館附樓 | el Anexo del Archivo | o Anexo do Arquivo |
+| MEND WHAT IS TORN. DO NOT ALTER THE TEXT. | 修補破損，勿改原文。 | REMIENDA LO ROTO. NO ALTERES EL TEXTO. | REMENDE O QUE ESTÁ RASGADO. NÃO ALTERE O TEXTO. |
+| mend / mender | 修補 / 修書人 | remendar / remendadora | remendar / remendeira |
+| Sumeru / Sumeru City | 須彌 / 須彌城 | Sumeru / Ciudad de Sumeru | Sumeru / Cidade de Sumeru |
+| the Akademiya / Hall of Science | 教令院 / 科學館 | la Akademiya / la Sala de Ciencias | a Akademiya / o Salão de Ciências |
+| Inazuma / Tatarasuna | 稻妻 / 踏韝砂 | Inazuma / Tatarasuna | Inazuma / Tatarasuna |
+| Irminsul / Gnosis | 世界樹 / 神之心 | Irminsul / Gnosis | Irminsul / Gnosis |
+| the Fatui / Harbinger | 愚人眾 / 執行官 | los Fatui / Heraldo | os Fatui / Mensageiro |
+| Lesser Lord Kusanali / God of Wisdom | 小吉祥草王 / 智慧之神 | Kusanali / Diosa de la Sabiduría | Kusanali / Deusa da Sabedoria |
+
+"Quill" and "the Pen" must stay two different words, because Act 4 pays them
+off: "It was never a pen. It is the quill you mended page eleven with." In
+Spanish that becomes la Pluma and Plumilla, in Portuguese a Pena and Peninha.

@@ -3,8 +3,8 @@
 
 Each font keeps every character the game's translation for that language
 uses, plus a standard character set so names typed by the player still show:
-GB2312 for Simplified Chinese, JIS X 0208 for Japanese, and every Hangul
-syllable for Korean.
+GB2312 for Simplified Chinese, common Big5 for Traditional Chinese, JIS X 0208
+for Japanese, and every Hangul syllable for Korean.
 
 Usage (needs fontTools: pip install fonttools):
     python3 tools/subset_cjk_fonts.py /path/to/NotoSerifCJK-Regular.ttc /path/to/NotoSerifCJK-Bold.ttc
@@ -24,6 +24,7 @@ OUT = ROOT / "game" / "gui" / "fonts" / "cjk"
 # Index of each region inside the Noto Serif CJK collection.
 LANGS = {
     "schinese": ("SC", 2),
+    "tchinese": ("TC", 3),
     "japanese": ("JP", 0),
     "korean": ("KR", 1),
 }
@@ -43,6 +44,8 @@ def double_byte_charset(codec, leads, trails):
 def standard_charset(lang):
     if lang == "schinese":
         return double_byte_charset("gb2312", range(0xA1, 0xF8), range(0xA1, 0xFF))
+    if lang == "tchinese":
+        return double_byte_charset("big5", range(0xA4, 0xC7), list(range(0x40, 0x7F)) + list(range(0xA1, 0xFF)))
     if lang == "japanese":
         return double_byte_charset("euc_jp", range(0xA1, 0xF5), range(0xA1, 0xFF))
     chars = {chr(c) for c in range(0xAC00, 0xD7A4)}  # Hangul syllables

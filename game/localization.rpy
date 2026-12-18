@@ -14,6 +14,7 @@
 
 define cjk_font = {
     "schinese": ("gui/fonts/cjk/NotoSerifSC-Regular.otf", "gui/fonts/cjk/NotoSerifSC-Bold.otf"),
+    "tchinese": ("gui/fonts/cjk/NotoSerifTC-Regular.otf", "gui/fonts/cjk/NotoSerifTC-Bold.otf"),
     "japanese": ("gui/fonts/cjk/NotoSerifJP-Regular.otf", "gui/fonts/cjk/NotoSerifJP-Bold.otf"),
     "korean": ("gui/fonts/cjk/NotoSerifKR-Regular.otf", "gui/fonts/cjk/NotoSerifKR-Bold.otf"),
     }
@@ -24,8 +25,11 @@ define cjk_font = {
 define language_choices = [
     (None, "English", gui.interface_text_font),
     ("schinese", "简体中文", cjk_font["schinese"][0]),
+    ("tchinese", "繁體中文", cjk_font["tchinese"][0]),
     ("japanese", "日本語", cjk_font["japanese"][0]),
     ("korean", "한국어", cjk_font["korean"][0]),
+    ("spanish", "Español", gui.interface_text_font),
+    ("portuguese", "Português (Brasil)", gui.interface_text_font),
     ]
 
 init python:
@@ -71,18 +75,25 @@ screen language_picker():
                 text_font font
 
 ## On the very first launch, open the game in the player's system language when
-## we have it (Chinese of any region gets Simplified Chinese). Later launches
+## we have it (Chinese from Taiwan, Hong Kong or Macau gets Traditional Chinese,
+## any other Chinese gets Simplified; any Spanish or Portuguese region gets the
+## Latin American Spanish or Brazilian Portuguese translation). Later launches
 ## keep whatever the player last picked in Preferences.
 define config.enable_language_autodetect = True
 
 init python:
 
     def _locale_to_language(locale, region):
+        locale = (locale or "").lower()
+        if locale == "zh" and (region or "").lower() in ("tw", "hk", "mo", "hant"):
+            return "tchinese"
         return {
             "zh": "schinese",
             "ja": "japanese",
             "ko": "korean",
-            }.get((locale or "").lower())
+            "es": "spanish",
+            "pt": "portuguese",
+            }.get(locale)
 
     config.locale_to_language_function = _locale_to_language
 

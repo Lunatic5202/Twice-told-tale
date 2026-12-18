@@ -1,9 +1,11 @@
 # Localization
 
-Twice Told Tale ships in English, Simplified Chinese (`schinese`), Japanese
-(`japanese`) and Korean (`korean`). Players pick a language under
+Twice Told Tale ships in English, Simplified Chinese (`schinese`),
+Traditional Chinese (`tchinese`, written for Taiwan and Hong Kong readers),
+Japanese (`japanese`), Korean (`korean`), Latin American Spanish (`spanish`)
+and Brazilian Portuguese (`portuguese`). Players pick a language under
 **Preferences → Language**; on first launch the game picks one from the
-system locale.
+system locale (Chinese for Taiwan, Hong Kong and Macau gets Traditional).
 
 The goal is localization, not literal translation: jokes, puns, tone,
 honorifics and speech levels are rewritten so they land for a native reader.
@@ -14,7 +16,7 @@ Every adapted joke and pun is listed in `notes/<language>/`.
 | Path | What it is |
 | --- | --- |
 | `game/tl/<language>/` | Ren'Py translation files (dialogue, menus, interface strings) |
-| `game/tl/<language>/fonts.rpy` | Font and line-breaking setup for that language |
+| `game/tl/<language>/fonts.rpy` | Font and line-breaking setup for the Chinese, Japanese and Korean languages (Spanish and Portuguese use the game's own fonts) |
 | `game/localization.rpy` | Language picker screen, CJK font mapping, locale autodetect, choice text sizing |
 | `game/gui/fonts/cjk/` | Noto Serif CJK subsets (SIL Open Font License, see `OFL.txt`) |
 | `tools/subset_cjk_fonts.py` | Rebuilds those subsets |
@@ -39,12 +41,12 @@ Every adapted joke and pun is listed in `notes/<language>/`.
    The two `.ttc` files come from
    https://github.com/notofonts/noto-cjk (Serif, OTC). Each subset keeps
    every character the translations use plus the common national sets
-   (GB2312, JIS X 0208, all modern Hangul), so small edits rarely need a
+   (GB2312, common Big5, JIS X 0208, all modern Hangul), so small edits rarely need a
    rebuild.
 
 ## Text fit
 
-- Dialogue: every line fits the three-line textbox in all three languages.
+- Dialogue: every line fits the three-line textbox in all six languages.
 - Menu choices: the choice text size now counts Chinese, Japanese and Korean
   characters as double width (`choice_text_size` in
   `game/localization.rpy`), so long CJK choices shrink like long English
@@ -54,13 +56,15 @@ Every adapted joke and pun is listed in `notes/<language>/`.
   the taller CJK lines stay inside the button instead of spilling past it.
 - 26 menu choices (mostly Japanese and Korean) were reworded shorter so none
   wraps more than its English original.
+- Spanish and Portuguese choices are sized by the same rule as English, and
+  none wraps past two lines.
 - The Japanese "Accessibility Options" label is shortened to アクセシビリティ
   so it fits on one line in Preferences.
 
 ## Story fixes
 
 An audit of the English found these inconsistencies. Each one is fixed in the
-English and in all three translations.
+English and in every translation.
 
 - **1.2:** the Echo's "You look well." and Tighnari's "Should we have?" did
   not answer each other. Now "You don't remember me." / "Should I?".
