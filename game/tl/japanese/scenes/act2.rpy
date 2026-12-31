@@ -23,6 +23,12 @@ translate japanese act2_2_1_8c5f7d0b:
     # nahida "If the ink cracks, stop. It means someone is being hurt. I cannot always tell who."
     nahida "インクにひびが入ったら、そこで止まって。誰かが傷ついている合図よ。それが誰なのか、わたしにもわからないことがあるの。"
 
+# game/scenes/act2.rpy:21
+translate japanese act2_2_1_194f955f:
+
+    # n "Ahead, a wooden veranda emerges from the mist. A hidden mansion, half swallowed by moss and ferns. A single lantern burns inside."
+    n "行く手の霧の中から、木の縁側が浮かび上がる。苔と羊歯に半ば呑まれた、隠された屋敷。中に、灯りがひとつだけともっている。"
+
 # game/scenes/act2.rpy:19
 translate japanese act2_2_1_4cd73b04:
 
@@ -59,6 +65,12 @@ translate japanese act2_2_1_be6093e8:
     # echo "I had time."
     echo "時間だけはあったんだ。"
 
+# game/scenes/act2.rpy:32
+translate japanese act2_2_1_05a6dccc:
+
+    # n "The Wanderer stops at the last step of the veranda. He does not cross the threshold. His hand rests on the doorframe, white-knuckled."
+    n "放浪者は、縁側に上がる最後の一段で足を止めた。敷居は越えない。戸の枠にかけた手は、指の節が白くなっている。"
+
 # game/scenes/act2.rpy:26
 translate japanese act2_2_1_fc9f6659:
 
@@ -89,11 +101,23 @@ translate japanese act2_2_1_09822279:
     # n "The Wanderer looks down, as if the step has personally betrayed him."
     n "放浪者は足もとに目を落とす。まるでその踏み段に、手ひどく裏切られでもしたかのように。"
 
+# game/scenes/act2.rpy:40
+translate japanese act2_2_1_d2143ae8:
+
+    # n "The Echo walks in. You follow."
+    n "残響が中へ入っていく。その後に続く。"
+
 # game/scenes/act2.rpy:42
 translate japanese act2_2_2_7a6c7140:
 
     # echo "(very quiet) Hm. They made me smaller than I remember."
     echo "（ごく小さく）ふん。記憶よりずいぶん小さく作られてるな。"
+
+# game/scenes/act2.rpy:52
+translate japanese act2_2_2_b48f523f:
+
+    # n "Footsteps. The screens slide open. Two women enter. One in purple and silver, her expression a grief held very still. The other in white and red, ears forward, a small curve to her mouth."
+    n "足音。障子が開き、女がふたり入ってくる。ひとりは紫と銀の装い。その顔には、じっと動かぬよう押しとどめた悲しみがある。もうひとりは白と紅の装い。耳を前に向け、口元に小さな笑みを浮かべている。"
 
 # game/scenes/act2.rpy:48
 translate japanese act2_2_2_15948a3e:
@@ -136,6 +160,12 @@ translate japanese act2_2_2_4ef084ad:
 
     # miko "No. But it will be his problem if you leave him here."
     miko "ええ。でも、ここに置いていけば、困るのはこの子のほうよ。"
+
+# game/scenes/act2.rpy:69
+translate japanese act2_2_2_e878318c:
+
+    # n "Ei kneels. Her hand hovers over the puppet’s face and does not touch it."
+    n "影が膝をつく。その手は人形の顔の上で止まったまま、触れようとしない。"
 
 # game/scenes/act2.rpy:61
 translate japanese act2_2_2_603e02cd:
@@ -185,6 +215,12 @@ translate japanese act2_2_2_260fc443:
     # ei "(a long breath) Then he will have rest."
     ei "（長く息をついて）ならば、安らぎを得られよう。"
 
+# game/scenes/act2.rpy:80
+translate japanese act2_2_2_d7855142:
+
+    # n "She takes a small gold feather from her sleeve and presses it into the sleeper’s hand. His fingers curl around it without waking."
+    n "彼女は袖から小さな金の羽根を取り出し、眠る者の手に握らせる。目を覚まさないまま、その指が羽根を包み込んだ。"
+
 # game/scenes/act2.rpy:72
 translate japanese act2_2_2_777f4fee:
 
@@ -208,6 +244,12 @@ translate japanese act2_2_2_b41ea8b2:
 
     # ei "I hope he never has to wonder."
     ei "この子がそれを思い悩む日が、来なければいい。"
+
+# game/scenes/act2.rpy:90
+translate japanese act2_2_2_4ced1ceb:
+
+    # n "The ink on the floor splits: a hairline crack running toward the Echo’s feet."
+    n "床のインクが裂ける。髪の毛ほどの細いひびが、残響の足元へと走っていく。"
 
 # game/scenes/act2.rpy:82
 translate japanese act2_2_2_43f9afba:
@@ -334,6 +376,12 @@ translate japanese act2_2_3_ccfc98a7:
 
     # wanderer "It made me angrier. Then it made me feel stupid for being angry. Neither was fair to him."
     wanderer "余計に腹が立った。それから、腹を立てた自分が馬鹿らしくなった。どっちも、あいつには不公平だった。"
+
+# game/scenes/act2.rpy:145
+translate japanese act2_2_3_9ec64891:
+
+    # n "He finally steps inside, one pace, and then stops."
+    n "彼はようやく中へ足を踏み入れる。一歩だけ。そこで止まった。"
 
 # game/scenes/act2.rpy:129
 translate japanese act2_2_3_e3b626d2:
@@ -623,12 +671,23 @@ translate japanese act2_2_4_228e2019:
     # n "The Folio lies open between you. Its next page smells faintly of iron and salt. Nobody reaches for it until the rain changes direction."
     n "フォリオは、みんなのあいだで開いたままだ。次のページからは、かすかに鉄と潮の匂いがする。雨の向きが変わるまで、誰も手を伸ばさない。"
 
+# game/scenes/act2.rpy:264
+translate japanese act2_2_4_8edd57b9:
+
+    # n "Two students whisper at a window."
+    n "窓辺で、学生がふたりひそひそと話している。"
 
 # game/scenes/act2.rpy:229
 translate japanese act2_2_4_125652fa:
 
     # student "...a Fatui doctor. Asking about old Irminsul records. Nobody’s seen his face."
     student "……ファデュイの博士だってさ。昔の世界樹の記録を探してるんだって。顔を見た人は誰もいないらしい。"
+
+# game/scenes/act2.rpy:268
+translate japanese act2_2_4_2634af11:
+
+    # n "The Wanderer stops. His cup taps the sill once; he sets it down before it can slip."
+    n "放浪者が立ち止まる。カップが窓枠に一度、こつんと当たった。取り落とす前に、彼はそれを置く。"
 
 # game/scenes/act2.rpy:231
 translate japanese act2_2_4_b940f708:
@@ -648,11 +707,23 @@ translate japanese act2_2_4_56b1592a:
     # wanderer "Then stop repeating it in the corridor."
     wanderer "なら、廊下で言いふらすのはやめろ。"
 
+# game/scenes/act2.rpy:274
+translate japanese act2_2_4_71f28ab5:
+
+    # n "He walks on before the student can answer. He has not looked at either of you."
+    n "学生が答えるより先に、彼は歩き去る。残響のほうも、こちらのほうも、一度も見なかった。"
+
 # game/scenes/act2.rpy:243
 translate japanese act2_2_5_f17cf739:
 
     # nahida "(voice only) This is the second room."
     nahida "（声だけ）ここが二つ目の部屋よ。"
+
+# game/scenes/act2.rpy:288
+translate japanese act2_2_5_3e75c4d5:
+
+    # n "Behind you, the Wanderer takes one step across the doorway. Then a second. Then stops."
+    n "背後で、放浪者が戸口を越えて一歩踏み出す。二歩目。そこで止まる。"
 
 # game/scenes/act2.rpy:245
 translate japanese act2_2_5_08f010f3:
@@ -678,11 +749,23 @@ translate japanese act2_2_5_91370bbb:
     # echo "I’m saying it so you don’t have to pretend you’re fine."
     echo "先に言っておけば、平気なふりをしなくて済むだろう。"
 
+# game/scenes/act2.rpy:299
+translate japanese act2_2_6_f238ee47:
+
+    # n "A man with a tied-back topknot and a worn yoriki’s coat leads a barefoot puppet into the yard. A red feather is stitched into his collar."
+    n "髪を後ろで結い上げ、着古した与力の羽織をまとった男が、裸足の人形を作業場へ連れてくる。襟元には、赤い羽根が縫いつけられていた。"
+
 # game/scenes/act2.rpy:256
 translate japanese act2_2_6_45c20a78:
 
     # katsuragi "Found him wandering by the shore. No name, no people. Poor thing doesn’t even know where he’s from."
     katsuragi "浜をうろついてたのを拾ってきた。名前もねえ、身寄りもねえ。かわいそうに、自分がどこから来たのかもわかっちゃいねえんだ。"
+
+# game/scenes/act2.rpy:301
+translate japanese act2_2_6_4118de79:
+
+    # n "His smile stays in place until the workers turn away."
+    n "作業員たちが背を向けるまで、男の笑みは崩れない。"
 
 # game/scenes/act2.rpy:258
 translate japanese act2_2_6_74aa06b6:
@@ -714,6 +797,12 @@ translate japanese act2_2_6_f53b7aa8:
     # katsuragi "No. It isn’t."
     katsuragi "ああ。理由じゃねえな。"
 
+# game/scenes/act2.rpy:307
+translate japanese act2_2_6_dd5268c3:
+
+    # n "The puppet nods. He does not understand. He holds the feather close to his chest."
+    n "人形はうなずく。意味はわかっていない。それでも、羽根を胸元にしっかりと抱え込む。"
+
 # game/scenes/act2.rpy:270
 translate japanese act2_2_6_8d8a4a2d:
 
@@ -725,6 +814,12 @@ translate japanese act2_2_6_507b2685:
 
     # worker2 "Look at the hat. Look at the feet."
     worker2 "見ろよ、あの笠。それにあの足。"
+
+# game/scenes/act2.rpy:316
+translate japanese act2_2_6_3941bc02:
+
+    # n "A broad-shouldered smith with a scarred forearm shoves a hammer into the puppet’s hands."
+    n "前腕に傷跡のある、肩幅の広い鍛冶師が、人形の手に槌を押しつけた。"
 
 # game/scenes/act2.rpy:273
 translate japanese act2_2_6_a5d5fb60:
@@ -774,6 +869,12 @@ translate japanese act2_2_7_081416de:
     # niwa "(shouting over the music) Kabukimono! Show them how a wanderer dances!"
     niwa "（囃子に負けじと叫んで）おい、傾奇者！　放浪者の踊りってやつを見せてやれ！"
 
+# game/scenes/act2.rpy:341
+translate japanese act2_2_7_16311d9a:
+
+    # n "Beside you, the Echo’s foot is tapping the beat. He has not noticed."
+    n "隣で、残響の足が拍子を取っている。本人は気づいていない。"
+
 # game/scenes/act2.rpy:308
 translate japanese act2_2_7_eaf408a4:
 
@@ -791,6 +892,12 @@ translate japanese act2_2_7_22973294:
 
     # echo "I was. (He laughs, then doesn’t.) That’s the problem with it."
     echo "楽しかったさ。（笑って、それから笑うのをやめる）そこが厄介なんだ。"
+
+# game/scenes/act2.rpy:370
+translate japanese act2_2_7_992bac47:
+
+    # n "He notices. He looks at your foot. He looks away. His own does not stop."
+    n "彼が気づく。こちらの足を見る。目をそらす。それでも、彼の足は止まらない。"
 
 # game/scenes/act2.rpy:322
 translate japanese act2_2_8_581aaeb6:
@@ -810,6 +917,12 @@ translate japanese act2_2_8_41a8bbb4:
     # escher "Skepticism is healthy. Try it first. I’ll stay as long as you like."
     escher "疑うのは健全なことです。まずはお試しを。ご納得いただけるまで、いくらでもお付き合いしますよ。"
 
+# game/scenes/act2.rpy:384
+translate japanese act2_2_8_0d3c8cd0:
+
+    # n "The Wanderer, two paces inside the door, goes gray."
+    n "戸口から二歩入ったところで、放浪者の顔から血の気が引いた。"
+
 # game/scenes/act2.rpy:326
 translate japanese act2_2_8_38f2eaba:
 
@@ -828,11 +941,23 @@ translate japanese act2_2_8_670b8833:
     # wanderer "Look at his hands. Watch how he takes notes."
     wanderer "手を見ろ。あいつの記録の取り方を見ていろ。"
 
+# game/scenes/act2.rpy:388
+translate japanese act2_2_8_67429f5c:
+
+    # n "Escher smiles at a worker. The smile is the exact shape of a man examining a specimen."
+    n "エッシャーが作業員に微笑みかける。標本を検分する人間の顔と、寸分違わぬ形の笑みだった。"
+
 # game/scenes/act2.rpy:340
 translate japanese act2_2_9_9a7c77ba:
 
     # n "The crystal marrow is the remains of a serpent. It was never going to burn clean."
     n "晶化骨髄は、大蛇の亡骸だ。きれいに燃えるはずなど、最初からなかった。"
+
+# game/scenes/act2.rpy:400
+translate japanese act2_2_9_dcf91130:
+
+    # n "The puppet runs along the cots, bare feet gone black with soot. He is carrying a bundle of wet cloth."
+    n "人形が寝床のあいだを駆けていく。裸足は煤で真っ黒だ。腕には、濡れた布の束を抱えている。"
 
 # game/scenes/act2.rpy:342
 translate japanese act2_2_9_1a99397d:
@@ -869,6 +994,12 @@ translate japanese act2_2_9_0c9504bd:
 
     # miko "I never lie about help. I only lie about how long it takes."
     miko "助けを送ることについては、嘘はつかないわ。嘘をつくのは、届くまでにかかる時間のほうだけ。"
+
+# game/scenes/act2.rpy:418
+translate japanese act2_2_9_2a7b3c4f:
+
+    # n "The Echo, watching, makes a tiny sound that is nearly a laugh."
+    n "見ていた残響が、小さな音を漏らす。もう少しで笑い声になりそうな音だった。"
 
 # game/scenes/act2.rpy:356
 translate japanese act2_2_9_eb7e1693:
@@ -918,17 +1049,35 @@ translate japanese act2_2_10_f41fa653:
     # escher "People say a great many things when they want to comfort someone."
     escher "人は誰かを慰めたいとき、実にいろいろなことを言うものです。"
 
+# game/scenes/act2.rpy:437
+translate japanese act2_2_10_20c2fb5c:
+
+    # n "A wooden box is pressed into the puppet’s hands."
+    n "人形の手に、木の箱が押しつけられる。"
+
 # game/scenes/act2.rpy:373
 translate japanese act2_2_10_8cc63f52:
 
     # escher "The furnace needs purging. Take this to the heart of it. You’re the only one who can survive it."
     escher "炉を浄めねばなりません。これを炉心まで運んでください。耐えられるのは、あなただけですから。"
 
+# game/scenes/act2.rpy:444
+translate japanese act2_2_10_4cb5123c:
+
+    # n "He comes out. He is alive. The box is open. Inside lies a small, withered, human heart."
+    n "彼は出てくる。生きている。箱は開いていた。中には、小さくしなびた、人間の心臓がひとつ。"
+
 # game/scenes/act2.rpy:380
 translate japanese act2_2_10_90e72933:
 
     # escher "(softly) From a man Niwa killed. For you. He knew what you wanted."
     escher "（穏やかに）丹羽が殺した男のものです。あなたのために。あなたが何を欲しがっていたか、彼は知っていたのですよ。"
+
+# game/scenes/act2.rpy:446
+translate japanese act2_2_10_bbd81504:
+
+    # n "The puppet drops the box. He throws the heart as far as he can. Then he runs."
+    n "人形は箱を取り落とす。心臓を、力の限り遠くへ投げ捨てる。そして、走りだした。"
 
 # game/scenes/act2.rpy:382
 translate japanese act2_2_10_f1345bdd:
@@ -942,11 +1091,23 @@ translate japanese act2_2_10_9781e710:
     # echo "I have thought about it for five hundred years. He left. He left me a heart in a box and he left."
     echo "五百年、そのことを考えてきた。あいつは去った。箱に心臓を入れて僕に残して、去ったんだ。"
 
+# game/scenes/act2.rpy:458
+translate japanese act2_2_11_81b1d38b:
+
+    # n "The red fades. The ink on the page turns white, then silver. The warping stops. Everything is suddenly, painfully clear."
+    n "赤が引いていく。ページのインクが白に、やがて銀に変わる。歪みが止まった。何もかもが、ふいに、痛いほど鮮明になる。"
+
 # game/scenes/act2.rpy:393
 translate japanese act2_2_11_2ad763c9:
 
     # niwa "(to himself) If I go into the heart of it, I can hold it steady. Long enough. Just long enough."
     niwa "（自分に言い聞かせるように）炉心に入りゃ、押さえ込める。しばらくは。ほんのしばらくでいい。"
+
+# game/scenes/act2.rpy:462
+translate japanese act2_2_11_0a9d9fca:
+
+    # n "He sets his hand against the device. A second shadow falls across the floor. Escher, in the doorway, glasses catching the light."
+    n "彼が装置に手を当てる。床に、もうひとつの影が落ちた。戸口にエッシャーが立っている。眼鏡が光を弾いている。"
 
 # game/scenes/act2.rpy:395
 translate japanese act2_2_11_ce1d156e:
@@ -954,11 +1115,29 @@ translate japanese act2_2_11_ce1d156e:
     # escher "That is a very generous plan, Niwa. Unfortunately I need your heart more than your courage."
     escher "実に気前のいい計画ですね、丹羽さん。あいにく私に要るのは、あなたの勇気より心臓のほうでして。"
 
+# game/scenes/act2.rpy:464
+translate japanese act2_2_11_9edba637:
+
+    # n "The light goes out of the room."
+    n "部屋から、光が消えた。"
+
+# game/scenes/act2.rpy:468
+translate japanese act2_2_11_3742047e:
+
+    # n "Later. Niwa’s workbench, the hammer still on it. A scrap of paper under the hammer."
+    n "その後。丹羽の作業台。槌はまだそこに置かれている。その下に、紙切れが一枚。"
+
 # game/scenes/act2.rpy:403
 translate japanese act2_2_11_4f17cd7b:
 
     # echo "..."
     echo "……"
+
+# game/scenes/act2.rpy:473
+translate japanese act2_2_11_3e4e67d1:
+
+    # n "The Echo doesn’t move. He doesn’t speak. The ink at his feet begins to crack."
+    n "残響は動かない。何も言わない。足元のインクに、ひびが入りはじめる。"
 
 # game/scenes/act2.rpy:405
 translate japanese act2_2_11_19e16aa0:
@@ -978,11 +1157,23 @@ translate japanese act2_2_11_831d25e3:
     # echo "I spent five centuries hating a man who was going to give his life and I... I hated him. I hated his family. I broke his bloodline’s school with my own hands."
     echo "命を差し出すつもりだった男を、僕は五百年も憎み続けて……憎んだんだ。あいつの家族まで憎んだ。あいつの血を継ぐ流派を、この手で潰した。"
 
+# game/scenes/act2.rpy:482
+translate japanese act2_2_11_830d1be6:
+
+    # n "He turns on the Folio. His hand shoots toward the open page, not to touch it. To tear it out."
+    n "彼がフォリオに向き直る。開いたページへ、手が勢いよく伸びた。触れるためではない。破り取るために。"
+
 # game/scenes/act2.rpy:409
 translate japanese act2_2_11_3648c784:
 
     # echo "Take it back. Strike it. Strike the whole name. If it’s me, if it’s all me, then take me out of it—"
     echo "取り消せ。消せ。名前ごと全部消せ。僕なら、全部僕のせいなら、僕をここから消してくれ――"
+
+# game/scenes/act2.rpy:484
+translate japanese act2_2_11_7d094973:
+
+    # n "The ink around him splits with a sound like a bell cracking."
+    n "鐘が割れるような音を立てて、彼のまわりのインクが裂けた。"
 
 # game/scenes/act2.rpy:428
 translate japanese act2_2_11_3708647f:
@@ -1020,6 +1211,12 @@ translate japanese act2_2_11_e7e4feb7:
     # echo "You held me still."
     echo "ペンで、僕を止めたんだな。"
 
+# game/scenes/act2.rpy:516
+translate japanese act2_2_11_101a4851:
+
+    # n "You step back. The Wanderer crosses the threshold completely, for the first time."
+    n "後ろに下がる。放浪者が、初めて、敷居を完全に越えた。"
+
 # game/scenes/act2.rpy:439
 translate japanese act2_2_11_8b4946e3:
 
@@ -1049,6 +1246,12 @@ translate japanese act2_2_11_ad15cac8:
 
     # wanderer "I don’t know. I’m still looking for that. But I can tell you the answer isn’t going away."
     wanderer "わからない。今も探している。だが、消えることが答えじゃない。それだけは言える。"
+
+# game/scenes/act2.rpy:528
+translate japanese act2_2_11_da307600:
+
+    # n "The Echo’s knees go. The Wanderer goes down with him, one hand still around his arm. The ink beneath them steadies."
+    n "残響の膝が崩れる。放浪者も、その腕をつかんだまま、一緒に床へ沈み込む。ふたりの下で、インクが静まっていった。"
 
 # game/scenes/act2.rpy:454
 translate japanese act2_2_12_a094f93e:
@@ -1104,12 +1307,17 @@ translate japanese act2_2_12_0ccf539a:
     # mc "Into a furnace, apparently."
     mc "どうやら、炉の中にまでね。"
 
-
 # game/scenes/act2.rpy:489
 translate japanese act2_2_13_c4a55033:
 
     # nahida "(voice only) The third room is the smallest. I’m sorry for that."
     nahida "（声だけ）三つ目の部屋が、いちばん小さいの。ごめんなさいね。"
+
+# game/scenes/act2.rpy:582
+translate japanese act2_2_13_ea90bc32:
+
+    # n "This time the Wanderer does not stop at the door. He walks through and falls into step beside the Echo, not touching him, close enough to."
+    n "今度は、放浪者も扉の前で止まらなかった。そのまま通り抜け、残響と並んで歩きだす。触れはしない。触れられるほど、すぐ隣を。"
 
 # game/scenes/act2.rpy:491
 translate japanese act2_2_13_2884e696:
@@ -1135,6 +1343,12 @@ translate japanese act2_2_13_2b6096a0:
     # wanderer "...Perhaps."
     wanderer "……かもな。"
 
+# game/scenes/act2.rpy:596
+translate japanese act2_2_14_2bc9fe82:
+
+    # n "A boy of about eight sits propped against pillows, wrapped in a blanket twice his size. A barefoot puppet is trying, and failing, to cook rice."
+    n "八つくらいの少年が、体の倍はある毛布にくるまり、枕にもたれている。裸足の人形が、米を炊こうとしていた。どうにも、うまくいかないまま。"
+
 # game/scenes/act2.rpy:503
 translate japanese act2_2_14_284f1721:
 
@@ -1159,6 +1373,12 @@ translate japanese act2_2_14_204e78d4:
     # puppet "I thought it would help."
     puppet "そのほうがいいと思った。"
 
+# game/scenes/act2.rpy:601
+translate japanese act2_2_14_6d7da2c7:
+
+    # n "The boy laughs, and the laugh turns into a cough. The puppet is at his side before it ends."
+    n "少年が笑う。笑い声が、咳に変わる。咳が終わるより先に、人形はもうその傍らにいた。"
+
 # game/scenes/act2.rpy:508
 translate japanese act2_2_14_cfa4a838:
 
@@ -1182,6 +1402,12 @@ translate japanese act2_2_14_0d3b20c9:
 
     # echo "I never corrected him."
     echo "僕は一度も直さなかった。"
+
+# game/scenes/act2.rpy:612
+translate japanese act2_2_14_a37ae16b:
+
+    # n "Inside, the boy has stopped coughing. He pulls a crumpled paper from under his pillow and holds it up."
+    n "家の中で、少年の咳が収まる。枕の下からくしゃくしゃの紙を引っ張り出し、掲げてみせた。"
 
 # game/scenes/act2.rpy:513
 translate japanese act2_2_14_3d9c98a5:
@@ -1219,11 +1445,23 @@ translate japanese act2_2_14_982f6c6c:
     # boy "You’re doing it right now, Kabu."
     boy "いま、ちゃんとなってるよ、かぶ。"
 
+# game/scenes/act2.rpy:622
+translate japanese act2_2_14_eedbc854:
+
+    # n "He holds out a small hand, little finger crooked."
+    n "少年が小さな手を差し出す。小指を曲げて。"
+
 # game/scenes/act2.rpy:523
 translate japanese act2_2_14_dd0ddd45:
 
     # boy "Promise. We’ll live together. Always."
     boy "約束だよ。ずっと一緒に暮らすの。いつまでも。"
+
+# game/scenes/act2.rpy:624
+translate japanese act2_2_14_40fdaa85:
+
+    # n "The puppet stares at the finger. After a long moment, he hooks his own around it."
+    n "人形はその指をじっと見つめる。長い間のあと、自分の小指をそっと絡めた。"
 
 # game/scenes/act2.rpy:528
 translate japanese act2_2_14_39797d30:
@@ -1242,6 +1480,18 @@ translate japanese act2_2_15_3718289d:
 
     # echo "I came back on the sixth night."
     echo "戻ったのは、六日目の夜だった。"
+
+# game/scenes/act2.rpy:641
+translate japanese act2_2_15_231610a5:
+
+    # n "The puppet stands in the doorway, holding the satchel. He doesn’t come in."
+    n "人形が戸口に立っている。薬草の袋を手にしたまま。中へは入ってこない。"
+
+# game/scenes/act2.rpy:645
+translate japanese act2_2_15_1d132b91:
+
+    # n "The ink around the puppet cracks. Then the ink around the Echo cracks. They are the same crack."
+    n "人形のまわりのインクにひびが入る。次いで、残響のまわりのインクにも。それは、同じひとつのひびだった。"
 
 # game/scenes/act2.rpy:546
 translate japanese act2_2_15_0e14e763:
@@ -1266,6 +1516,12 @@ translate japanese act2_2_15_ce209c11:
 
     # echo "There was nobody to blame. I looked anyway. I kept looking long after I knew there was no one."
     echo "責める相手なんていなかった。それでも探した。誰もいないとわかってからも、ずっと探し続けた。"
+
+# game/scenes/act2.rpy:668
+translate japanese act2_2_15_771dcb1b:
+
+    # n "You stay. The crack stops at your feet. It does not close, but it stops."
+    n "そばに残る。ひびは、足元で止まった。閉じはしない。けれど、止まった。"
 
 # game/scenes/act2.rpy:567
 translate japanese act2_2_15_d11d7275:
@@ -1375,6 +1631,12 @@ translate japanese act2_2_16_051e24cb:
     # echo "(a pause) ...Plain. Fine. Plain I can believe."
     echo "（間をおいて）……飾り気なし、か。いいさ。飾らない言葉なら信じられる。"
 
+# game/scenes/act2.rpy:723
+translate japanese act2_2_16_4446732c:
+
+    # n "He looks at the finger the way one looks at a snake, or a gift. He doesn’t take it."
+    n "彼はその指を見つめる。蛇でも見るように。あるいは、贈り物でも見るように。手は伸ばさない。"
+
 # game/scenes/act2.rpy:611
 translate japanese act2_2_16_5249998d:
 
@@ -1398,6 +1660,12 @@ translate japanese act2_2_16_e0f1b977:
 
     # wanderer "...Both of us. Fine."
     wanderer "……ふたりで、な。いいだろう。"
+
+# game/scenes/act2.rpy:743
+translate japanese act2_2_17_32115813:
+
+    # n "The Echo takes the cup. No sugar. He drinks it all the way down."
+    n "残響がカップを取る。砂糖はなし。最後の一滴まで飲み干した。"
 
 # game/scenes/act2.rpy:626
 translate japanese act2_2_17_d138a76b:
@@ -1423,6 +1691,24 @@ translate japanese act2_2_17_9982d95b:
     # echo "It’s... acceptable."
     echo "まあ……悪くはない。"
 
+# game/scenes/act2.rpy:752
+translate japanese act2_2_17_bb750da6:
+
+    # n "The Wanderer almost smiles. He catches himself. He doesn’t catch himself soon enough."
+    n "放浪者が笑いかける。はっとして引っ込める。少しばかり、遅かった。"
+
+# game/scenes/act2.rpy:753
+translate japanese act2_2_17_e711c8c5:
+
+    # n "The Folio lies on the table between the cups. You turn it to the contents page. Three headings in clear ink: The Pavilion. Tatarasuna. The Boy."
+    n "カップのあいだに、フォリオが置かれている。目次のページを開く。はっきりしたインクで、見出しが三つ。『離れ』。『たたら砂』。『少年』。"
+
+# game/scenes/act2.rpy:754
+translate japanese act2_2_17_34408417:
+
+    # n "And below them, a fourth line. The ink is pale, almost invisible. There is no title. Just a page number: 30."
+    n "そしてその下に、四つ目の行。インクは薄く、ほとんど見えない。題はない。ただ、ページ番号だけ。三十。"
+
 # game/scenes/act2.rpy:633
 translate japanese act2_2_17_5fb029a9:
 
@@ -1435,12 +1721,17 @@ translate japanese act2_2_17_4e9e31a3:
     # nahida "I’m afraid that one is not mine to write."
     nahida "残念だけど、その四つ目はわたしが書くものじゃないの。"
 
+# game/scenes/act2.rpy:761
+translate japanese act2_2_17_6ee52e4b:
+
+    # n "She looks at you."
+    n "彼女がこちらを見る。"
+
 # game/scenes/act2.rpy:636
 translate japanese act2_2_17_79cbcb00:
 
     # nahida "And the Doctor is in Sumeru City. He asked for the archive by name."
     nahida "それから、博士がスメールシティに来ているわ。資料館を名指しで訪ねてきたそうよ。"
-
 
 translate japanese strings:
 

@@ -37,7 +37,7 @@ label prologue_0_1:
     # [SFX: Nib on paper. One word, written in her own hand: "stayed."]
     play sound audio.sfx_pen
 
-    # [The ink does not dry. It rises.]
+    n "The ink does not dry. It rises."
 
     # [MUSIC: The ticking stops. A single low string.]
 
@@ -62,8 +62,7 @@ label prologue_0_1:
 
     echo "I came out of a book, apparently. Don’t look so pleased with yourself, scribbler."
 
-    # [He turns a full circle. His hand goes to his chest, to the gold feather
-    #  there, and stays.]
+    n "He turns a full circle. His hand goes to his chest, to the gold feather there, and stays."
 
     echo "Sumeru. The Akademiya."
     echo "..."
@@ -75,7 +74,7 @@ label prologue_0_1:
 
     echo "I was dragged out of the dark by a typo."
 
-    # [He laughs. It is the laugh of someone who has run out of other options.]
+    n "He laughs. It is the laugh of someone who has run out of other options."
 
     echo "Fine. What do I call you?" 
     mc "I—" 
@@ -91,8 +90,7 @@ label prologue_0_1:
     mc "That’s not my—" 
     echo "I didn’t ask what your mother called you. It’s what I’m calling you until this gets less ridiculous."
 
-    # [He strides toward the archive door. At the threshold he stops as if he
-    #  has walked into glass.]
+    n "He strides toward the archive door. At the threshold he stops as if he has walked into glass."
 
     # [SFX: A soft chime. The ink around the doorframe flickers gold.]
     play sound audio.sfx_chime
@@ -104,8 +102,7 @@ label prologue_0_1:
 
     mc "I don\u2019t know! I didn\u2019t know it could do anything!"
 
-    # [She lifts the Folio. He takes one step toward her. The threshold lets
-    #  him cross. He steps back. It stops him.]
+    n "You lift the Folio. He takes one step toward you. The threshold lets him cross. He steps back. It stops him."
 
     n "He stays within forty paces of the book. Wherever it goes, he goes."
 
@@ -145,14 +142,13 @@ label prologue_0_2:
 
     echo "And?"
 
-    # [She turns the Folio toward the light. A new line has appeared at the
-    #  bottom of page eleven, in a hand she does not know.]
+    n "You turn the Folio toward the light. A new line has appeared at the bottom of page eleven, in a hand you do not know."
 
     mc "\u201cThirty pages. One name will remain.\u201d"
 
-    # [SFX: Distant bell. The first light touches the window. The top corner of
-    #  page one begins to curl, and a fine line of ash drifts up from it.]
+    # [SFX: Distant bell.]
     play sound audio.sfx_bell
+    n "The first light touches the window. The top corner of page one begins to curl, and a fine line of ash drifts up from it."
 
     # [CG: The first page burns. A small ring of ash, a counter on the cover
     #  turning from 30 to 29.]
@@ -164,10 +160,9 @@ label prologue_0_2:
 
     mc "Something is. I think it just started."
 
-    # [The door at the far end of the archive opens. Someone stands in it,
-    #  holding a cup of tea, mid-sip. He is wearing a hat.]
     scene bg annex_predawn with soft_dissolve
     show echo cold at at_left with soft_dissolve
+    n "The door at the far end of the archive opens. Someone stands in it, holding a cup of tea, mid-sip. He is wearing a hat."
 
     # [MUSIC: Cut. A single note held.]
     stop music fadeout 0.5
@@ -181,7 +176,7 @@ label prologue_0_2:
 
     wanderer "..."
 
-    # [The cup stops halfway to his mouth.]
+    n "The cup stops halfway to his mouth."
 
     # [END OF PROLOGUE]
 

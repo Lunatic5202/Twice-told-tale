@@ -9,14 +9,18 @@ label act3_3_1:
     $ show_act("III", _("The Second Box"))
     $ show_title(_("DAY 22 · SCENE 3.1\nSumeru City, the Akademiya Steps · Morning"))
     play music audio.clean_instruments fadein 2.0  # “Clean Instruments”: sterile piano, a metronome underneath.
-    # The Wanderer is walking half a step ahead of you. The Echo is a shade at your shoulder, visible only as a tint in the air where he stands.
+    # The Echo is drawn half transparent until the glass breaks in 3.5.
+    show echo cold at at_left, echo_shade
+    show wanderer guarded at at_right
+    with soft_dissolve
+    n "The Wanderer is walking half a step ahead of you. The Echo is a shade at your shoulder, visible only as a tint in the air where he stands."
     wanderer "Stay between us. And don’t talk to anyone in a white coat."
     mc "That narrows it down in the Akademiya."
     echo "He means the Doctor. Try to keep up."
     wanderer "Nahida says he’s registered under a false name at the Hall of Science."
     mc "So he wants us to find him."
     echo "Or he wants us to think we found him. Either way, don’t walk in first."
-    # A courier in a gray coat crosses the plaza and presses a small flat case into your hands before you can step away. He is gone into the crowd by the time you look up.
+    n "A courier in a gray coat crosses the plaza and presses a small flat case into your hands before you can step away. He is gone into the crowd by the time you look up."
     $ show_cg_achievement("black_case")
     scene cg black_case
     with iris_open
@@ -36,7 +40,7 @@ label act3_3_1:
             $ _sel_8 = "C"
 
     if _sel_8 == 'A':
-        # You hold it between the three of you. The brass clicks.
+        n "You hold it between the three of you. The brass clicks."
         $ show_cg_achievement("gnosis_violet")
         scene cg gnosis_violet
         with iris_open
@@ -46,7 +50,7 @@ label act3_3_1:
         note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
     elif _sel_8 == 'B':
         wanderer "(taking it, surprised) ...Thank you."
-        # He opens it with two fingers, as one handles something dead.
+        n "He opens it with two fingers, as one handles something dead."
         $ show_cg_achievement("gnosis_violet")
         scene cg gnosis_violet
         with iris_open
@@ -56,31 +60,45 @@ label act3_3_1:
         note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
     elif _sel_8 == 'C':
         $ box = True
-        # Behind the pillar the latch pops easily. You’re alone with it for four seconds. It is
-        # Inside the case, on black velvet, lies a glass lens the size of a coin. It is cold, and in the middle of it hangs a tiny captive electric glow.
+        scene bg akademiya_dawn
+        with soft_dissolve
+        n "Behind the pillar the latch pops easily. You’re alone with it for four seconds."
+        # The glass lens in the first draft doesn't match the Gnosis in the CG.
+        n "It is cold, and in the middle of it hangs a tiny captive electric glow."
         play sound audio.sfx_chime
+        show echo startled at at_left, echo_shade
+        show wanderer guarded at at_right
+        with soft_dissolve
         echo "(very quietly) That’s mine."
         wanderer "That’s ours."
         echo "(a sound that is almost a laugh) Don’t. Don’t make it ours now."
         $ show_cg_achievement("gnosis_violet")
         scene cg gnosis_violet
         with iris_open
-        # A note lies folded beneath it.
+        n "A note lies folded beneath it."
         note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
 
 label act3_3_2:
     # SCENE 3.2 · The Annex · Afternoon
     $ show_title(_("SCENE 3.2\nThe Annex · Afternoon"))
     scene bg annex_day
+    show echo cold at at_far_left_crowd, echo_shade
+    show tighnari neutral at at_left_crowd
+    show cyno neutral at at_right_crowd
+    show wanderer guarded at at_far_right_crowd
     with scene_fade
     tighnari "It’s a trap. The cleanest, most transparent trap in Sumeru. Do not go."
     cyno "If you do go, I stand outside the door. That’s not a request."
+    hide tighnari
+    hide cyno
+    show nahida serious at at_center
+    with soft_dissolve
     nahida "The Gnosis is the bait, but it is not what he wants. He wants what the Folio has become."
     mc "What has it become?"
     nahida "A door. The first book that holds two selves of one soul without breaking either. He wants to open it, and see how it was made."
     wanderer "And then?"
     nahida "And then he’ll make a thousand of them."
-    # A beat. Nobody speaks.
+    n "Nobody speaks."
     echo "(coldly) He’ll make them out of people like Niwa."
     echo "I want to go."
     wanderer "No."
@@ -104,6 +122,9 @@ label act3_3_2:
             $ bump('m', -1)
 
     if _sel_9 == 'A':
+        hide nahida
+        show cyno neutral at at_center
+        with soft_dissolve
         cyno "I’ll be outside the door. If anything changes, say my name."
         mc "You’ll hear it."
     elif _sel_9 == 'B':
@@ -127,6 +148,9 @@ label act3_3_2b:
     with soft_dissolve
     stop music fadeout 1.0
     play music audio.the_table fadein 2.0
+    show echo cold at at_left, echo_clearer
+    show wanderer guarded at at_right
+    with soft_dissolve
 
     n "The case sits in the middle of the table. Nobody has touched it since the lid closed on that violet glow. The room has arranged itself around it: three cups, three chairs, and one thing none of them will name."
 
@@ -141,6 +165,9 @@ label act3_3_2b:
     echo "When he changed his name, the world changed around him. People forgot. Records rearranged themselves. But I was left with the before. I remember every version he tried to bury."
     wanderer "I didn't bury you because I thought you were a lie."
     echo "No. You buried me because I was true."
+    show echo grieving at at_left, echo_clearer
+    show wanderer tired
+    with quick_dissolve
     wanderer "..."
     echo "That is worse, isn't it?"
 
@@ -166,6 +193,8 @@ label act3_3_2b:
     n "A line appears in the Folio's margin, written in a narrow hand neither of them recognizes: 'A door is not a home.'"
     mc "Did either of you write that?"
     wanderer "No."
+    show echo cold at at_left, echo_clearer
+    with quick_dissolve
     echo "And yet it sounds like something I would have said."
     n "Outside, the Akademiya bells mark the hour. The lid stays shut. For the first time since it arrived, nobody is waiting to open it again."
 
@@ -176,7 +205,9 @@ label act3_3_3:
     $ show_title(_("DAY 24 · SCENE 3.3\nThe Hall of Science · Night"))
     scene bg lab_white
     with squares_wipe
+    show echo cold at at_left, echo_shade
     show dottore pleasant at at_center
+    show wanderer guarded at at_right
     with soft_dissolve
     play music audio.the_doctor_s_hour fadein 2.0  # “The Doctor’s Hour”: a clean harpsichord line, played perfectly and with no warmth.
     dottore "(without turning) You came. I wasn’t sure you would."
@@ -186,13 +217,15 @@ label act3_3_3:
     dottore "(turning) The Folio-mender. The Wanderer. And the rather interesting gap beside you."
     echo "(from the air) Stop staring at it."
     dottore "I’m looking at the room. You happen to be the most interesting thing missing from it."
-    # He smiles. The smile goes nowhere near his eyes.
+    n "He smiles. The smile goes nowhere near his eyes."
     dottore "I have the Gnosis you came for. You have the book I want. We could save ourselves a great deal of time."
     wanderer "No."
     dottore "You haven’t heard the offer."
     wanderer "I’ve met you."
     dottore "That does tend to shorten negotiations."
-    # He takes a slim vial from his pocket and sets it on the glass table. It glows a pale gold.
+    show dottore fascinated
+    with quick_dissolve
+    n "He takes a slim vial from his pocket and sets it on the glass table. It glows a pale gold."
     dottore "The Echo is unstable. You know that. He’s becoming visible, then solid, then neither. How long do you think he can keep doing that?"
     echo "Long enough to tell you to go to hell."
     dottore "Charming. I can stop the instability. One draught, and you’re back where you belong."
@@ -206,8 +239,10 @@ label act3_3_3:
     echo "I heard you the first time."
     dottore "Then you understand the offer."
     echo "I understand you want me to stop answering back."
-    # The Echo’s voice has gone thin. The Wanderer’s hand has tightened on his own sleeve.
-    # They both look at you.
+    show echo grieving at at_left, echo_shade
+    with quick_dissolve
+    n "The Echo’s voice has gone thin. The Wanderer’s hand has tightened on his own sleeve."
+    n "They both look at you."
 
     # CHOICE: The Doctor’s deal.
     menu:
@@ -239,7 +274,7 @@ label act3_3_3:
         wanderer "I don’t want to be whole if the price is him."
         echo "(a long beat) ...And I’d like to keep my seat at the table. Small as it is."
     elif _sel_10 == 'D':
-        # The vial is warm against your palm. The Doctor’s smile deepens by one precise
+        n "The vial is warm against your palm. The Doctor’s smile deepens."
         show dottore cold at at_center
         with soft_dissolve
         dottore "(softly) Good. Hold it. Hold it and think."
@@ -281,7 +316,7 @@ label act3_3_4:
     mc "He’ll hurt you if I don’t."
     echo "He’ll hurt all of us if you do."
     echo "I know what he does. I remember the part he leaves out when he tells the story."
-    # The glass cube’s walls begin to hum.
+    n "The glass cube’s walls begin to hum."
     play music audio.clean_instruments fadein 2.0  # “Clean Instruments” returns, but warped. A string tears slowly across it.
 
     # CHOICE: The hostage choice.
@@ -303,20 +338,33 @@ label act3_3_4:
             $ bump('m', -1)
 
     if _sel_11 == 'A':
+        scene bg lab_glasscube
+        show dottore pleasant at at_center
+        with soft_dissolve
         dottore "Then we wait. I’m very good at waiting. It is, I believe, the one trait the two of us share."
     elif _sel_11 == 'B':
-        # Dottore examines the page against the light for four full seconds.
+        scene bg lab_glasscube
+        show dottore fascinated at at_center
+        with soft_dissolve
+        n "Dottore examines the page against the light for four full seconds."
         dottore "(with something like admiration) ...Clever. Not enough. But clever."
     elif _sel_11 == 'C':
-        # The word flares; hairline cracks race across the glass, then stop at the frame.
+        n "The word flares; hairline cracks race across the glass, then stop at the frame."
         play sound audio.sfx_glass
         scene bg lab_flicker
         with quake
+        show dottore delighted at at_center
+        with soft_dissolve
         dottore "A lovely attempt. The glass is still stronger than one word. For now."
     elif _sel_11 == 'D':
-        # The Folio slides through the slot. The Doctor takes it, but keeps it within sight.
+        scene bg lab_glasscube
+        show dottore pleasant at at_center
+        with soft_dissolve
+        n "The Folio slides through the slot. The Doctor takes it, but keeps it within sight."
         play sound audio.sfx_page
         dottore "Thank you. I’ll keep it safe until we’re finished."
+        show echo grieving at at_left, echo_shade
+        with soft_dissolve
         echo "He has the book. Don’t let him keep it."
 
 label act3_3_5:
@@ -324,6 +372,9 @@ label act3_3_5:
     $ show_title(_("SCENE 3.5\nThe Echo Breaks the Glass"))
     scene bg lab_flicker
     with scene_fade
+    show echo grieving at at_far_left_crowd, echo_shade
+    show wanderer hurt at at_far_right_crowd
+    with soft_dissolve
     echo "I can’t do this alone."
     wanderer "(through the glass) I know."
     echo "Don’t just say it."
@@ -334,24 +385,39 @@ label act3_3_5:
     with iris_open
     play sound audio.sfx_glass  # Glass shattering. A thunderclap, not from the sky. A roar of violet light, followed by silence.
     with quake
-    # The glass cube falls in a cascade of bright dust.
-    # And in the dust, for the first time, the two of them are standing side by side in the same room: the Wanderer’s body, and the Echo, visible and solid, to every eye in the laboratory. It lasts four seconds. It looks like both of them are about to fall over.
+    n "The glass cube falls in a cascade of bright dust."
+    scene bg lab_flicker
+    show echo startled at at_far_left_crowd
+    show wanderer tired at at_far_right_crowd
+    with soft_dissolve
+    n "And in the dust, for the first time, the two of them are standing side by side in the same room: the Wanderer’s body, and the Echo, visible and solid, to every eye in the laboratory."
+    n "It lasts four seconds. It looks like both of them are about to fall over."
+    show dottore delighted at at_center
+    with soft_dissolve
     dottore "(delighted, whispering) Oh. You can do that. You can do that."
     dottore "Thank you. Truly. That’s the data I needed."
-    # He steps back through a door that wasn’t there a moment ago. It closes. A lock turns.
+    hide dottore
+    with soft_dissolve
+    n "He steps back through a door that wasn’t there a moment ago. It closes. A lock turns."
+    show tighnari neutral at at_left_crowd
+    show cyno neutral at at_right_crowd
+    with soft_dissolve
     cyno "(kicking at the door, snarling) He’s gone."
     tighnari "He had it planned. The whole thing was a test of whether they could do it."
-    # The Echo pulls the Folio back through the broken slot before Dottore escapes.
     if _sel_11 == 'D':
         echo "The book!"
-        # The Wanderer catches it as it skids across the floor.
+        n "The Echo pulls the Folio back through the broken slot. The Wanderer catches it as it skids across the floor."
         wanderer "Got it."
-    # On the floor, in the glittering dust, lies a small velvet case. It is open. The Gnosis is gone.
-    # Beside it lie a torn corner of the Folio and a single line of the Doctor’s handwriting.
-    # The Wanderer picks up the empty case and carries it back to the annex.
+    hide tighnari
+    hide cyno
+    show echo cold
+    with soft_dissolve
+    n "On the floor, in the glittering dust, lies a small velvet case. It is open. The Gnosis is gone."
+    n "Beside it lie a torn corner of the Folio and a single line of the Doctor’s handwriting."
     wanderer "He left us the case."
     echo "No. He left us the question."
     note "Day 30. The old dawn. I’ll collect the rest then. —D."
+    n "The Wanderer picks up the empty case and carries it back to the annex."
 
 label act3_3_6:
     # DAY 25 · SCENE 3.6 · The Annex · Dawn
@@ -360,25 +426,36 @@ label act3_3_6:
     scene bg annex_dawn
     with scene_fade
     play music audio.what_we_can_t_take_back fadein 2.0  # “What We Can’t Take Back”: a single low cello.
-    # The Echo is solid, and cannot stop looking at his own hands.
+    show echo startled at at_left
+    show wanderer tired at at_right
+    with soft_dissolve
+    n "The Echo is solid, and cannot stop looking at his own hands."
+    show echo cold
+    with quick_dissolve
     echo "He used us. We did exactly what he wanted."
     wanderer "We also saved her."
     echo "Both can be true."
-    # The Wanderer lowers himself to the floor and leans his back against the table. The Echo does the same, a foot away.
-    # For a long moment neither speaks.
+    n "The Wanderer lowers himself to the floor and leans his back against the table. The Echo does the same, a foot away. For a long moment neither speaks."
     wanderer "You held my hand."
     echo "We were trying to break the same wall."
     wanderer "I know."
     echo "You keep saying that."
     wanderer "Because I don’t know what else to say."
     echo "Then don’t say anything."
-    # He pulls his knees up. He looks younger than he ever has.
+    show echo grieving
+    with quick_dissolve
+    n "He pulls his knees up. He looks younger than he ever has."
     echo "I’m tired."
     wanderer "I know."
     echo "I said don’t."
+    show wanderer flustered
+    with quick_dissolve
     wanderer "Sorry."
     n "The Wanderer looks as surprised by the word as the Echo does. Neither of them knows what to do with it, so the Echo leans his head back against the table and closes his eyes."
-    # The two of them laugh, once, at the same time, and neither of them knows what to do about it.
+    show echo smile
+    show wanderer soft
+    with quick_dissolve
+    n "The two of them laugh, once, at the same time."
 
     # CHOICE: The quiet after.
     menu:
@@ -396,10 +473,23 @@ label act3_3_6:
             $ _sel_12 = "D"
             $ bump('b', 2)
 
-    if _sel_12 == 'C':
+    if _sel_12 == 'A':
+        n "You sit down between them. Nobody asks you to explain yourself."
+        n "After a while, the Echo’s shoulder comes to rest against yours. The Wanderer sees it and, for once, says nothing."
+    elif _sel_12 == 'B':
+        n "You make tea. Three cups. The Echo opens one eye at the smell."
+        echo "Is it bitter?"
+        mc "Very."
+        echo "Of course it is."
+        n "He holds out his hand for it anyway."
+    elif _sel_12 == 'C':
+        show wanderer tired
+        with quick_dissolve
         wanderer "That I was right to throw him away."
         wanderer "And that I’d do it again. (quietly) I wouldn’t. But I’m afraid he’ll think I would."
     elif _sel_12 == 'D':
+        show echo grieving
+        with quick_dissolve
         echo "That he’ll say “I’m sorry.”"
         echo "(brittle) I don’t know what to do with sorry. I’ve never been given one."
 
@@ -411,6 +501,11 @@ label act3_3_6b:
     scene bg rooftop_night
     with scene_fade
     play music audio.three_pages fadein 2.0
+    show echo cold at at_far_left_crowd
+    show tighnari neutral at at_left_crowd
+    show cyno neutral at at_right_crowd
+    show wanderer guarded at at_far_right_crowd
+    with soft_dissolve
 
     n "By dusk, the broken glass has become a report, the report has become a rumor, and the rumor has become three different stories. In one, the Doctor was attacked. In another, the lab was empty. In the third, there was never a second figure in the room at all."
 
@@ -424,6 +519,10 @@ label act3_3_6b:
     cyno "I can prove that several witnesses have suddenly remembered appointments elsewhere."
     wanderer "He'll make sure no one can testify."
     echo "No. He'll make sure they can testify to anything except what happened."
+    hide tighnari
+    hide cyno
+    show echo grieving
+    with soft_dissolve
 
     n "The Echo stands at the parapet, solid enough to cast a shadow. He keeps his hands tucked into his sleeves, as though he is afraid the evening might take them back."
 
@@ -431,16 +530,22 @@ label act3_3_6b:
     echo "I'm frightened I’ll disappear and you’ll tell yourself it was for the best."
     wanderer "I wouldn’t."
     echo "You don’t know that. You thought it before."
+    show wanderer tired
+    with quick_dissolve
     wanderer "..." 
     echo "I don’t need a promise. I need you to tell me when you start thinking I’d be easier to live without."
     wanderer "I can do that."
     echo "Then do it before I have to ask."
+    show echo cold
+    with quick_dissolve
 
     menu:
         "Ask them to make a rule for the last four days.":
             $ bump('m', 1)
             mc "No decisions about the other one without asking first. Not even decisions meant to help."
             wanderer "Agreed."
+            show echo amused
+            with quick_dissolve
             echo "I reserve the right to complain about the wording."
             mc "Granted."
         "Tell the Echo he doesn't have to prove he is real.":
@@ -456,6 +561,8 @@ label act3_3_6b:
             mc "Then learn before dawn."
             wanderer "Bossy."
             mc "You noticed."
+            show wanderer soft
+            with quick_dissolve
             n "His smile is brief, but it arrives without being dragged out of him."
 
     n "Below, the city lights come on one by one. The Folio opens in the wind, but no page turns. Its remaining paper holds still, as if listening."
@@ -472,16 +579,24 @@ label act3_3_7:
     scene bg rooftop_night
     with scene_fade
     play music audio.three_pages fadein 2.0  # “Three Pages”: piano, spare, patient.
-    # The Folio has three pages left that aren’t torn or inked, and the Doctor’s torn corner is stitched onto the margin with a thread of his own cold handwriting. The thread is shaped like a clean signature.
-    # Nahida appears at the stair door, very small against the dark.
+    n "The Folio has three pages left that aren’t torn or inked, and the Doctor’s torn corner is stitched onto the margin with a thread of his own cold handwriting. The thread is shaped like a clean signature."
+    show nahida serious at at_center
+    with soft_dissolve
+    n "Nahida appears at the stair door, very small against the dark."
     nahida "Whatever you write on the last page, you’ll be writing it for all of us."
     nahida "There is a hole in the pages where the Doctor tore. You can fill it, or leave it. If you fill it, you’ll be choosing something. The Folio has never been asked to choose before."
     mc "What would I be choosing?"
     nahida "Who gets to hold the pen."
-    # She looks at the sky.
+    n "She looks at the sky."
     nahida "One of them, or neither, or both. I won’t tell you which is right. I’m the God of Wisdom; I know that’s a lie that people mostly want to be told."
-    # She smiles, small and tired, and goes back down.
+    show nahida gentle
+    with quick_dissolve
+    n "She smiles, small and tired, and goes back down."
+    hide nahida
+    with soft_dissolve
     if pen >= 3:
+        show echo cold at at_center
+        with soft_dissolve
         n "As Nahida disappears down the stair, a thin orange line wakes along the Folio’s margin. The Echo sees it. His expression closes."
         echo "He’s already writing."
     # END OF ACT 3

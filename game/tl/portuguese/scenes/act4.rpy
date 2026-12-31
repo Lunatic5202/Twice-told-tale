@@ -148,6 +148,12 @@ translate portuguese act4_4_1_9f811124:
     # wanderer "I’m sorry I left you there."
     wanderer "Desculpa por ter te deixado lá."
 
+# game/scenes/act4.rpy:67
+translate portuguese act4_4_1_5d31534a:
+
+    # n "The room holds its breath. Nobody speaks. It’s the kindest thing you could have done."
+    n "A sala prende a respiração. Ninguém fala. É a coisa mais gentil que você poderia ter feito."
+
 # game/scenes/act4.rpy:63
 translate portuguese act4_4_1_945e115f:
 
@@ -322,6 +328,12 @@ translate portuguese act4_4_2_ac2c564a:
     # echo "I just don’t know if the true version is the whole of me."
     echo "Só não sei se a versão verdadeira é tudo o que eu sou."
 
+# game/scenes/act4.rpy:148
+translate portuguese act4_4_2_f3ea79c8:
+
+    # n "He says nothing for a long, long time. Then, abruptly:"
+    n "Ele não diz nada por muito, muito tempo. Então, de repente:"
+
 # game/scenes/act4.rpy:125
 translate portuguese act4_4_2_e8bff24e:
 
@@ -357,6 +369,18 @@ translate portuguese act4_4_2_bc478d92:
 
     # echo "(turning away) I’m aware. I’m saying it anyway."
     echo "(virando o rosto) Estou ciente. Digo mesmo assim."
+
+# game/scenes/act4.rpy:171
+translate portuguese act4_4_3_02e3b7b6:
+
+    # n "You stand at the door. The Folio is under your arm. Behind you, the Wanderer and the Echo stand shoulder to shoulder, in the same weak light."
+    n "Você está diante da porta. O Fólio está debaixo do seu braço. Atrás de você, o Andarilho e o Eco estão ombro a ombro, na mesma luz fraca."
+
+# game/scenes/act4.rpy:172
+translate portuguese act4_4_3_d8ef58e6:
+
+    # n "The street is empty. Then it isn’t."
+    n "A rua está vazia. E então não está mais."
 
 # game/scenes/act4.rpy:145
 translate portuguese act4_4_3_c091c1b8:
@@ -406,6 +430,18 @@ translate portuguese act4_4_3_41d639a1:
     # echo "(at the same time) For once, I agree with him."
     echo "(ao mesmo tempo) Pela primeira vez, concordo com ele."
 
+# game/scenes/act4.rpy:189
+translate portuguese act4_4_3_adada812:
+
+    # n "They look at each other. A flicker of something almost comic crosses both their faces. Then it’s gone."
+    n "Os dois se olham. Um lampejo de algo quase cômico passa pelo rosto de ambos. Então some."
+
+# game/scenes/act4.rpy:190
+translate portuguese act4_4_3_949e3b45:
+
+    # n "The air splits. Green light rolls across the street. The Folio flares in your arms, and the white pages turn themselves, one by one."
+    n "O ar se parte. Uma luz verde varre a rua. O Fólio resplandece nos seus braços, e as páginas em branco viram sozinhas, uma por uma."
+
 # game/scenes/act4.rpy:157
 translate portuguese act4_4_3_5162f6a3:
 
@@ -429,6 +465,18 @@ translate portuguese act4_4_3_366b5afe:
 
     # nahida "But you can still choose what you write into it."
     nahida "Mas você ainda pode escolher o que escrever nela."
+
+# game/scenes/act4.rpy:200
+translate portuguese act4_4_3_42d2eb9c:
+
+    # n "The pen appears in your hand. It was never a pen. It is the quill you mended page eleven with."
+    n "A Pena aparece na sua mão. Ela nunca foi uma pena qualquer. É a peninha com que você remendou a página onze."
+
+# game/scenes/act4.rpy:212
+translate portuguese act4_4_4_df15317d:
+
+    # n "Several lines wait on the page, unsigned. They are the ways the tale can end."
+    n "Várias linhas esperam na página, sem assinatura. São os jeitos como o conto pode terminar."
 
 translate portuguese strings:
 

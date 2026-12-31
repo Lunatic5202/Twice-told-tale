@@ -4,6 +4,12 @@ translate portuguese act3_3_1_487b08ac:
     # wanderer "Stay between us. And don’t talk to anyone in a white coat."
     wanderer "Fique entre nós dois. E não fale com ninguém de jaleco branco."
 
+# game/scenes/act3.rpy:16
+translate portuguese act3_3_1_a6a93d81:
+
+    # n "The Wanderer is walking half a step ahead of you. The Echo is a shade at your shoulder, visible only as a tint in the air where he stands."
+    n "O Andarilho caminha meio passo à sua frente. O Eco é uma sombra junto ao seu ombro, visível apenas como um matiz no ar onde ele está."
+
 # game/scenes/act3.rpy:14
 translate portuguese act3_3_1_68fdfa20:
 
@@ -35,6 +41,12 @@ translate portuguese act3_3_1_1d369f07:
     echo "Ou quer que achemos que o encontramos. Seja como for, não seja a primeira a entrar."
 
 # game/scenes/act3.rpy:23
+translate portuguese act3_3_1_9a35eab8:
+
+    # n "A courier in a gray coat crosses the plaza and presses a small flat case into your hands before you can step away. He is gone into the crowd by the time you look up."
+    n "Um mensageiro de casaco cinza atravessa a praça e põe uma caixa pequena e chata nas suas mãos antes que você consiga se afastar. Quando você ergue os olhos, ele já sumiu na multidão."
+
+# game/scenes/act3.rpy:23
 translate portuguese act3_3_1_909cd867:
 
     # wanderer "Don’t."
@@ -45,6 +57,12 @@ translate portuguese act3_3_1_7b23a23c:
 
     # echo "(softly) Open it."
     echo "(em voz baixa) Abra."
+
+# game/scenes/act3.rpy:43
+translate portuguese act3_3_1_ce803320:
+
+    # n "You hold it between the three of you. The brass clicks."
+    n "Você a segura entre os três. O fecho de latão estala."
 
 # game/scenes/act3.rpy:44
 translate portuguese act3_3_1_ade416f1:
@@ -70,6 +88,12 @@ translate portuguese act3_3_1_ed37e38b:
     # wanderer "(taking it, surprised) ...Thank you."
     wanderer "(pegando a caixa, surpreso) …Obrigado."
 
+# game/scenes/act3.rpy:53
+translate portuguese act3_3_1_14b529e7:
+
+    # n "He opens it with two fingers, as one handles something dead."
+    n "Ele a abre com dois dedos, como quem mexe em algo morto."
+
 # game/scenes/act3.rpy:54
 translate portuguese act3_3_1_ade416f1_1:
 
@@ -88,6 +112,18 @@ translate portuguese act3_3_1_36a5e5e0_1:
     # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
     note "Arquivista. A senhora roubou meu livro escrito pela metade e me deixou a conta. Venha ao Salão de Ciências depois de amanhã, à noite. Venha sozinha, ou a Gnosis fica na minha gaveta. Só quero conversar. —D."
 
+# game/scenes/act3.rpy:65
+translate portuguese act3_3_1_ba388630:
+
+    # n "Behind the pillar the latch pops easily. You’re alone with it for four seconds."
+    n "Atrás do pilar, o trinco cede fácil. Por quatro segundos, são só você e aquilo."
+
+# game/scenes/act3.rpy:67
+translate portuguese act3_3_1_5ea54cb0:
+
+    # n "It is cold, and in the middle of it hangs a tiny captive electric glow."
+    n "É frio, e no meio dele paira um minúsculo brilho elétrico, cativo."
+
 # game/scenes/act3.rpy:62
 translate portuguese act3_3_1_7b66b21a:
 
@@ -105,6 +141,12 @@ translate portuguese act3_3_1_6e747790:
 
     # echo "(a sound that is almost a laugh) Don’t. Don’t make it ours now."
     echo "(um som que é quase uma risada) Não. Não me venha com “nosso” agora."
+
+# game/scenes/act3.rpy:78
+translate portuguese act3_3_1_574863e0:
+
+    # n "A note lies folded beneath it."
+    n "Embaixo há um bilhete dobrado."
 
 # game/scenes/act3.rpy:69
 translate portuguese act3_3_1_36a5e5e0_2:
@@ -153,6 +195,12 @@ translate portuguese act3_3_2_7a4d4285:
 
     # nahida "And then he’ll make a thousand of them."
     nahida "E depois ele vai fazer mil iguais."
+
+# game/scenes/act3.rpy:101
+translate portuguese act3_3_2_a518fb4a:
+
+    # n "Nobody speaks."
+    n "Ninguém fala."
 
 # game/scenes/act3.rpy:84
 translate portuguese act3_3_2_30c81ba7:
@@ -430,6 +478,12 @@ translate portuguese act3_3_3_99fe05d1:
     # dottore "I’m looking at the room. You happen to be the most interesting thing missing from it."
     dottore "Estou olhando a sala. Acontece que você é a coisa mais interessante que está faltando nela."
 
+# game/scenes/act3.rpy:220
+translate portuguese act3_3_3_0f0209c9:
+
+    # n "He smiles. The smile goes nowhere near his eyes."
+    n "Ele sorri. O sorriso não chega nem perto dos olhos."
+
 # game/scenes/act3.rpy:190
 translate portuguese act3_3_3_bcba07cd:
 
@@ -459,6 +513,12 @@ translate portuguese act3_3_3_2693c5ce:
 
     # dottore "That does tend to shorten negotiations."
     dottore "É, isso costuma encurtar as negociações."
+
+# game/scenes/act3.rpy:228
+translate portuguese act3_3_3_5766d882:
+
+    # n "He takes a slim vial from his pocket and sets it on the glass table. It glows a pale gold."
+    n "Ele tira do bolso um frasco fino e o coloca na mesa de vidro. O frasco brilha num dourado pálido."
 
 # game/scenes/act3.rpy:196
 translate portuguese act3_3_3_56bbc9c9:
@@ -532,6 +592,18 @@ translate portuguese act3_3_3_75c15bbf:
     # echo "I understand you want me to stop answering back."
     echo "Entendo é que você quer que eu pare de retrucar."
 
+# game/scenes/act3.rpy:244
+translate portuguese act3_3_3_52b99481:
+
+    # n "The Echo’s voice has gone thin. The Wanderer’s hand has tightened on his own sleeve."
+    n "A voz do Eco ficou fina. A mão do Andarilho se fechou na própria manga."
+
+# game/scenes/act3.rpy:245
+translate portuguese act3_3_3_4916b5cf:
+
+    # n "They both look at you."
+    n "Os dois olham para você."
+
 # game/scenes/act3.rpy:234
 translate portuguese act3_3_3_58d284fe:
 
@@ -561,6 +633,12 @@ translate portuguese act3_3_3_d87c1f29:
 
     # echo "(a long beat) ...And I’d like to keep my seat at the table. Small as it is."
     echo "(depois de uma longa pausa) …E eu gostaria de manter meu lugar à mesa. Por menor que seja."
+
+# game/scenes/act3.rpy:277
+translate portuguese act3_3_3_86a127fa:
+
+    # n "The vial is warm against your palm. The Doctor’s smile deepens."
+    n "O frasco está morno contra a sua palma. O sorriso do Doutor se alarga."
 
 # game/scenes/act3.rpy:245
 translate portuguese act3_3_3_dc91d539:
@@ -694,11 +772,23 @@ translate portuguese act3_3_4_37e48ed7:
     # echo "I know what he does. I remember the part he leaves out when he tells the story."
     echo "Eu sei o que ele faz. Lembro da parte que ele deixa de fora quando conta a história."
 
+# game/scenes/act3.rpy:319
+translate portuguese act3_3_4_91bad136:
+
+    # n "The glass cube’s walls begin to hum."
+    n "As paredes do cubo de vidro começam a zumbir."
+
 # game/scenes/act3.rpy:306
 translate portuguese act3_3_4_d436e537:
 
     # dottore "Then we wait. I’m very good at waiting. It is, I believe, the one trait the two of us share."
     dottore "Então esperamos. Sou muito bom em esperar. É, creio eu, o único traço que nós dois temos em comum."
+
+# game/scenes/act3.rpy:349
+translate portuguese act3_3_4_e431b23f:
+
+    # n "Dottore examines the page against the light for four full seconds."
+    n "Dottore examina a página contra a luz por quatro segundos inteiros."
 
 # game/scenes/act3.rpy:309
 translate portuguese act3_3_4_b209b00d:
@@ -706,11 +796,23 @@ translate portuguese act3_3_4_b209b00d:
     # dottore "(with something like admiration) ...Clever. Not enough. But clever."
     dottore "(com algo parecido com admiração) …Engenhoso. Não o bastante. Mas engenhoso."
 
+# game/scenes/act3.rpy:352
+translate portuguese act3_3_4_d3a485c5:
+
+    # n "The word flares; hairline cracks race across the glass, then stop at the frame."
+    n "A palavra se acende; rachaduras finas como fios de cabelo correm pelo vidro e param na moldura."
+
 # game/scenes/act3.rpy:315
 translate portuguese act3_3_4_5f5751be:
 
     # dottore "A lovely attempt. The glass is still stronger than one word. For now."
     dottore "Uma bela tentativa. O vidro ainda é mais forte que uma palavra. Por enquanto."
+
+# game/scenes/act3.rpy:363
+translate portuguese act3_3_4_0994a1e2:
+
+    # n "The Folio slides through the slot. The Doctor takes it, but keeps it within sight."
+    n "O Fólio desliza pela abertura. O Doutor o pega, mas o mantém à vista."
 
 # game/scenes/act3.rpy:319
 translate portuguese act3_3_4_f4d5eab4:
@@ -754,6 +856,24 @@ translate portuguese act3_3_5_ef6831c5:
     # n "The Echo stares at him through the glass. Then he puts his palm against it, fingers spread. The Wanderer matches him from the other side."
     n "O Eco o encara através do vidro. Então encosta a palma nele, dedos abertos. Do outro lado, o Andarilho faz o mesmo."
 
+# game/scenes/act3.rpy:386
+translate portuguese act3_3_5_7be24416:
+
+    # n "The glass cube falls in a cascade of bright dust."
+    n "O cubo de vidro desaba numa cascata de poeira brilhante."
+
+# game/scenes/act3.rpy:391
+translate portuguese act3_3_5_3416a85f:
+
+    # n "And in the dust, for the first time, the two of them are standing side by side in the same room: the Wanderer’s body, and the Echo, visible and solid, to every eye in the laboratory."
+    n "E, no meio da poeira, pela primeira vez, os dois estão de pé, lado a lado, na mesma sala: o corpo do Andarilho e o Eco, visível e sólido, diante de todos os olhos do laboratório."
+
+# game/scenes/act3.rpy:392
+translate portuguese act3_3_5_366f854e:
+
+    # n "It lasts four seconds. It looks like both of them are about to fall over."
+    n "Dura quatro segundos. Os dois parecem prestes a cair."
+
 # game/scenes/act3.rpy:339
 translate portuguese act3_3_5_7a1a87f2:
 
@@ -765,6 +885,12 @@ translate portuguese act3_3_5_c7dbf1d6:
 
     # dottore "Thank you. Truly. That’s the data I needed."
     dottore "Obrigado. De verdade. Eram esses os dados de que eu precisava."
+
+# game/scenes/act3.rpy:399
+translate portuguese act3_3_5_7fc65a29:
+
+    # n "He steps back through a door that wasn’t there a moment ago. It closes. A lock turns."
+    n "Ele recua por uma porta que não estava ali um instante atrás. Ela se fecha. Uma tranca gira."
 
 # game/scenes/act3.rpy:342
 translate portuguese act3_3_5_1ee8b36d:
@@ -784,11 +910,29 @@ translate portuguese act3_3_5_770b4822:
     # echo "The book!"
     echo "O livro!"
 
+# game/scenes/act3.rpy:407
+translate portuguese act3_3_5_c60e3c9b:
+
+    # n "The Echo pulls the Folio back through the broken slot. The Wanderer catches it as it skids across the floor."
+    n "O Eco puxa o Fólio de volta pela abertura quebrada. O Andarilho o agarra enquanto ele desliza pelo chão."
+
 # game/scenes/act3.rpy:348
 translate portuguese act3_3_5_5318294a:
 
     # wanderer "Got it."
     wanderer "Peguei."
+
+# game/scenes/act3.rpy:413
+translate portuguese act3_3_5_bb95c6d3:
+
+    # n "On the floor, in the glittering dust, lies a small velvet case. It is open. The Gnosis is gone."
+    n "No chão, na poeira cintilante, há uma pequena caixa de veludo. Está aberta. A Gnosis sumiu."
+
+# game/scenes/act3.rpy:414
+translate portuguese act3_3_5_78142239:
+
+    # n "Beside it lie a torn corner of the Folio and a single line of the Doctor’s handwriting."
+    n "Ao lado dela há um canto rasgado do Fólio e uma única linha na letra do Doutor."
 
 # game/scenes/act3.rpy:352
 translate portuguese act3_3_5_bb21fafd:
@@ -808,6 +952,18 @@ translate portuguese act3_3_5_1cda7883:
     # note "Day 30. The old dawn. I’ll collect the rest then. —D."
     note "Dia 30. O velho amanhecer. Venho buscar o resto nesse dia. —D."
 
+# game/scenes/act3.rpy:418
+translate portuguese act3_3_5_2bcb6e66:
+
+    # n "The Wanderer picks up the empty case and carries it back to the annex."
+    n "O Andarilho pega a caixa vazia e a leva de volta para o anexo."
+
+# game/scenes/act3.rpy:430
+translate portuguese act3_3_6_720ecdeb:
+
+    # n "The Echo is solid, and cannot stop looking at his own hands."
+    n "O Eco está sólido, e não consegue parar de olhar para as próprias mãos."
+
 # game/scenes/act3.rpy:364
 translate portuguese act3_3_6_c0131ccb:
 
@@ -825,6 +981,12 @@ translate portuguese act3_3_6_0980fcd5:
 
     # echo "Both can be true."
     echo "As duas coisas podem ser verdade."
+
+# game/scenes/act3.rpy:436
+translate portuguese act3_3_6_752efa78:
+
+    # n "The Wanderer lowers himself to the floor and leans his back against the table. The Echo does the same, a foot away. For a long moment neither speaks."
+    n "O Andarilho se deixa sentar no chão e encosta as costas na mesa. O Eco faz o mesmo, a um palmo dele. Por um longo momento, nenhum dos dois fala."
 
 # game/scenes/act3.rpy:369
 translate portuguese act3_3_6_74255e17:
@@ -862,6 +1024,12 @@ translate portuguese act3_3_6_d4016b56:
     # echo "Then don’t say anything."
     echo "Então não diga nada."
 
+# game/scenes/act3.rpy:445
+translate portuguese act3_3_6_550154ce:
+
+    # n "He pulls his knees up. He looks younger than he ever has."
+    n "Ele puxa os joelhos para junto do peito. Nunca pareceu tão jovem."
+
 # game/scenes/act3.rpy:376
 translate portuguese act3_3_6_46fe1fe0:
 
@@ -891,6 +1059,54 @@ translate portuguese act3_3_6_f593d61d:
 
     # n "The Wanderer looks as surprised by the word as the Echo does. Neither of them knows what to do with it, so the Echo leans his head back against the table and closes his eyes."
     n "O Andarilho parece tão surpreso com a palavra quanto o Eco. Nenhum dos dois sabe o que fazer com ela, então o Eco recosta a cabeça na mesa e fecha os olhos."
+
+# game/scenes/act3.rpy:456
+translate portuguese act3_3_6_e8093ca7:
+
+    # n "The two of them laugh, once, at the same time."
+    n "Os dois riem, uma vez só, ao mesmo tempo."
+
+# game/scenes/act3.rpy:475
+translate portuguese act3_3_6_f48268c3:
+
+    # n "You sit down between them. Nobody asks you to explain yourself."
+    n "Você se senta entre os dois. Ninguém pede explicação."
+
+# game/scenes/act3.rpy:476
+translate portuguese act3_3_6_2cc8160f:
+
+    # n "After a while, the Echo’s shoulder comes to rest against yours. The Wanderer sees it and, for once, says nothing."
+    n "Depois de um tempo, o ombro do Eco vem descansar no seu. O Andarilho vê e, pela primeira vez, não diz nada."
+
+# game/scenes/act3.rpy:478
+translate portuguese act3_3_6_f1d730f7:
+
+    # n "You make tea. Three cups. The Echo opens one eye at the smell."
+    n "Você faz chá. Três xícaras. O Eco abre um olho ao sentir o cheiro."
+
+# game/scenes/act3.rpy:479
+translate portuguese act3_3_6_dabb701a:
+
+    # echo "Is it bitter?"
+    echo "Está amargo?"
+
+# game/scenes/act3.rpy:480
+translate portuguese act3_3_6_f996696d:
+
+    # mc "Very."
+    mc "Muito."
+
+# game/scenes/act3.rpy:481
+translate portuguese act3_3_6_8a125a21:
+
+    # echo "Of course it is."
+    echo "Mas é claro."
+
+# game/scenes/act3.rpy:482
+translate portuguese act3_3_6_e9ee9b81:
+
+    # n "He holds out his hand for it anyway."
+    n "Ele estende a mão mesmo assim."
 
 # game/scenes/act3.rpy:400
 translate portuguese act3_3_6_902e5f21:
@@ -1144,6 +1360,18 @@ translate portuguese act3_3_6b_6b687564:
     # echo "No. But we do have to be here when it comes."
     echo "Não. Mas precisamos estar aqui quando ele chegar."
 
+# game/scenes/act3.rpy:580
+translate portuguese act3_3_7_7e4a25fb:
+
+    # n "The Folio has three pages left that aren’t torn or inked, and the Doctor’s torn corner is stitched onto the margin with a thread of his own cold handwriting. The thread is shaped like a clean signature."
+    n "Restam ao Fólio três páginas sem rasgos e sem tinta, e o canto que o Doutor arrancou está costurado na margem com um fio da própria letra fria dele. O fio tem a forma de uma assinatura impecável."
+
+# game/scenes/act3.rpy:583
+translate portuguese act3_3_7_8ed69ee6:
+
+    # n "Nahida appears at the stair door, very small against the dark."
+    n "Nahida aparece na porta da escada, bem pequena contra o escuro."
+
 # game/scenes/act3.rpy:477
 translate portuguese act3_3_7_e04d1719:
 
@@ -1168,11 +1396,23 @@ translate portuguese act3_3_7_afba980b:
     # nahida "Who gets to hold the pen."
     nahida "Quem vai empunhar a Pena."
 
+# game/scenes/act3.rpy:588
+translate portuguese act3_3_7_d09a69c3:
+
+    # n "She looks at the sky."
+    n "Ela olha para o céu."
+
 # game/scenes/act3.rpy:482
 translate portuguese act3_3_7_d6cff59f:
 
     # nahida "One of them, or neither, or both. I won’t tell you which is right. I’m the God of Wisdom; I know that’s a lie that people mostly want to be told."
     nahida "Um deles, nenhum, ou os dois. Não vou dizer qual é o certo. Sou a Deusa da Sabedoria; sei que “o certo” é uma mentira que as pessoas quase sempre querem ouvir."
+
+# game/scenes/act3.rpy:592
+translate portuguese act3_3_7_fa1e494c:
+
+    # n "She smiles, small and tired, and goes back down."
+    n "Ela sorri, um sorriso pequeno e cansado, e desce de volta."
 
 # game/scenes/act3.rpy:485
 translate portuguese act3_3_7_749acb38:

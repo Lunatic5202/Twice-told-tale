@@ -1,4 +1,10 @@
 ﻿
+# game/scenes/act3.rpy:16
+translate tchinese act3_3_1_a6a93d81:
+
+    # n "The Wanderer is walking half a step ahead of you. The Echo is a shade at your shoulder, visible only as a tint in the air where he stands."
+    n "流浪者走在你前方半步。回響是你肩邊的一抹影子，只有他所站之處的空氣，隱約透出一點顏色。"
+
 # game/scenes/act3.rpy:13
 translate tchinese act3_3_1_487b08ac:
 
@@ -36,6 +42,12 @@ translate tchinese act3_3_1_1d369f07:
     echo "或者，他想讓我們以為是自己找到了他。不管哪種，都別第一個進門。"
 
 # game/scenes/act3.rpy:23
+translate tchinese act3_3_1_9a35eab8:
+
+    # n "A courier in a gray coat crosses the plaza and presses a small flat case into your hands before you can step away. He is gone into the crowd by the time you look up."
+    n "一個灰衣信使穿過廣場，你還來不及躲開，他就把一個扁平的小匣子塞進你手裡。等你抬起頭，他已經消失在人群中。"
+
+# game/scenes/act3.rpy:23
 translate tchinese act3_3_1_909cd867:
 
     # wanderer "Don’t."
@@ -46,6 +58,12 @@ translate tchinese act3_3_1_7b23a23c:
 
     # echo "(softly) Open it."
     echo "（輕聲）打開它。"
+
+# game/scenes/act3.rpy:43
+translate tchinese act3_3_1_ce803320:
+
+    # n "You hold it between the three of you. The brass clicks."
+    n "你把它捧在三人中間。銅扣喀噠一聲彈開。"
 
 # game/scenes/act3.rpy:44
 translate tchinese act3_3_1_ade416f1:
@@ -59,12 +77,17 @@ translate tchinese act3_3_1_42726767:
     # wanderer "Then we don’t leave it in his hands."
     wanderer "那就更不能留在他手裡。"
 
-
 # game/scenes/act3.rpy:48
 translate tchinese act3_3_1_ed37e38b:
 
     # wanderer "(taking it, surprised) ...Thank you."
     wanderer "（接過來，有些意外）……謝謝。"
+
+# game/scenes/act3.rpy:53
+translate tchinese act3_3_1_14b529e7:
+
+    # n "He opens it with two fingers, as one handles something dead."
+    n "他用兩根手指打開它，像在擺弄什麼死物。"
 
 # game/scenes/act3.rpy:54
 translate tchinese act3_3_1_ade416f1_1:
@@ -78,6 +101,17 @@ translate tchinese act3_3_1_d04d8741:
     # wanderer "I know. I’m not taking it from you."
     wanderer "我知道。我不會跟你搶。"
 
+# game/scenes/act3.rpy:65
+translate tchinese act3_3_1_ba388630:
+
+    # n "Behind the pillar the latch pops easily. You’re alone with it for four seconds."
+    n "柱子後面，搭扣一撥就開了。有四秒鐘，只有你和它。"
+
+# game/scenes/act3.rpy:67
+translate tchinese act3_3_1_5ea54cb0:
+
+    # n "It is cold, and in the middle of it hangs a tiny captive electric glow."
+    n "它是冷的，中央懸著一小團被囚住的電光。"
 
 # game/scenes/act3.rpy:62
 translate tchinese act3_3_1_7b66b21a:
@@ -97,6 +131,11 @@ translate tchinese act3_3_1_6e747790:
     # echo "(a sound that is almost a laugh) Don’t. Don’t make it ours now."
     echo "（一聲近乎笑的氣音）別。別偏偏在這時候說成「我們的」。"
 
+# game/scenes/act3.rpy:78
+translate tchinese act3_3_1_574863e0:
+
+    # n "A note lies folded beneath it."
+    n "底下壓著一張摺好的字條。"
 
 # game/scenes/act3.rpy:76
 translate tchinese act3_3_2_a50ea3a2:
@@ -139,6 +178,12 @@ translate tchinese act3_3_2_7a4d4285:
 
     # nahida "And then he’ll make a thousand of them."
     nahida "然後，他會造出一千本。"
+
+# game/scenes/act3.rpy:101
+translate tchinese act3_3_2_a518fb4a:
+
+    # n "Nobody speaks."
+    n "沒有人說話。"
 
 # game/scenes/act3.rpy:84
 translate tchinese act3_3_2_30c81ba7:
@@ -205,7 +250,6 @@ translate tchinese act3_3_2_9e8d72ea:
 
     # mc "I won’t ask you to be anyone else."
     mc "我不會要你變成別人。"
-
 
 # game/scenes/act3.rpy:133
 translate tchinese act3_3_2b_5d0e6155:
@@ -357,7 +401,6 @@ translate tchinese act3_3_2b_0bb35c82:
     # echo "And yet it sounds like something I would have said."
     echo "可聽起來，倒像是我會說的話。"
 
-
 # game/scenes/act3.rpy:182
 translate tchinese act3_3_3_b32da5df:
 
@@ -382,6 +425,11 @@ translate tchinese act3_3_3_99fe05d1:
     # dottore "I’m looking at the room. You happen to be the most interesting thing missing from it."
     dottore "我只是在打量房間。碰巧，這房間裡缺的東西當中，數你最有意思。"
 
+# game/scenes/act3.rpy:220
+translate tchinese act3_3_3_0f0209c9:
+
+    # n "He smiles. The smile goes nowhere near his eyes."
+    n "他微微一笑。那笑意，離眼睛還遠得很。"
 
 # game/scenes/act3.rpy:190
 translate tchinese act3_3_3_bcba07cd:
@@ -412,6 +460,12 @@ translate tchinese act3_3_3_2693c5ce:
 
     # dottore "That does tend to shorten negotiations."
     dottore "確實，這往往能讓談判簡短許多。"
+
+# game/scenes/act3.rpy:228
+translate tchinese act3_3_3_5766d882:
+
+    # n "He takes a slim vial from his pocket and sets it on the glass table. It glows a pale gold."
+    n "他從口袋裡取出一隻細長的藥瓶，放在玻璃桌上。瓶裡泛著淡淡的金光。"
 
 # game/scenes/act3.rpy:196
 translate tchinese act3_3_3_56bbc9c9:
@@ -485,6 +539,18 @@ translate tchinese act3_3_3_75c15bbf:
     # echo "I understand you want me to stop answering back."
     echo "我明白的是，你想讓我別再回嘴。"
 
+# game/scenes/act3.rpy:244
+translate tchinese act3_3_3_52b99481:
+
+    # n "The Echo’s voice has gone thin. The Wanderer’s hand has tightened on his own sleeve."
+    n "回響的聲音變得單薄。流浪者的手揪緊了自己的袖子。"
+
+# game/scenes/act3.rpy:245
+translate tchinese act3_3_3_4916b5cf:
+
+    # n "They both look at you."
+    n "他們都看向了你。"
+
 # game/scenes/act3.rpy:234
 translate tchinese act3_3_3_58d284fe:
 
@@ -514,6 +580,12 @@ translate tchinese act3_3_3_d87c1f29:
 
     # echo "(a long beat) ...And I’d like to keep my seat at the table. Small as it is."
     echo "（良久）……而我想保住我在桌邊的位子。哪怕它再小。"
+
+# game/scenes/act3.rpy:277
+translate tchinese act3_3_3_86a127fa:
+
+    # n "The vial is warm against your palm. The Doctor’s smile deepens."
+    n "藥瓶貼著你的掌心，是溫熱的。博士的笑意更深了。"
 
 # game/scenes/act3.rpy:245
 translate tchinese act3_3_3_dc91d539:
@@ -587,7 +659,6 @@ translate tchinese act3_3_4_68ec10d7:
     # mc "I don't."
     mc "我不後悔。"
 
-
 # game/scenes/act3.rpy:275
 translate tchinese act3_3_4_b87f1ef1:
 
@@ -642,11 +713,23 @@ translate tchinese act3_3_4_37e48ed7:
     # echo "I know what he does. I remember the part he leaves out when he tells the story."
     echo "我知道他會做什麼。他講這個故事時略過不提的那部分，我都記得。"
 
+# game/scenes/act3.rpy:319
+translate tchinese act3_3_4_91bad136:
+
+    # n "The glass cube’s walls begin to hum."
+    n "玻璃牢籠的四壁開始嗡嗡作響。"
+
 # game/scenes/act3.rpy:306
 translate tchinese act3_3_4_d436e537:
 
     # dottore "Then we wait. I’m very good at waiting. It is, I believe, the one trait the two of us share."
     dottore "那我們就等。我很擅長等待。我想，這大概是我們倆唯一的共同點。"
+
+# game/scenes/act3.rpy:349
+translate tchinese act3_3_4_e431b23f:
+
+    # n "Dottore examines the page against the light for four full seconds."
+    n "多托雷把那頁紙對著光，足足端詳了四秒。"
 
 # game/scenes/act3.rpy:309
 translate tchinese act3_3_4_b209b00d:
@@ -654,11 +737,23 @@ translate tchinese act3_3_4_b209b00d:
     # dottore "(with something like admiration) ...Clever. Not enough. But clever."
     dottore "（近乎讚賞）……聰明。還不夠。但很聰明。"
 
+# game/scenes/act3.rpy:352
+translate tchinese act3_3_4_d3a485c5:
+
+    # n "The word flares; hairline cracks race across the glass, then stop at the frame."
+    n "那個字驟然亮起。細密的裂紋竄過整面玻璃，在邊框處停了下來。"
+
 # game/scenes/act3.rpy:315
 translate tchinese act3_3_4_5f5751be:
 
     # dottore "A lovely attempt. The glass is still stronger than one word. For now."
     dottore "漂亮的嘗試。只是這玻璃，還是比一個字結實。至少眼下如此。"
+
+# game/scenes/act3.rpy:363
+translate tchinese act3_3_4_0994a1e2:
+
+    # n "The Folio slides through the slot. The Doctor takes it, but keeps it within sight."
+    n "書冊從遞物口滑了過去。博士拿起它，卻始終沒讓它離開你的視線。"
 
 # game/scenes/act3.rpy:319
 translate tchinese act3_3_4_f4d5eab4:
@@ -702,6 +797,24 @@ translate tchinese act3_3_5_ef6831c5:
     # n "The Echo stares at him through the glass. Then he puts his palm against it, fingers spread. The Wanderer matches him from the other side."
     n "回響隔著玻璃盯著他。然後，他張開五指，將掌心貼上玻璃。另一側，流浪者抬起手，與他掌心相對。"
 
+# game/scenes/act3.rpy:386
+translate tchinese act3_3_5_7be24416:
+
+    # n "The glass cube falls in a cascade of bright dust."
+    n "玻璃牢籠化作閃亮的塵屑，傾瀉而下。"
+
+# game/scenes/act3.rpy:391
+translate tchinese act3_3_5_3416a85f:
+
+    # n "And in the dust, for the first time, the two of them are standing side by side in the same room: the Wanderer’s body, and the Echo, visible and solid, to every eye in the laboratory."
+    n "塵屑之中，他們兩個第一次並肩站在同一個房間裡：流浪者的身體，還有回響。他有了實體，實驗室裡的每一雙眼睛都看得見。"
+
+# game/scenes/act3.rpy:392
+translate tchinese act3_3_5_366f854e:
+
+    # n "It lasts four seconds. It looks like both of them are about to fall over."
+    n "這一刻持續了四秒。他們兩個看起來都快要倒下了。"
+
 # game/scenes/act3.rpy:339
 translate tchinese act3_3_5_7a1a87f2:
 
@@ -713,6 +826,12 @@ translate tchinese act3_3_5_c7dbf1d6:
 
     # dottore "Thank you. Truly. That’s the data I needed."
     dottore "謝謝。真心的。這正是我需要的資料。"
+
+# game/scenes/act3.rpy:399
+translate tchinese act3_3_5_7fc65a29:
+
+    # n "He steps back through a door that wasn’t there a moment ago. It closes. A lock turns."
+    n "他後退一步，穿過一扇片刻前還不存在的門。門關上了。鎖轉動了一下。"
 
 # game/scenes/act3.rpy:342
 translate tchinese act3_3_5_1ee8b36d:
@@ -732,11 +851,29 @@ translate tchinese act3_3_5_770b4822:
     # echo "The book!"
     echo "書！"
 
+# game/scenes/act3.rpy:407
+translate tchinese act3_3_5_c60e3c9b:
+
+    # n "The Echo pulls the Folio back through the broken slot. The Wanderer catches it as it skids across the floor."
+    n "回響從破碎的遞物口把書冊拉了回來。書冊滑過地面，被流浪者一把接住。"
+
 # game/scenes/act3.rpy:348
 translate tchinese act3_3_5_5318294a:
 
     # wanderer "Got it."
     wanderer "接住了。"
+
+# game/scenes/act3.rpy:413
+translate tchinese act3_3_5_bb95c6d3:
+
+    # n "On the floor, in the glittering dust, lies a small velvet case. It is open. The Gnosis is gone."
+    n "地上，閃爍的塵屑裡躺著一個小小的絲絨匣子。匣子開著，神之心不見了。"
+
+# game/scenes/act3.rpy:414
+translate tchinese act3_3_5_78142239:
+
+    # n "Beside it lie a torn corner of the Folio and a single line of the Doctor’s handwriting."
+    n "旁邊是書冊被撕下的一角，還有博士親筆寫的一行字。"
 
 # game/scenes/act3.rpy:352
 translate tchinese act3_3_5_bb21fafd:
@@ -756,6 +893,18 @@ translate tchinese act3_3_5_1cda7883:
     # note "Day 30. The old dawn. I’ll collect the rest then. —D."
     note "第三十天。舊日的黎明。屆時，餘下的部分我會親自來取。——D"
 
+# game/scenes/act3.rpy:418
+translate tchinese act3_3_5_2bcb6e66:
+
+    # n "The Wanderer picks up the empty case and carries it back to the annex."
+    n "流浪者撿起空匣子，把它帶回了附樓。"
+
+# game/scenes/act3.rpy:430
+translate tchinese act3_3_6_720ecdeb:
+
+    # n "The Echo is solid, and cannot stop looking at his own hands."
+    n "回響有了實體，卻怎麼也沒辦法不去看自己的雙手。"
+
 # game/scenes/act3.rpy:364
 translate tchinese act3_3_6_c0131ccb:
 
@@ -773,6 +922,12 @@ translate tchinese act3_3_6_0980fcd5:
 
     # echo "Both can be true."
     echo "兩樣都可以是真的。"
+
+# game/scenes/act3.rpy:436
+translate tchinese act3_3_6_752efa78:
+
+    # n "The Wanderer lowers himself to the floor and leans his back against the table. The Echo does the same, a foot away. For a long moment neither speaks."
+    n "流浪者在地上坐下，背靠著桌子。回響也照樣坐下，隔著一步遠。好一陣子，誰都沒有開口。"
 
 # game/scenes/act3.rpy:369
 translate tchinese act3_3_6_74255e17:
@@ -810,6 +965,12 @@ translate tchinese act3_3_6_d4016b56:
     # echo "Then don’t say anything."
     echo "那就什麼都別說。"
 
+# game/scenes/act3.rpy:445
+translate tchinese act3_3_6_550154ce:
+
+    # n "He pulls his knees up. He looks younger than he ever has."
+    n "他把膝蓋蜷到胸前。他看起來從沒這麼年輕過。"
+
 # game/scenes/act3.rpy:376
 translate tchinese act3_3_6_46fe1fe0:
 
@@ -839,6 +1000,54 @@ translate tchinese act3_3_6_f593d61d:
 
     # n "The Wanderer looks as surprised by the word as the Echo does. Neither of them knows what to do with it, so the Echo leans his head back against the table and closes his eyes."
     n "這三個字讓流浪者自己也吃了一驚，不亞於回響。兩人都不知道該拿它怎麼辦，於是回響把頭往後一靠，抵著桌沿，閉上了眼睛。"
+
+# game/scenes/act3.rpy:456
+translate tchinese act3_3_6_e8093ca7:
+
+    # n "The two of them laugh, once, at the same time."
+    n "他們兩個笑了。只一聲，在同一刻。"
+
+# game/scenes/act3.rpy:475
+translate tchinese act3_3_6_f48268c3:
+
+    # n "You sit down between them. Nobody asks you to explain yourself."
+    n "你在他們中間坐下。沒有人問你為什麼。"
+
+# game/scenes/act3.rpy:476
+translate tchinese act3_3_6_2cc8160f:
+
+    # n "After a while, the Echo’s shoulder comes to rest against yours. The Wanderer sees it and, for once, says nothing."
+    n "過了一陣，回響的肩膀靠上了你的肩膀。流浪者看見了，難得地什麼也沒說。"
+
+# game/scenes/act3.rpy:478
+translate tchinese act3_3_6_f1d730f7:
+
+    # n "You make tea. Three cups. The Echo opens one eye at the smell."
+    n "你泡了茶，三杯。聞到茶香，回響睜開了一隻眼。"
+
+# game/scenes/act3.rpy:479
+translate tchinese act3_3_6_dabb701a:
+
+    # echo "Is it bitter?"
+    echo "苦嗎？"
+
+# game/scenes/act3.rpy:480
+translate tchinese act3_3_6_f996696d:
+
+    # mc "Very."
+    mc "很苦。"
+
+# game/scenes/act3.rpy:481
+translate tchinese act3_3_6_8a125a21:
+
+    # echo "Of course it is."
+    echo "我就知道。"
+
+# game/scenes/act3.rpy:482
+translate tchinese act3_3_6_e9ee9b81:
+
+    # n "He holds out his hand for it anyway."
+    n "話是這麼說，他還是伸出了手。"
 
 # game/scenes/act3.rpy:400
 translate tchinese act3_3_6_902e5f21:
@@ -1092,6 +1301,18 @@ translate tchinese act3_3_6b_6b687564:
     # echo "No. But we do have to be here when it comes."
     echo "是不必。但它來的時候，我們得在。"
 
+# game/scenes/act3.rpy:580
+translate tchinese act3_3_7_7e4a25fb:
+
+    # n "The Folio has three pages left that aren’t torn or inked, and the Doctor’s torn corner is stitched onto the margin with a thread of his own cold handwriting. The thread is shaped like a clean signature."
+    n "書冊裡沒有破損、也沒有落墨的，只剩三頁。博士撕走的那一角被縫回了頁邊，縫線是他自己那冰冷的字跡，針腳走成一個工整的簽名。"
+
+# game/scenes/act3.rpy:583
+translate tchinese act3_3_7_8ed69ee6:
+
+    # n "Nahida appears at the stair door, very small against the dark."
+    n "納西妲出現在樓梯口，襯著夜色，顯得那麼小。"
+
 # game/scenes/act3.rpy:477
 translate tchinese act3_3_7_e04d1719:
 
@@ -1116,11 +1337,23 @@ translate tchinese act3_3_7_afba980b:
     # nahida "Who gets to hold the pen."
     nahida "由誰來執筆。"
 
+# game/scenes/act3.rpy:588
+translate tchinese act3_3_7_d09a69c3:
+
+    # n "She looks at the sky."
+    n "她望了望天空。"
+
 # game/scenes/act3.rpy:482
 translate tchinese act3_3_7_d6cff59f:
 
     # nahida "One of them, or neither, or both. I won’t tell you which is right. I’m the God of Wisdom; I know that’s a lie that people mostly want to be told."
     nahida "他們中的一個，或者誰都不是，或者兩個都是。我不會告訴你哪個才對。我是智慧之神，所以我知道，「正確答案」往往是人們最想聽的那句謊話。"
+
+# game/scenes/act3.rpy:592
+translate tchinese act3_3_7_fa1e494c:
+
+    # n "She smiles, small and tired, and goes back down."
+    n "她笑了笑，笑意淺而疲憊，然後轉身下樓去了。"
 
 # game/scenes/act3.rpy:485
 translate tchinese act3_3_7_749acb38:
@@ -1133,7 +1366,6 @@ translate tchinese act3_3_7_f57df91d:
 
     # echo "He’s already writing."
     echo "他已經在寫了。"
-
 
 translate tchinese strings:
 

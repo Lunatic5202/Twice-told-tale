@@ -35,6 +35,12 @@ translate korean act1_1_1_2002d441:
     # wanderer "Hmph. I’m leaving."
     wanderer "흥. 간다."
 
+# game/scenes/act1.rpy:27
+translate korean act1_1_1_1658da30:
+
+    # n "He turns on his heel. The air in the doorway ripples green. Something small steps through it, as if the door had been waiting for her."
+    n "그가 휙 돌아선다. 문간의 공기가 초록빛으로 일렁인다. 자그마한 누군가가 그 사이로 걸어 들어온다. 문이 여태 그녀를 기다리고 있었다는 듯이."
+
 # game/scenes/act1.rpy:30
 translate korean act1_1_1_d0ebef88:
 
@@ -70,6 +76,12 @@ translate korean act1_1_1_66b84578:
 
     # nahida "I don’t know how it happened. I know the book has been changed, and I know you’re both here."
     nahida "어떻게 된 건지는 나도 몰라. 아는 건 책이 바뀌었다는 것, 그리고 너희 둘 다 여기 있다는 것뿐이야."
+
+# game/scenes/act1.rpy:50
+translate korean act1_1_1_76e4b7f1:
+
+    # n "She looks at you. Both men look at you."
+    n "그녀가 이쪽을 본다. 두 남자도 이쪽을 본다."
 
 # game/scenes/act1.rpy:53
 translate korean act1_1_1_053645ac:
@@ -173,6 +185,12 @@ translate korean act1_1_1_a3d4a782:
     # echo "Drafts are where the truth is."
     echo "진실은 원래 초고에 있는 법이지."
 
+# game/scenes/act1.rpy:78
+translate korean act1_1_1_4a3ea4c0:
+
+    # n "They stare at each other the way two people stare into a mirror that talks back."
+    n "두 사람이 서로를 노려본다. 말대꾸하는 거울이라도 들여다보는 것처럼."
+
 # game/scenes/act1.rpy:82
 translate korean act1_1_1_5fea5b8a:
 
@@ -196,6 +214,12 @@ translate korean act1_1_1_96acad5e:
 
     # nahida "I considered it. If I burn the book, he burns with it."
     nahida "생각해 봤어. 하지만 책을 태우면 그도 같이 타."
+
+# game/scenes/act1.rpy:87
+translate korean act1_1_1_a325448a:
+
+    # n "The Wanderer’s jaw tightens. He says nothing."
+    n "방랑자의 턱에 힘이 들어간다. 그는 아무 말도 하지 않는다."
 
 # game/scenes/act1.rpy:91
 translate korean act1_1_1_9ac2f331:
@@ -232,6 +256,12 @@ translate korean act1_1_1_a9fc006f:
 
     # nahida "And no one outside this room learns that there are two. Not yet. The Doctor reads Irminsul the way you read menus."
     nahida "그리고 둘이라는 건 이 방 밖으로 새어 나가면 안 돼. 아직은. 박사는 세계수를 메뉴판 읽듯이 읽는 사람이거든."
+
+# game/scenes/act1.rpy:97
+translate korean act1_1_1_11c42778:
+
+    # n "The Wanderer’s hat tilts. Only slightly."
+    n "방랑자의 모자가 기울어진다. 아주 살짝."
 
 # game/scenes/act1.rpy:107
 translate korean choice_1_1_bd3aa390:
@@ -293,6 +323,12 @@ translate korean act1_1_2_53f28f13:
     # wanderer "So do some students, if you ask the wrong professor."
     wanderer "교수를 잘못 골라 물어보면 학생 태반이 새대가리라고 할걸."
 
+# game/scenes/act1.rpy:137
+translate korean act1_1_2_a6b4eb90:
+
+    # n "Two familiar silhouettes cross the courtyard. Tighnari first, ears up. Cyno behind him with a card deck."
+    n "낯익은 그림자 둘이 안뜰을 가로질러 온다. 귀를 쫑긋 세운 타이나리가 앞장서고, 카드 덱을 든 사이노가 뒤를 따른다."
+
 # game/scenes/act1.rpy:144
 translate korean act1_1_2_65c3fdb8:
 
@@ -329,6 +365,17 @@ translate korean act1_1_2_c44dac88:
     # cyno "It needed a little more time."
     cyno "숙성이 덜 됐군."
 
+# game/scenes/act1.rpy:153
+translate korean act1_1_2_a9401866:
+
+    # n "Tighnari’s eyes pass over the Echo. Nothing. No flicker. He does not know him at all."
+    n "타이나리의 시선이 잔향을 스쳐 지나간다. 아무것도 없다. 흔들림조차 없다. 전혀 모르는 사람을 보는 눈이다."
+
+# game/scenes/act1.rpy:154
+translate korean act1_1_2_68edf57a:
+
+    # n "The Echo’s smile slips for half a second."
+    n "잔향의 미소가 아주 잠깐, 무너진다."
 
 # game/scenes/act1.rpy:164
 translate korean act1_1_2_e2c9d18c:
@@ -414,6 +461,12 @@ translate korean act1_1_3_4fbacefe:
     # n "The Wanderer has no use for dinner. He says this whenever someone offers him food, which is often enough that people have stopped asking. Still, he keeps looking at the empty place across from him."
     n "방랑자에게 저녁밥은 필요 없다. 누가 음식을 권할 때마다 그렇게 말하는데, 하도 자주 말해서 이제는 권하는 사람도 없다. 그런데도 그는 맞은편 빈자리를 자꾸만 바라본다."
 
+# game/scenes/act1.rpy:217
+translate korean act1_1_3_3fa4afc5:
+
+    # n "You set two places. Then, after a moment, a third."
+    n "두 사람 몫의 자리를 차린다. 그리고 잠시 뒤, 한 자리 더."
+
 # game/scenes/act1.rpy:223
 translate korean act1_1_3_bef71277:
 
@@ -431,6 +484,12 @@ translate korean act1_1_3_f3703018:
 
     # mc "I know. Sit anyway."
     mc "알아. 그래도 앉아."
+
+# game/scenes/act1.rpy:225
+translate korean act1_1_3_2e9f40f1:
+
+    # n "He sits. The Echo, after a long, theatrical sigh, sits across from him."
+    n "그가 앉는다. 잔향도 길고 연극적인 한숨을 내쉬고는 맞은편에 앉는다."
 
 # game/scenes/act1.rpy:233
 translate korean act1_1_3_458c521e:
@@ -486,6 +545,12 @@ translate korean act1_1_3_320fd817:
     # echo "Spoken like someone who has made peace with swallowing things."
     echo "뭐든 꾹꾹 삼키는 데 이골이 난 놈다운 소리군."
 
+# game/scenes/act1.rpy:244
+translate korean act1_1_3_dfc6f7e5:
+
+    # n "Silence. The Wanderer looks into his cup."
+    n "침묵. 방랑자가 자기 찻잔을 들여다본다."
+
 # game/scenes/act1.rpy:255
 translate korean choice_1_3_8a4aaa0f:
 
@@ -534,6 +599,12 @@ translate korean choice_1_3_cdc83a28:
     # wanderer "(almost a smile) That’s how it starts."
     wanderer "(웃음에 가까운 얼굴로) 그렇게 시작되는 거야."
 
+# game/scenes/act1.rpy:281
+translate korean act1_1_4_cae5fe31:
+
+    # n "The Echo sits against a bookcase, one hand pressed over his ear. The Wanderer stands over him with a small velvet roll of tools."
+    n "잔향이 책장에 기대앉아 한 손으로 귀를 누르고 있다. 방랑자는 작은 벨벳 연장 꾸러미를 들고 그 앞에 서 있다."
+
 # game/scenes/act1.rpy:287
 translate korean act1_1_4_21679492:
 
@@ -563,6 +634,12 @@ translate korean act1_1_4_ba111d3c:
 
     # wanderer "You need a very small screwdriver and someone patient. I’m neither. So."
     wanderer "필요한 건 아주 작은 드라이버랑 참을성 있는 사람이야. 난 둘 다 아니고. 그러니까."
+
+# game/scenes/act1.rpy:292
+translate korean act1_1_4_874151a7:
+
+    # n "He looks at you. You are already holding the Pen."
+    n "그가 이쪽을 본다. 손에는 이미 펜이 들려 있다."
 
 # game/scenes/act1.rpy:304
 translate korean choice_1_4_46ca3016:
@@ -617,6 +694,12 @@ translate korean act1_1_5_2833fdde:
 
     # echo "You can."
     echo "넌 읽을 수 있지."
+
+# game/scenes/act1.rpy:338
+translate korean act1_1_5_a6f82442:
+
+    # n "The Wanderer shuts the Folio with a flat hand."
+    n "방랑자가 손바닥으로 폴리오를 탁 덮는다."
 
 # game/scenes/act1.rpy:342
 translate korean act1_1_5_dc88cade:
@@ -713,7 +796,6 @@ translate korean act1_1_5b_38f30585:
 
     # n "You find the Wanderer in the narrow aisle between the shelves. He has taken the Folio from the table but has not opened it. The Echo stands at the far end of the aisle, pretending to inspect a book whose title is upside down."
     n "방랑자는 서가 사이 좁은 통로에 있다. 탁자에서 폴리오를 가져왔지만 펼치지는 않았다. 잔향은 통로 맨 끝에 서서 책 한 권을 살펴보는 척하고 있다. 제목이 거꾸로 된 책이다."
-
 
 # game/scenes/act1.rpy:390
 translate korean act1_1_5b_80e11331:
@@ -967,6 +1049,12 @@ translate korean act1_1_6_16304571:
     # wanderer "I was the only thing missing."
     wanderer "빠진 건 나 하나뿐이었지."
 
+# game/scenes/act1.rpy:475
+translate korean act1_1_6_d0fbbe8a:
+
+    # n "He turns his cup in his hands."
+    n "그가 두 손으로 찻잔을 돌린다."
+
 # game/scenes/act1.rpy:479
 translate korean act1_1_6_dce09604:
 
@@ -1002,6 +1090,18 @@ translate korean choice_1_6_1c08894b:
 
     # wanderer "(long silence) I think I’d like not to have to answer that tonight."
     wanderer "(긴 침묵) 오늘 밤만큼은 대답 안 해도 됐으면 좋겠다고 생각해."
+
+# game/scenes/act1.rpy:499
+translate korean choice_1_6_f17852bb:
+
+    # n "A foot on the roof stairs below. A pause. Then the stairs again, quickly."
+    n "아래쪽 옥상 계단에서 발소리가 난다. 멈춘다. 그리고 다시 계단 소리. 이번에는 빠르게."
+
+# game/scenes/act1.rpy:501
+translate korean choice_1_6_b66f694e:
+
+    # n "He leans over the stairwell. The Echo’s hat is just visible, disappearing down the dark."
+    n "그가 계단 아래로 몸을 내민다. 어둠 속으로 사라지는 잔향의 모자가 겨우 보인다."
 
 # game/scenes/act1.rpy:506
 translate korean choice_1_6_3088f924:
@@ -1045,6 +1145,12 @@ translate korean act1_1_7_680b3ab8:
     # nahida "Three doors, three rooms. Three betrayals. You’ve been carrying them for a long time. I’d rather you didn’t carry them alone anymore."
     nahida "문 셋, 방 셋. 배신 셋. 넌 오랫동안 그걸 짊어져 왔지. 이제는 혼자 짊어지지 않았으면 해."
 
+# game/scenes/act1.rpy:531
+translate korean act1_1_7_84c1b09c:
+
+    # n "At the back of the annex, the shelves shift. A small door opens in the margin of the world."
+    n "별관 안쪽에서 서가가 움직인다. 세상의 여백에 작은 문 하나가 열린다."
+
 # game/scenes/act1.rpy:547
 translate korean act1_1_7_8cf73137:
 
@@ -1062,6 +1168,48 @@ translate korean act1_1_7_240d908f:
 
     # echo "Then I will regret it with my eyes open."
     echo "그럼 두 눈 똑바로 뜨고 후회하지."
+
+# game/scenes/act1.rpy:554
+translate korean choice_1_7_b427aeb5:
+
+    # echo "How touching. Try not to hold my hand."
+    echo "눈물겹군. 내 손은 잡지 마."
+
+# game/scenes/act1.rpy:555
+translate korean choice_1_7_71e34e26:
+
+    # wanderer "I wasn’t going to."
+    wanderer "잡을 생각 없었어."
+
+# game/scenes/act1.rpy:560
+translate korean choice_1_7_c2c87f2a:
+
+    # n "A page burns anyway."
+    n "그래도 페이지 한 장은 타 버린다."
+
+# game/scenes/act1.rpy:561
+translate korean choice_1_7_09fde4ea:
+
+    # echo "So much for one more night."
+    echo "하룻밤 더 기다린 보람이 있군."
+
+# game/scenes/act1.rpy:562
+translate korean choice_1_7_09c6a9fe:
+
+    # wanderer "(quietly) It was worth asking."
+    wanderer "(조용히) 말이라도 꺼내 볼 만했어."
+
+# game/scenes/act1.rpy:566
+translate korean choice_1_7_f5173122:
+
+    # echo "(delighted) Well. The scribbler has a spine."
+    echo "(신이 나서) 이런. 글쟁이한테도 배짱이란 게 있었군."
+
+# game/scenes/act1.rpy:567
+translate korean choice_1_7_6af56854:
+
+    # wanderer "Don’t sound so pleased. Go after her."
+    wanderer "좋아하지 마. 얼른 따라가."
 
 translate korean strings:
 

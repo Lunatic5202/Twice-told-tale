@@ -4,6 +4,12 @@ translate spanish act3_3_1_487b08ac:
     # wanderer "Stay between us. And don’t talk to anyone in a white coat."
     wanderer "Quédate entre nosotros. Y no hables con nadie de bata blanca."
 
+# game/scenes/act3.rpy:16
+translate spanish act3_3_1_a6a93d81:
+
+    # n "The Wanderer is walking half a step ahead of you. The Echo is a shade at your shoulder, visible only as a tint in the air where he stands."
+    n "El Trotamundos camina medio paso delante de ti. El Eco es una sombra junto a tu hombro, visible apenas como un matiz en el aire donde está parado."
+
 # game/scenes/act3.rpy:14
 translate spanish act3_3_1_68fdfa20:
 
@@ -35,6 +41,12 @@ translate spanish act3_3_1_1d369f07:
     echo "O quiere que creamos que lo encontramos. En cualquier caso, no entres tú primero."
 
 # game/scenes/act3.rpy:23
+translate spanish act3_3_1_9a35eab8:
+
+    # n "A courier in a gray coat crosses the plaza and presses a small flat case into your hands before you can step away. He is gone into the crowd by the time you look up."
+    n "Un mensajero de abrigo gris cruza la plaza y te pone en las manos una caja pequeña y plana antes de que puedas apartarte. Cuando levantas la vista, ya se ha perdido entre la multitud."
+
+# game/scenes/act3.rpy:23
 translate spanish act3_3_1_909cd867:
 
     # wanderer "Don’t."
@@ -45,6 +57,12 @@ translate spanish act3_3_1_7b23a23c:
 
     # echo "(softly) Open it."
     echo "(en voz baja) Ábrela."
+
+# game/scenes/act3.rpy:43
+translate spanish act3_3_1_ce803320:
+
+    # n "You hold it between the three of you. The brass clicks."
+    n "La sostienes entre los tres. El broche de latón hace clic."
 
 # game/scenes/act3.rpy:44
 translate spanish act3_3_1_ade416f1:
@@ -70,6 +88,12 @@ translate spanish act3_3_1_ed37e38b:
     # wanderer "(taking it, surprised) ...Thank you."
     wanderer "(la toma, sorprendido) …Gracias."
 
+# game/scenes/act3.rpy:53
+translate spanish act3_3_1_14b529e7:
+
+    # n "He opens it with two fingers, as one handles something dead."
+    n "La abre con dos dedos, como quien toca algo muerto."
+
 # game/scenes/act3.rpy:54
 translate spanish act3_3_1_ade416f1_1:
 
@@ -88,6 +112,18 @@ translate spanish act3_3_1_36a5e5e0_1:
     # note "Archivist. You stole my half-written book and left me the ledger. Come to the Hall of Science the night after tomorrow. Come alone, or the Gnosis stays in my drawer. I only want to talk. —D."
     note "Archivista: usted robó mi libro a medio escribir y me dejó el libro de cuentas. Venga a la Sala de Ciencias pasado mañana por la noche. Venga sola, o la Gnosis se queda en mi cajón. Solo quiero conversar. —D."
 
+# game/scenes/act3.rpy:65
+translate spanish act3_3_1_ba388630:
+
+    # n "Behind the pillar the latch pops easily. You’re alone with it for four seconds."
+    n "Detrás del pilar, el cierre cede sin esfuerzo. Te quedas a solas con aquello cuatro segundos."
+
+# game/scenes/act3.rpy:67
+translate spanish act3_3_1_5ea54cb0:
+
+    # n "It is cold, and in the middle of it hangs a tiny captive electric glow."
+    n "Está frío, y en el centro flota, cautivo, un diminuto resplandor eléctrico."
+
 # game/scenes/act3.rpy:62
 translate spanish act3_3_1_7b66b21a:
 
@@ -105,6 +141,12 @@ translate spanish act3_3_1_6e747790:
 
     # echo "(a sound that is almost a laugh) Don’t. Don’t make it ours now."
     echo "(un sonido que casi es una risa) No. No me vengas ahora con «nuestro»."
+
+# game/scenes/act3.rpy:78
+translate spanish act3_3_1_574863e0:
+
+    # n "A note lies folded beneath it."
+    n "Debajo hay una nota doblada."
 
 # game/scenes/act3.rpy:69
 translate spanish act3_3_1_36a5e5e0_2:
@@ -153,6 +195,12 @@ translate spanish act3_3_2_7a4d4285:
 
     # nahida "And then he’ll make a thousand of them."
     nahida "Y luego fabricará mil más."
+
+# game/scenes/act3.rpy:101
+translate spanish act3_3_2_a518fb4a:
+
+    # n "Nobody speaks."
+    n "Nadie habla."
 
 # game/scenes/act3.rpy:84
 translate spanish act3_3_2_30c81ba7:
@@ -430,6 +478,12 @@ translate spanish act3_3_3_99fe05d1:
     # dottore "I’m looking at the room. You happen to be the most interesting thing missing from it."
     dottore "Miro la sala. Da la casualidad de que usted es lo más interesante que le falta."
 
+# game/scenes/act3.rpy:220
+translate spanish act3_3_3_0f0209c9:
+
+    # n "He smiles. The smile goes nowhere near his eyes."
+    n "Sonríe. La sonrisa no le llega ni cerca de los ojos."
+
 # game/scenes/act3.rpy:190
 translate spanish act3_3_3_bcba07cd:
 
@@ -459,6 +513,12 @@ translate spanish act3_3_3_2693c5ce:
 
     # dottore "That does tend to shorten negotiations."
     dottore "Sí, eso suele acortar las negociaciones."
+
+# game/scenes/act3.rpy:228
+translate spanish act3_3_3_5766d882:
+
+    # n "He takes a slim vial from his pocket and sets it on the glass table. It glows a pale gold."
+    n "Saca del bolsillo un frasco delgado y lo deja en la mesa de cristal. Brilla con un oro pálido."
 
 # game/scenes/act3.rpy:196
 translate spanish act3_3_3_56bbc9c9:
@@ -532,6 +592,18 @@ translate spanish act3_3_3_75c15bbf:
     # echo "I understand you want me to stop answering back."
     echo "Entiendo que quieres que deje de contestarte."
 
+# game/scenes/act3.rpy:244
+translate spanish act3_3_3_52b99481:
+
+    # n "The Echo’s voice has gone thin. The Wanderer’s hand has tightened on his own sleeve."
+    n "Al Eco se le ha adelgazado la voz. La mano del Trotamundos se ha cerrado sobre su propia manga."
+
+# game/scenes/act3.rpy:245
+translate spanish act3_3_3_4916b5cf:
+
+    # n "They both look at you."
+    n "Los dos te miran."
+
 # game/scenes/act3.rpy:234
 translate spanish act3_3_3_58d284fe:
 
@@ -561,6 +633,12 @@ translate spanish act3_3_3_d87c1f29:
 
     # echo "(a long beat) ...And I’d like to keep my seat at the table. Small as it is."
     echo "(tras una larga pausa) …Y a mí me gustaría conservar mi lugar en la mesa. Por pequeño que sea."
+
+# game/scenes/act3.rpy:277
+translate spanish act3_3_3_86a127fa:
+
+    # n "The vial is warm against your palm. The Doctor’s smile deepens."
+    n "El frasco está tibio contra tu palma. La sonrisa del Doctor se ensancha."
 
 # game/scenes/act3.rpy:245
 translate spanish act3_3_3_dc91d539:
@@ -694,11 +772,23 @@ translate spanish act3_3_4_37e48ed7:
     # echo "I know what he does. I remember the part he leaves out when he tells the story."
     echo "Sé lo que hace. Recuerdo la parte que se calla cuando cuenta la historia."
 
+# game/scenes/act3.rpy:319
+translate spanish act3_3_4_91bad136:
+
+    # n "The glass cube’s walls begin to hum."
+    n "Las paredes del cubo de cristal empiezan a zumbar."
+
 # game/scenes/act3.rpy:306
 translate spanish act3_3_4_d436e537:
 
     # dottore "Then we wait. I’m very good at waiting. It is, I believe, the one trait the two of us share."
     dottore "Entonces esperaremos. Se me da muy bien esperar. Creo que es el único rasgo que usted y yo tenemos en común."
+
+# game/scenes/act3.rpy:349
+translate spanish act3_3_4_e431b23f:
+
+    # n "Dottore examines the page against the light for four full seconds."
+    n "Dottore examina la página a contraluz durante cuatro segundos completos."
 
 # game/scenes/act3.rpy:309
 translate spanish act3_3_4_b209b00d:
@@ -706,11 +796,23 @@ translate spanish act3_3_4_b209b00d:
     # dottore "(with something like admiration) ...Clever. Not enough. But clever."
     dottore "(con algo parecido a la admiración) …Ingenioso. Insuficiente. Pero ingenioso."
 
+# game/scenes/act3.rpy:352
+translate spanish act3_3_4_d3a485c5:
+
+    # n "The word flares; hairline cracks race across the glass, then stop at the frame."
+    n "La palabra se enciende; grietas finas como cabellos recorren el cristal y se detienen en el marco."
+
 # game/scenes/act3.rpy:315
 translate spanish act3_3_4_5f5751be:
 
     # dottore "A lovely attempt. The glass is still stronger than one word. For now."
     dottore "Un intento encantador. El cristal sigue siendo más fuerte que una palabra. Por ahora."
+
+# game/scenes/act3.rpy:363
+translate spanish act3_3_4_0994a1e2:
+
+    # n "The Folio slides through the slot. The Doctor takes it, but keeps it within sight."
+    n "El Folio pasa por la ranura. El Doctor lo toma, pero lo mantiene a la vista."
 
 # game/scenes/act3.rpy:319
 translate spanish act3_3_4_f4d5eab4:
@@ -754,6 +856,24 @@ translate spanish act3_3_5_ef6831c5:
     # n "The Echo stares at him through the glass. Then he puts his palm against it, fingers spread. The Wanderer matches him from the other side."
     n "El Eco lo mira fijamente a través del cristal. Luego apoya la palma contra él, con los dedos abiertos. El Trotamundos hace lo mismo desde el otro lado."
 
+# game/scenes/act3.rpy:386
+translate spanish act3_3_5_7be24416:
+
+    # n "The glass cube falls in a cascade of bright dust."
+    n "El cubo de cristal se desploma en una cascada de polvo brillante."
+
+# game/scenes/act3.rpy:391
+translate spanish act3_3_5_3416a85f:
+
+    # n "And in the dust, for the first time, the two of them are standing side by side in the same room: the Wanderer’s body, and the Echo, visible and solid, to every eye in the laboratory."
+    n "Y en medio del polvo, por primera vez, los dos están de pie, uno al lado del otro, en la misma habitación: el cuerpo del Trotamundos y el Eco, visible y sólido a los ojos de todos en el laboratorio."
+
+# game/scenes/act3.rpy:392
+translate spanish act3_3_5_366f854e:
+
+    # n "It lasts four seconds. It looks like both of them are about to fall over."
+    n "Dura cuatro segundos. Los dos parecen a punto de caerse."
+
 # game/scenes/act3.rpy:339
 translate spanish act3_3_5_7a1a87f2:
 
@@ -765,6 +885,12 @@ translate spanish act3_3_5_c7dbf1d6:
 
     # dottore "Thank you. Truly. That’s the data I needed."
     dottore "Gracias. De verdad. Son los datos que necesitaba."
+
+# game/scenes/act3.rpy:399
+translate spanish act3_3_5_7fc65a29:
+
+    # n "He steps back through a door that wasn’t there a moment ago. It closes. A lock turns."
+    n "Retrocede y cruza una puerta que hace un momento no estaba ahí. Se cierra. Gira una cerradura."
 
 # game/scenes/act3.rpy:342
 translate spanish act3_3_5_1ee8b36d:
@@ -784,11 +910,29 @@ translate spanish act3_3_5_770b4822:
     # echo "The book!"
     echo "¡El libro!"
 
+# game/scenes/act3.rpy:407
+translate spanish act3_3_5_c60e3c9b:
+
+    # n "The Echo pulls the Folio back through the broken slot. The Wanderer catches it as it skids across the floor."
+    n "El Eco recupera el Folio de un tirón por la ranura rota. El Trotamundos lo atrapa mientras se desliza por el suelo."
+
 # game/scenes/act3.rpy:348
 translate spanish act3_3_5_5318294a:
 
     # wanderer "Got it."
     wanderer "Lo tengo."
+
+# game/scenes/act3.rpy:413
+translate spanish act3_3_5_bb95c6d3:
+
+    # n "On the floor, in the glittering dust, lies a small velvet case. It is open. The Gnosis is gone."
+    n "En el suelo, entre el polvo reluciente, hay una pequeña caja de terciopelo. Está abierta. La Gnosis ya no está."
+
+# game/scenes/act3.rpy:414
+translate spanish act3_3_5_78142239:
+
+    # n "Beside it lie a torn corner of the Folio and a single line of the Doctor’s handwriting."
+    n "Junto a ella hay una esquina arrancada del Folio y una sola línea con la letra del Doctor."
 
 # game/scenes/act3.rpy:352
 translate spanish act3_3_5_bb21fafd:
@@ -808,6 +952,18 @@ translate spanish act3_3_5_1cda7883:
     # note "Day 30. The old dawn. I’ll collect the rest then. —D."
     note "Día 30. El alba antigua. Entonces pasaré a recoger el resto. —D."
 
+# game/scenes/act3.rpy:418
+translate spanish act3_3_5_2bcb6e66:
+
+    # n "The Wanderer picks up the empty case and carries it back to the annex."
+    n "El Trotamundos recoge la caja vacía y la lleva de vuelta al anexo."
+
+# game/scenes/act3.rpy:430
+translate spanish act3_3_6_720ecdeb:
+
+    # n "The Echo is solid, and cannot stop looking at his own hands."
+    n "El Eco es sólido, y no puede dejar de mirarse las manos."
+
 # game/scenes/act3.rpy:364
 translate spanish act3_3_6_c0131ccb:
 
@@ -825,6 +981,12 @@ translate spanish act3_3_6_0980fcd5:
 
     # echo "Both can be true."
     echo "Las dos cosas pueden ser ciertas."
+
+# game/scenes/act3.rpy:436
+translate spanish act3_3_6_752efa78:
+
+    # n "The Wanderer lowers himself to the floor and leans his back against the table. The Echo does the same, a foot away. For a long moment neither speaks."
+    n "El Trotamundos se deja caer al suelo y apoya la espalda contra la mesa. El Eco hace lo mismo, a un palmo de distancia. Durante un largo momento, ninguno habla."
 
 # game/scenes/act3.rpy:369
 translate spanish act3_3_6_74255e17:
@@ -862,6 +1024,12 @@ translate spanish act3_3_6_d4016b56:
     # echo "Then don’t say anything."
     echo "Entonces no digas nada."
 
+# game/scenes/act3.rpy:445
+translate spanish act3_3_6_550154ce:
+
+    # n "He pulls his knees up. He looks younger than he ever has."
+    n "Encoge las rodillas contra el pecho. Nunca se ha visto tan joven."
+
 # game/scenes/act3.rpy:376
 translate spanish act3_3_6_46fe1fe0:
 
@@ -891,6 +1059,54 @@ translate spanish act3_3_6_f593d61d:
 
     # n "The Wanderer looks as surprised by the word as the Echo does. Neither of them knows what to do with it, so the Echo leans his head back against the table and closes his eyes."
     n "El Trotamundos parece tan sorprendido por esas palabras como el Eco. Ninguno de los dos sabe qué hacer con ellas, así que el Eco echa la cabeza hacia atrás, contra la mesa, y cierra los ojos."
+
+# game/scenes/act3.rpy:456
+translate spanish act3_3_6_e8093ca7:
+
+    # n "The two of them laugh, once, at the same time."
+    n "Los dos se ríen, una sola vez, al mismo tiempo."
+
+# game/scenes/act3.rpy:475
+translate spanish act3_3_6_f48268c3:
+
+    # n "You sit down between them. Nobody asks you to explain yourself."
+    n "Te sientas entre los dos. Nadie te pide explicaciones."
+
+# game/scenes/act3.rpy:476
+translate spanish act3_3_6_2cc8160f:
+
+    # n "After a while, the Echo’s shoulder comes to rest against yours. The Wanderer sees it and, for once, says nothing."
+    n "Al rato, el hombro del Eco se apoya en el tuyo. El Trotamundos lo ve y, por una vez, no dice nada."
+
+# game/scenes/act3.rpy:478
+translate spanish act3_3_6_f1d730f7:
+
+    # n "You make tea. Three cups. The Echo opens one eye at the smell."
+    n "Preparas té. Tres tazas. El Eco abre un ojo al sentir el aroma."
+
+# game/scenes/act3.rpy:479
+translate spanish act3_3_6_dabb701a:
+
+    # echo "Is it bitter?"
+    echo "¿Está amargo?"
+
+# game/scenes/act3.rpy:480
+translate spanish act3_3_6_f996696d:
+
+    # mc "Very."
+    mc "Mucho."
+
+# game/scenes/act3.rpy:481
+translate spanish act3_3_6_8a125a21:
+
+    # echo "Of course it is."
+    echo "Cómo no."
+
+# game/scenes/act3.rpy:482
+translate spanish act3_3_6_e9ee9b81:
+
+    # n "He holds out his hand for it anyway."
+    n "De todos modos, extiende la mano."
 
 # game/scenes/act3.rpy:400
 translate spanish act3_3_6_902e5f21:
@@ -1144,6 +1360,18 @@ translate spanish act3_3_6b_6b687564:
     # echo "No. But we do have to be here when it comes."
     echo "No. Pero sí tenemos que estar aquí cuando llegue."
 
+# game/scenes/act3.rpy:580
+translate spanish act3_3_7_7e4a25fb:
+
+    # n "The Folio has three pages left that aren’t torn or inked, and the Doctor’s torn corner is stitched onto the margin with a thread of his own cold handwriting. The thread is shaped like a clean signature."
+    n "Al Folio le quedan tres páginas sin romper y sin tinta, y la esquina que arrancó el Doctor está cosida al margen con un hilo de su propia letra, fría. El hilo tiene la forma de una firma impecable."
+
+# game/scenes/act3.rpy:583
+translate spanish act3_3_7_8ed69ee6:
+
+    # n "Nahida appears at the stair door, very small against the dark."
+    n "Nahida aparece en la puerta de la escalera, muy pequeña contra la oscuridad."
+
 # game/scenes/act3.rpy:477
 translate spanish act3_3_7_e04d1719:
 
@@ -1168,11 +1396,23 @@ translate spanish act3_3_7_afba980b:
     # nahida "Who gets to hold the pen."
     nahida "Quién empuña la pluma."
 
+# game/scenes/act3.rpy:588
+translate spanish act3_3_7_d09a69c3:
+
+    # n "She looks at the sky."
+    n "Mira el cielo."
+
 # game/scenes/act3.rpy:482
 translate spanish act3_3_7_d6cff59f:
 
     # nahida "One of them, or neither, or both. I won’t tell you which is right. I’m the God of Wisdom; I know that’s a lie that people mostly want to be told."
     nahida "Uno de ellos, ninguno o los dos. No te diré cuál es la respuesta correcta. Soy la Diosa de la Sabiduría: sé que «esta es la correcta» es la mentira que la gente casi siempre quiere oír."
+
+# game/scenes/act3.rpy:592
+translate spanish act3_3_7_fa1e494c:
+
+    # n "She smiles, small and tired, and goes back down."
+    n "Sonríe, una sonrisa pequeña y cansada, y vuelve a bajar."
 
 # game/scenes/act3.rpy:485
 translate spanish act3_3_7_749acb38:

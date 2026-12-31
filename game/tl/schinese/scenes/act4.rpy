@@ -149,6 +149,12 @@ translate schinese act4_4_1_9f811124:
     # wanderer "I’m sorry I left you there."
     wanderer "对不起，把你一个人丢在了那里。"
 
+# game/scenes/act4.rpy:67
+translate schinese act4_4_1_5d31534a:
+
+    # n "The room holds its breath. Nobody speaks. It’s the kindest thing you could have done."
+    n "整个房间都屏住了呼吸。没有人说话。这是你能做的最温柔的事。"
+
 # game/scenes/act4.rpy:63
 translate schinese act4_4_1_945e115f:
 
@@ -323,6 +329,12 @@ translate schinese act4_4_2_ac2c564a:
     # echo "I just don’t know if the true version is the whole of me."
     echo "我只是不知道，真实的那个版本，是不是就是我的全部。"
 
+# game/scenes/act4.rpy:148
+translate schinese act4_4_2_f3ea79c8:
+
+    # n "He says nothing for a long, long time. Then, abruptly:"
+    n "他很久、很久没有说话。然后，突然冒出一句："
+
 # game/scenes/act4.rpy:125
 translate schinese act4_4_2_e8bff24e:
 
@@ -358,6 +370,18 @@ translate schinese act4_4_2_bc478d92:
 
     # echo "(turning away) I’m aware. I’m saying it anyway."
     echo "（转过身去）我知道。我还是要说。"
+
+# game/scenes/act4.rpy:171
+translate schinese act4_4_3_02e3b7b6:
+
+    # n "You stand at the door. The Folio is under your arm. Behind you, the Wanderer and the Echo stand shoulder to shoulder, in the same weak light."
+    n "你站在门前，臂弯里夹着书册。身后，流浪者与回响并肩而立，沐着同一片微弱的光。"
+
+# game/scenes/act4.rpy:172
+translate schinese act4_4_3_d8ef58e6:
+
+    # n "The street is empty. Then it isn’t."
+    n "街上空无一人。下一刻，便不是了。"
 
 # game/scenes/act4.rpy:145
 translate schinese act4_4_3_c091c1b8:
@@ -407,6 +431,18 @@ translate schinese act4_4_3_41d639a1:
     # echo "(at the same time) For once, I agree with him."
     echo "（几乎同时）就这一次，我同意他的话。"
 
+# game/scenes/act4.rpy:189
+translate schinese act4_4_3_adada812:
+
+    # n "They look at each other. A flicker of something almost comic crosses both their faces. Then it’s gone."
+    n "他们对视一眼。两张脸上同时闪过一丝近乎滑稽的神情，转瞬就不见了。"
+
+# game/scenes/act4.rpy:190
+translate schinese act4_4_3_949e3b45:
+
+    # n "The air splits. Green light rolls across the street. The Folio flares in your arms, and the white pages turn themselves, one by one."
+    n "空气裂开。绿光席卷长街。书册在你怀中光芒大盛，空白的书页自行翻动，一页，又一页。"
+
 # game/scenes/act4.rpy:157
 translate schinese act4_4_3_5162f6a3:
 
@@ -430,6 +466,18 @@ translate schinese act4_4_3_366b5afe:
 
     # nahida "But you can still choose what you write into it."
     nahida "不过，往里面写什么，你依然可以选择。"
+
+# game/scenes/act4.rpy:200
+translate schinese act4_4_3_42d2eb9c:
+
+    # n "The pen appears in your hand. It was never a pen. It is the quill you mended page eleven with."
+    n "笔出现在你手中。它从来就不是什么笔。它是你修补第十一页时用的那支羽笔。"
+
+# game/scenes/act4.rpy:212
+translate schinese act4_4_4_df15317d:
+
+    # n "Several lines wait on the page, unsigned. They are the ways the tale can end."
+    n "几行字在纸上等着，都没有署名。它们是这个故事可以有的结局。"
 
 translate schinese strings:
 

@@ -35,6 +35,12 @@ translate tchinese act1_1_1_2002d441:
     # wanderer "Hmph. I’m leaving."
     wanderer "哼。我走了。"
 
+# game/scenes/act1.rpy:27
+translate tchinese act1_1_1_1658da30:
+
+    # n "He turns on his heel. The air in the doorway ripples green. Something small steps through it, as if the door had been waiting for her."
+    n "他轉身就走。門口的空氣漾起一圈綠意，一個小小的身影從中踏了出來，彷彿那扇門一直在等她。"
+
 # game/scenes/act1.rpy:30
 translate tchinese act1_1_1_d0ebef88:
 
@@ -70,6 +76,12 @@ translate tchinese act1_1_1_66b84578:
 
     # nahida "I don’t know how it happened. I know the book has been changed, and I know you’re both here."
     nahida "我不知道這是怎麼發生的。我只知道書被改動了，而你們兩個都在這裡。"
+
+# game/scenes/act1.rpy:50
+translate tchinese act1_1_1_76e4b7f1:
+
+    # n "She looks at you. Both men look at you."
+    n "她看著你。那兩個男人也看著你。"
 
 # game/scenes/act1.rpy:53
 translate tchinese act1_1_1_053645ac:
@@ -173,6 +185,12 @@ translate tchinese act1_1_1_a3d4a782:
     # echo "Drafts are where the truth is."
     echo "真話都寫在草稿裡。"
 
+# game/scenes/act1.rpy:78
+translate tchinese act1_1_1_4a3ea4c0:
+
+    # n "They stare at each other the way two people stare into a mirror that talks back."
+    n "他們彼此瞪著，像是各自對著一面會頂嘴的鏡子。"
+
 # game/scenes/act1.rpy:82
 translate tchinese act1_1_1_5fea5b8a:
 
@@ -196,6 +214,12 @@ translate tchinese act1_1_1_96acad5e:
 
     # nahida "I considered it. If I burn the book, he burns with it."
     nahida "我考慮過。可要是燒了書，他也會跟著燒掉。"
+
+# game/scenes/act1.rpy:87
+translate tchinese act1_1_1_a325448a:
+
+    # n "The Wanderer’s jaw tightens. He says nothing."
+    n "流浪者咬緊了牙關，一言不發。"
 
 # game/scenes/act1.rpy:91
 translate tchinese act1_1_1_9ac2f331:
@@ -232,6 +256,12 @@ translate tchinese act1_1_1_a9fc006f:
 
     # nahida "And no one outside this room learns that there are two. Not yet. The Doctor reads Irminsul the way you read menus."
     nahida "還有，這個房間以外，誰都不能知道有兩個他。暫時不能。博士讀世界樹，就像你們讀菜單一樣。"
+
+# game/scenes/act1.rpy:97
+translate tchinese act1_1_1_11c42778:
+
+    # n "The Wanderer’s hat tilts. Only slightly."
+    n "流浪者的帽簷偏了偏。只偏了一點點。"
 
 # game/scenes/act1.rpy:107
 translate tchinese choice_1_1_bd3aa390:
@@ -293,6 +323,12 @@ translate tchinese act1_1_2_53f28f13:
     # wanderer "So do some students, if you ask the wrong professor."
     wanderer "在某些教授眼裡，學生個個都是鴨子——死鴨子嘴硬。"
 
+# game/scenes/act1.rpy:137
+translate tchinese act1_1_2_a6b4eb90:
+
+    # n "Two familiar silhouettes cross the courtyard. Tighnari first, ears up. Cyno behind him with a card deck."
+    n "兩個熟悉的身影穿過庭院。提納里走在前面，耳朵豎著；賽諾跟在後頭，手裡拿著一副牌。"
+
 # game/scenes/act1.rpy:144
 translate tchinese act1_1_2_65c3fdb8:
 
@@ -329,6 +365,17 @@ translate tchinese act1_1_2_c44dac88:
     # cyno "It needed a little more time."
     cyno "這個梗，火候還差一點。"
 
+# game/scenes/act1.rpy:153
+translate tchinese act1_1_2_a9401866:
+
+    # n "Tighnari’s eyes pass over the Echo. Nothing. No flicker. He does not know him at all."
+    n "提納里的目光從回響身上掃過。什麼也沒有，連一絲波動都沒有。他根本不認識他。"
+
+# game/scenes/act1.rpy:154
+translate tchinese act1_1_2_68edf57a:
+
+    # n "The Echo’s smile slips for half a second."
+    n "回響的笑容垮了半秒。"
 
 # game/scenes/act1.rpy:164
 translate tchinese act1_1_2_e2c9d18c:
@@ -414,6 +461,12 @@ translate tchinese act1_1_3_4fbacefe:
     # n "The Wanderer has no use for dinner. He says this whenever someone offers him food, which is often enough that people have stopped asking. Still, he keeps looking at the empty place across from him."
     n "流浪者用不著吃晚飯。每當有人遞吃的給他，他都這麼說，次數多到大家已經不再問了。可他的目光，總是落回對面那個空座位上。"
 
+# game/scenes/act1.rpy:217
+translate tchinese act1_1_3_3fa4afc5:
+
+    # n "You set two places. Then, after a moment, a third."
+    n "你擺好兩副碗筷。過了一會，又添了第三副。"
+
 # game/scenes/act1.rpy:223
 translate tchinese act1_1_3_bef71277:
 
@@ -431,6 +484,12 @@ translate tchinese act1_1_3_f3703018:
 
     # mc "I know. Sit anyway."
     mc "我知道。坐下就是了。"
+
+# game/scenes/act1.rpy:225
+translate tchinese act1_1_3_2e9f40f1:
+
+    # n "He sits. The Echo, after a long, theatrical sigh, sits across from him."
+    n "他坐下了。回響拖著長腔、誇張地嘆了口氣，也在他對面坐下。"
 
 # game/scenes/act1.rpy:233
 translate tchinese act1_1_3_458c521e:
@@ -486,6 +545,12 @@ translate tchinese act1_1_3_320fd817:
     # echo "Spoken like someone who has made peace with swallowing things."
     echo "說得真像個咽慣了苦水的人。"
 
+# game/scenes/act1.rpy:244
+translate tchinese act1_1_3_dfc6f7e5:
+
+    # n "Silence. The Wanderer looks into his cup."
+    n "一陣沉默。流浪者望著自己的杯子。"
+
 # game/scenes/act1.rpy:255
 translate tchinese choice_1_3_8a4aaa0f:
 
@@ -534,6 +599,12 @@ translate tchinese choice_1_3_cdc83a28:
     # wanderer "(almost a smile) That’s how it starts."
     wanderer "（幾乎笑了）一開始都是這樣。"
 
+# game/scenes/act1.rpy:281
+translate tchinese act1_1_4_cae5fe31:
+
+    # n "The Echo sits against a bookcase, one hand pressed over his ear. The Wanderer stands over him with a small velvet roll of tools."
+    n "回響靠著書架坐在地上，一隻手捂著耳朵。流浪者站在他面前，手裡拿著一小卷絲絨工具包。"
+
 # game/scenes/act1.rpy:287
 translate tchinese act1_1_4_21679492:
 
@@ -563,6 +634,12 @@ translate tchinese act1_1_4_ba111d3c:
 
     # wanderer "You need a very small screwdriver and someone patient. I’m neither. So."
     wanderer "你需要一把很小的螺絲起子，再加一個有耐心的人。這兩樣我都不是。所以——"
+
+# game/scenes/act1.rpy:292
+translate tchinese act1_1_4_874151a7:
+
+    # n "He looks at you. You are already holding the Pen."
+    n "他看向你。筆已經在你手裡了。"
 
 # game/scenes/act1.rpy:304
 translate tchinese choice_1_4_46ca3016:
@@ -617,6 +694,12 @@ translate tchinese act1_1_5_2833fdde:
 
     # echo "You can."
     echo "你讀得了。"
+
+# game/scenes/act1.rpy:338
+translate tchinese act1_1_5_a6f82442:
+
+    # n "The Wanderer shuts the Folio with a flat hand."
+    n "流浪者一掌合上了書冊。"
 
 # game/scenes/act1.rpy:342
 translate tchinese act1_1_5_dc88cade:
@@ -713,7 +796,6 @@ translate tchinese act1_1_5b_38f30585:
 
     # n "You find the Wanderer in the narrow aisle between the shelves. He has taken the Folio from the table but has not opened it. The Echo stands at the far end of the aisle, pretending to inspect a book whose title is upside down."
     n "你在書架間那條窄窄的走道裡找到了流浪者。他從桌上拿走了書冊，卻沒有翻開。回響站在走道另一頭，假裝在端詳一本書——書名是倒著的。"
-
 
 # game/scenes/act1.rpy:390
 translate tchinese act1_1_5b_80e11331:
@@ -967,6 +1049,12 @@ translate tchinese act1_1_6_16304571:
     # wanderer "I was the only thing missing."
     wanderer "不見了的，只有我。"
 
+# game/scenes/act1.rpy:475
+translate tchinese act1_1_6_d0fbbe8a:
+
+    # n "He turns his cup in his hands."
+    n "他在兩手間轉著茶杯。"
+
 # game/scenes/act1.rpy:479
 translate tchinese act1_1_6_dce09604:
 
@@ -1002,6 +1090,18 @@ translate tchinese choice_1_6_1c08894b:
 
     # wanderer "(long silence) I think I’d like not to have to answer that tonight."
     wanderer "（沉默良久）我想……今晚能不回答這個，就好了。"
+
+# game/scenes/act1.rpy:499
+translate tchinese choice_1_6_f17852bb:
+
+    # n "A foot on the roof stairs below. A pause. Then the stairs again, quickly."
+    n "樓下的屋頂樓梯上傳來一聲腳步。停了停。接著又是腳步聲，急匆匆的。"
+
+# game/scenes/act1.rpy:501
+translate tchinese choice_1_6_b66f694e:
+
+    # n "He leans over the stairwell. The Echo’s hat is just visible, disappearing down the dark."
+    n "他探身往樓梯間裡看。回響的帽子只剩一點影子，正沒入下方的黑暗。"
 
 # game/scenes/act1.rpy:506
 translate tchinese choice_1_6_3088f924:
@@ -1045,6 +1145,12 @@ translate tchinese act1_1_7_680b3ab8:
     # nahida "Three doors, three rooms. Three betrayals. You’ve been carrying them for a long time. I’d rather you didn’t carry them alone anymore."
     nahida "三扇門，三個房間，三次背叛。你揹著它們已經很久了。我希望今後你不必再獨自揹著。"
 
+# game/scenes/act1.rpy:531
+translate tchinese act1_1_7_84c1b09c:
+
+    # n "At the back of the annex, the shelves shift. A small door opens in the margin of the world."
+    n "附樓深處，書架挪動了。世界的頁邊上，開了一扇小小的門。"
+
 # game/scenes/act1.rpy:547
 translate tchinese act1_1_7_8cf73137:
 
@@ -1062,6 +1168,48 @@ translate tchinese act1_1_7_240d908f:
 
     # echo "Then I will regret it with my eyes open."
     echo "那我就睜著眼睛後悔。"
+
+# game/scenes/act1.rpy:554
+translate tchinese choice_1_7_b427aeb5:
+
+    # echo "How touching. Try not to hold my hand."
+    echo "真感人。可別來牽我的手。"
+
+# game/scenes/act1.rpy:555
+translate tchinese choice_1_7_71e34e26:
+
+    # wanderer "I wasn’t going to."
+    wanderer "沒打算牽。"
+
+# game/scenes/act1.rpy:560
+translate tchinese choice_1_7_c2c87f2a:
+
+    # n "A page burns anyway."
+    n "可還是燒掉了一頁。"
+
+# game/scenes/act1.rpy:561
+translate tchinese choice_1_7_09fde4ea:
+
+    # echo "So much for one more night."
+    echo "這一晚還真是沒白等。"
+
+# game/scenes/act1.rpy:562
+translate tchinese choice_1_7_09c6a9fe:
+
+    # wanderer "(quietly) It was worth asking."
+    wanderer "（輕聲）問問看總不吃虧。"
+
+# game/scenes/act1.rpy:566
+translate tchinese choice_1_7_f5173122:
+
+    # echo "(delighted) Well. The scribbler has a spine."
+    echo "（樂了）唷，寫字的還蠻有膽量的。"
+
+# game/scenes/act1.rpy:567
+translate tchinese choice_1_7_6af56854:
+
+    # wanderer "Don’t sound so pleased. Go after her."
+    wanderer "別那麼高興。還不快跟上去。"
 
 translate tchinese strings:
 

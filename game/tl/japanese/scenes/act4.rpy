@@ -149,6 +149,12 @@ translate japanese act4_4_1_9f811124:
     # wanderer "I’m sorry I left you there."
     wanderer "あそこに君を置き去りにした。……すまない。"
 
+# game/scenes/act4.rpy:67
+translate japanese act4_4_1_5d31534a:
+
+    # n "The room holds its breath. Nobody speaks. It’s the kindest thing you could have done."
+    n "部屋が息をひそめる。誰も口をきかない。それが、あなたにできたいちばん優しいことだった。"
+
 # game/scenes/act4.rpy:63
 translate japanese act4_4_1_945e115f:
 
@@ -323,6 +329,12 @@ translate japanese act4_4_2_ac2c564a:
     # echo "I just don’t know if the true version is the whole of me."
     echo "ただ……本当のほうの物語が、僕のすべてなのかどうかがわからない。"
 
+# game/scenes/act4.rpy:148
+translate japanese act4_4_2_f3ea79c8:
+
+    # n "He says nothing for a long, long time. Then, abruptly:"
+    n "彼は長い、長いあいだ何も言わない。それから、唐突に。"
+
 # game/scenes/act4.rpy:125
 translate japanese act4_4_2_e8bff24e:
 
@@ -358,6 +370,18 @@ translate japanese act4_4_2_bc478d92:
 
     # echo "(turning away) I’m aware. I’m saying it anyway."
     echo "（顔を背けて）知ってる。それでも言ってるんだ。"
+
+# game/scenes/act4.rpy:171
+translate japanese act4_4_3_02e3b7b6:
+
+    # n "You stand at the door. The Folio is under your arm. Behind you, the Wanderer and the Echo stand shoulder to shoulder, in the same weak light."
+    n "扉の前に立つ。脇にはフォリオを抱えて。後ろには放浪者と残響が、同じ弱い光の中、肩を並べて立っている。"
+
+# game/scenes/act4.rpy:172
+translate japanese act4_4_3_d8ef58e6:
+
+    # n "The street is empty. Then it isn’t."
+    n "通りには誰もいない。と思った次の瞬間、いた。"
 
 # game/scenes/act4.rpy:145
 translate japanese act4_4_3_c091c1b8:
@@ -407,6 +431,18 @@ translate japanese act4_4_3_41d639a1:
     # echo "(at the same time) For once, I agree with him."
     echo "（同時に）珍しく、こいつと同意見だ。"
 
+# game/scenes/act4.rpy:189
+translate japanese act4_4_3_adada812:
+
+    # n "They look at each other. A flicker of something almost comic crosses both their faces. Then it’s gone."
+    n "ふたりが顔を見合わせる。どこか可笑しそうな色が、両方の顔をよぎった。すぐに消えた。"
+
+# game/scenes/act4.rpy:190
+translate japanese act4_4_3_949e3b45:
+
+    # n "The air splits. Green light rolls across the street. The Folio flares in your arms, and the white pages turn themselves, one by one."
+    n "空気が裂ける。緑の光が通りをなめていく。腕の中でフォリオが燃え立つように輝き、白いページがひとりでに、一枚、また一枚とめくれていった。"
+
 # game/scenes/act4.rpy:157
 translate japanese act4_4_3_5162f6a3:
 
@@ -430,6 +466,18 @@ translate japanese act4_4_3_366b5afe:
 
     # nahida "But you can still choose what you write into it."
     nahida "でも、そこに何を書くかは、まだあなたが選べるわ。"
+
+# game/scenes/act4.rpy:200
+translate japanese act4_4_3_42d2eb9c:
+
+    # n "The pen appears in your hand. It was never a pen. It is the quill you mended page eleven with."
+    n "手の中にペンが現れる。それは最初から、ペンなどではなかった。十一ページを繕った、あの羽ペンだ。"
+
+# game/scenes/act4.rpy:212
+translate japanese act4_4_4_df15317d:
+
+    # n "Several lines wait on the page, unsigned. They are the ways the tale can end."
+    n "ページの上で、署名のない行がいくつか待っている。この物語の、終わり方の数だけ。"
 
 translate japanese strings:
 

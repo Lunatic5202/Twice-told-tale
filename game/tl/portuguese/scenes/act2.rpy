@@ -22,6 +22,12 @@ translate portuguese act2_2_1_8c5f7d0b:
     # nahida "If the ink cracks, stop. It means someone is being hurt. I cannot always tell who."
     nahida "Se a tinta rachar, parem. Quer dizer que alguém está sendo ferido. Nem sempre consigo dizer quem."
 
+# game/scenes/act2.rpy:21
+translate portuguese act2_2_1_194f955f:
+
+    # n "Ahead, a wooden veranda emerges from the mist. A hidden mansion, half swallowed by moss and ferns. A single lantern burns inside."
+    n "Mais adiante, uma varanda de madeira surge da névoa. Uma mansão escondida, meio engolida pelo musgo e pelas samambaias. Lá dentro, uma única lanterna acesa."
+
 # game/scenes/act2.rpy:19
 translate portuguese act2_2_1_4cd73b04:
 
@@ -58,6 +64,12 @@ translate portuguese act2_2_1_be6093e8:
     # echo "I had time."
     echo "Tempo eu tinha."
 
+# game/scenes/act2.rpy:32
+translate portuguese act2_2_1_05a6dccc:
+
+    # n "The Wanderer stops at the last step of the veranda. He does not cross the threshold. His hand rests on the doorframe, white-knuckled."
+    n "O Andarilho para no último degrau da varanda. Não cruza o limiar. A mão dele se apoia no batente, com os nós dos dedos brancos."
+
 # game/scenes/act2.rpy:26
 translate portuguese act2_2_1_fc9f6659:
 
@@ -88,11 +100,23 @@ translate portuguese act2_2_1_09822279:
     # n "The Wanderer looks down, as if the step has personally betrayed him."
     n "O Andarilho olha para baixo, como se o degrau o tivesse traído pessoalmente."
 
+# game/scenes/act2.rpy:40
+translate portuguese act2_2_1_d2143ae8:
+
+    # n "The Echo walks in. You follow."
+    n "O Eco entra. Você vai atrás."
+
 # game/scenes/act2.rpy:42
 translate portuguese act2_2_2_7a6c7140:
 
     # echo "(very quiet) Hm. They made me smaller than I remember."
     echo "(bem baixinho) Hm. Me fizeram menor do que eu lembrava."
+
+# game/scenes/act2.rpy:52
+translate portuguese act2_2_2_b48f523f:
+
+    # n "Footsteps. The screens slide open. Two women enter. One in purple and silver, her expression a grief held very still. The other in white and red, ears forward, a small curve to her mouth."
+    n "Passos. As portas de papel deslizam. Entram duas mulheres. Uma, de roxo e prata, com uma dor mantida imóvel no rosto. A outra, de branco e vermelho, com as orelhas voltadas para a frente e uma leve curva nos lábios."
 
 # game/scenes/act2.rpy:48
 translate portuguese act2_2_2_15948a3e:
@@ -135,6 +159,12 @@ translate portuguese act2_2_2_4ef084ad:
 
     # miko "No. But it will be his problem if you leave him here."
     miko "Não. Mas vai ser problema dele, se você o deixar aqui."
+
+# game/scenes/act2.rpy:69
+translate portuguese act2_2_2_e878318c:
+
+    # n "Ei kneels. Her hand hovers over the puppet’s face and does not touch it."
+    n "Ei se ajoelha. A mão dela paira sobre o rosto da marionete, sem tocá-lo."
 
 # game/scenes/act2.rpy:61
 translate portuguese act2_2_2_603e02cd:
@@ -184,6 +214,12 @@ translate portuguese act2_2_2_260fc443:
     # ei "(a long breath) Then he will have rest."
     ei "(um longo suspiro) Então terá descanso."
 
+# game/scenes/act2.rpy:80
+translate portuguese act2_2_2_d7855142:
+
+    # n "She takes a small gold feather from her sleeve and presses it into the sleeper’s hand. His fingers curl around it without waking."
+    n "Ela tira da manga uma pequena pluma dourada e a coloca na mão de quem dorme. Os dedos se fecham em volta dela, sem que ele acorde."
+
 # game/scenes/act2.rpy:72
 translate portuguese act2_2_2_777f4fee:
 
@@ -207,6 +243,12 @@ translate portuguese act2_2_2_b41ea8b2:
 
     # ei "I hope he never has to wonder."
     ei "Espero que ele nunca precise se perguntar."
+
+# game/scenes/act2.rpy:90
+translate portuguese act2_2_2_4ced1ceb:
+
+    # n "The ink on the floor splits: a hairline crack running toward the Echo’s feet."
+    n "A tinta no chão se parte: uma rachadura fina como um fio de cabelo corre na direção dos pés do Eco."
 
 # game/scenes/act2.rpy:82
 translate portuguese act2_2_2_43f9afba:
@@ -333,6 +375,12 @@ translate portuguese act2_2_3_ccfc98a7:
 
     # wanderer "It made me angrier. Then it made me feel stupid for being angry. Neither was fair to him."
     wanderer "Me deixou com mais raiva. Depois me fez sentir idiota por ter raiva. Nenhuma das duas coisas foi justa com ele."
+
+# game/scenes/act2.rpy:145
+translate portuguese act2_2_3_9ec64891:
+
+    # n "He finally steps inside, one pace, and then stops."
+    n "Ele finalmente entra, um passo só, e então para."
 
 # game/scenes/act2.rpy:129
 translate portuguese act2_2_3_e3b626d2:
@@ -628,11 +676,23 @@ translate portuguese act2_2_4_86dfad25:
     # n "Tatarasuna is waiting on the other side."
     n "Tatarasuna espera do outro lado."
 
+# game/scenes/act2.rpy:264
+translate portuguese act2_2_4_8edd57b9:
+
+    # n "Two students whisper at a window."
+    n "Dois estudantes cochicham junto a uma janela."
+
 # game/scenes/act2.rpy:229
 translate portuguese act2_2_4_125652fa:
 
     # student "...a Fatui doctor. Asking about old Irminsul records. Nobody’s seen his face."
     student "…um doutor dos Fatui. Perguntando sobre registros antigos de Irminsul. Ninguém viu o rosto dele."
+
+# game/scenes/act2.rpy:268
+translate portuguese act2_2_4_2634af11:
+
+    # n "The Wanderer stops. His cup taps the sill once; he sets it down before it can slip."
+    n "O Andarilho para. A xícara dele bate uma vez no parapeito; ele a pousa ali antes que escorregue."
 
 # game/scenes/act2.rpy:231
 translate portuguese act2_2_4_b940f708:
@@ -652,11 +712,23 @@ translate portuguese act2_2_4_56b1592a:
     # wanderer "Then stop repeating it in the corridor."
     wanderer "Então parem de repetir isso no corredor."
 
+# game/scenes/act2.rpy:274
+translate portuguese act2_2_4_71f28ab5:
+
+    # n "He walks on before the student can answer. He has not looked at either of you."
+    n "Ele vai embora antes que o estudante possa responder. Não olhou para nenhum de vocês dois."
+
 # game/scenes/act2.rpy:243
 translate portuguese act2_2_5_f17cf739:
 
     # nahida "(voice only) This is the second room."
     nahida "(só a voz) Esta é a segunda sala."
+
+# game/scenes/act2.rpy:288
+translate portuguese act2_2_5_3e75c4d5:
+
+    # n "Behind you, the Wanderer takes one step across the doorway. Then a second. Then stops."
+    n "Atrás de você, o Andarilho dá um passo além da porta. Depois o segundo. Depois para."
 
 # game/scenes/act2.rpy:245
 translate portuguese act2_2_5_08f010f3:
@@ -682,11 +754,23 @@ translate portuguese act2_2_5_91370bbb:
     # echo "I’m saying it so you don’t have to pretend you’re fine."
     echo "Estou dizendo para você não ter que fingir que está bem."
 
+# game/scenes/act2.rpy:299
+translate portuguese act2_2_6_f238ee47:
+
+    # n "A man with a tied-back topknot and a worn yoriki’s coat leads a barefoot puppet into the yard. A red feather is stitched into his collar."
+    n "Um homem de cabelo preso num coque e casaco surrado de yoriki leva uma marionete descalça até o pátio. Há uma pluma vermelha costurada na gola dele."
+
 # game/scenes/act2.rpy:256
 translate portuguese act2_2_6_45c20a78:
 
     # katsuragi "Found him wandering by the shore. No name, no people. Poor thing doesn’t even know where he’s from."
     katsuragi "Achei ele vagando pela praia. Sem nome, sem ninguém. Coitadinho, nem sabe de onde veio."
+
+# game/scenes/act2.rpy:301
+translate portuguese act2_2_6_4118de79:
+
+    # n "His smile stays in place until the workers turn away."
+    n "O sorriso dele continua no lugar até os operários virarem as costas."
 
 # game/scenes/act2.rpy:258
 translate portuguese act2_2_6_74aa06b6:
@@ -718,6 +802,12 @@ translate portuguese act2_2_6_f53b7aa8:
     # katsuragi "No. It isn’t."
     katsuragi "Não. Não é."
 
+# game/scenes/act2.rpy:307
+translate portuguese act2_2_6_dd5268c3:
+
+    # n "The puppet nods. He does not understand. He holds the feather close to his chest."
+    n "A marionete faz que sim. Não entende. Segura a pluma bem junto do peito."
+
 # game/scenes/act2.rpy:270
 translate portuguese act2_2_6_8d8a4a2d:
 
@@ -729,6 +819,12 @@ translate portuguese act2_2_6_507b2685:
 
     # worker2 "Look at the hat. Look at the feet."
     worker2 "Olha o chapéu. Olha os pés."
+
+# game/scenes/act2.rpy:316
+translate portuguese act2_2_6_3941bc02:
+
+    # n "A broad-shouldered smith with a scarred forearm shoves a hammer into the puppet’s hands."
+    n "Um ferreiro de ombros largos, com uma cicatriz no antebraço, enfia um martelo nas mãos da marionete."
 
 # game/scenes/act2.rpy:273
 translate portuguese act2_2_6_a5d5fb60:
@@ -778,6 +874,12 @@ translate portuguese act2_2_7_081416de:
     # niwa "(shouting over the music) Kabukimono! Show them how a wanderer dances!"
     niwa "(gritando por cima da música) Kabukimono! Mostra pra eles como dança um andarilho!"
 
+# game/scenes/act2.rpy:341
+translate portuguese act2_2_7_16311d9a:
+
+    # n "Beside you, the Echo’s foot is tapping the beat. He has not noticed."
+    n "Ao seu lado, o pé do Eco acompanha o ritmo. Ele não percebeu."
+
 # game/scenes/act2.rpy:308
 translate portuguese act2_2_7_eaf408a4:
 
@@ -795,6 +897,12 @@ translate portuguese act2_2_7_22973294:
 
     # echo "I was. (He laughs, then doesn’t.) That’s the problem with it."
     echo "Estava. (Ele ri; depois, não.) O problema é justamente esse."
+
+# game/scenes/act2.rpy:370
+translate portuguese act2_2_7_992bac47:
+
+    # n "He notices. He looks at your foot. He looks away. His own does not stop."
+    n "Ele percebe. Olha para o seu pé. Desvia os olhos. O dele não para."
 
 # game/scenes/act2.rpy:322
 translate portuguese act2_2_8_581aaeb6:
@@ -814,6 +922,12 @@ translate portuguese act2_2_8_41a8bbb4:
     # escher "Skepticism is healthy. Try it first. I’ll stay as long as you like."
     escher "O ceticismo é saudável. Experimente primeiro. Fico o tempo que o senhor quiser."
 
+# game/scenes/act2.rpy:384
+translate portuguese act2_2_8_0d3c8cd0:
+
+    # n "The Wanderer, two paces inside the door, goes gray."
+    n "O Andarilho, a dois passos da porta, fica cinza."
+
 # game/scenes/act2.rpy:326
 translate portuguese act2_2_8_38f2eaba:
 
@@ -832,11 +946,23 @@ translate portuguese act2_2_8_670b8833:
     # wanderer "Look at his hands. Watch how he takes notes."
     wanderer "Olhe as mãos dele. Veja como ele faz anotações."
 
+# game/scenes/act2.rpy:388
+translate portuguese act2_2_8_67429f5c:
+
+    # n "Escher smiles at a worker. The smile is the exact shape of a man examining a specimen."
+    n "Escher sorri para um operário. É, sem tirar nem pôr, o sorriso de um homem examinando um espécime."
+
 # game/scenes/act2.rpy:340
 translate portuguese act2_2_9_9a7c77ba:
 
     # n "The crystal marrow is the remains of a serpent. It was never going to burn clean."
     n "A Medula de Cristal é o que restou de uma serpente. Nunca ia queimar limpa."
+
+# game/scenes/act2.rpy:400
+translate portuguese act2_2_9_dcf91130:
+
+    # n "The puppet runs along the cots, bare feet gone black with soot. He is carrying a bundle of wet cloth."
+    n "A marionete corre entre os leitos, os pés descalços pretos de fuligem. Carrega nos braços um monte de panos molhados."
 
 # game/scenes/act2.rpy:342
 translate portuguese act2_2_9_1a99397d:
@@ -873,6 +999,12 @@ translate portuguese act2_2_9_0c9504bd:
 
     # miko "I never lie about help. I only lie about how long it takes."
     miko "Sobre a ajuda, eu nunca minto. Só minto sobre a demora."
+
+# game/scenes/act2.rpy:418
+translate portuguese act2_2_9_2a7b3c4f:
+
+    # n "The Echo, watching, makes a tiny sound that is nearly a laugh."
+    n "O Eco, assistindo, solta um som minúsculo que é quase uma risada."
 
 # game/scenes/act2.rpy:356
 translate portuguese act2_2_9_eb7e1693:
@@ -922,17 +1054,35 @@ translate portuguese act2_2_10_f41fa653:
     # escher "People say a great many things when they want to comfort someone."
     escher "As pessoas dizem muitas coisas quando querem consolar alguém."
 
+# game/scenes/act2.rpy:437
+translate portuguese act2_2_10_20c2fb5c:
+
+    # n "A wooden box is pressed into the puppet’s hands."
+    n "Uma caixa de madeira é posta nas mãos da marionete."
+
 # game/scenes/act2.rpy:373
 translate portuguese act2_2_10_8cc63f52:
 
     # escher "The furnace needs purging. Take this to the heart of it. You’re the only one who can survive it."
     escher "A fornalha precisa ser purgada. Leve isto até o coração dela. Você é o único que pode sobreviver lá."
 
+# game/scenes/act2.rpy:444
+translate portuguese act2_2_10_4cb5123c:
+
+    # n "He comes out. He is alive. The box is open. Inside lies a small, withered, human heart."
+    n "Ele sai. Está vivo. A caixa está aberta. Dentro dela há um coração humano, pequeno e murcho."
+
 # game/scenes/act2.rpy:380
 translate portuguese act2_2_10_90e72933:
 
     # escher "(softly) From a man Niwa killed. For you. He knew what you wanted."
     escher "(suavemente) De um homem que Niwa matou. Para você. Ele sabia o que você queria."
+
+# game/scenes/act2.rpy:446
+translate portuguese act2_2_10_bbd81504:
+
+    # n "The puppet drops the box. He throws the heart as far as he can. Then he runs."
+    n "A marionete larga a caixa. Atira o coração o mais longe que consegue. E então foge."
 
 # game/scenes/act2.rpy:382
 translate portuguese act2_2_10_f1345bdd:
@@ -946,11 +1096,23 @@ translate portuguese act2_2_10_9781e710:
     # echo "I have thought about it for five hundred years. He left. He left me a heart in a box and he left."
     echo "Pensei nisso por quinhentos anos. Ele foi embora. Me deixou um coração numa caixa e foi embora."
 
+# game/scenes/act2.rpy:458
+translate portuguese act2_2_11_81b1d38b:
+
+    # n "The red fades. The ink on the page turns white, then silver. The warping stops. Everything is suddenly, painfully clear."
+    n "O vermelho se desfaz. A tinta da página fica branca, depois prateada. A distorção cessa. De repente, tudo fica dolorosamente nítido."
+
 # game/scenes/act2.rpy:393
 translate portuguese act2_2_11_2ad763c9:
 
     # niwa "(to himself) If I go into the heart of it, I can hold it steady. Long enough. Just long enough."
     niwa "(para si mesmo) Se eu entrar no coração dela, consigo segurar firme. Por tempo suficiente. Só o suficiente."
+
+# game/scenes/act2.rpy:462
+translate portuguese act2_2_11_0a9d9fca:
+
+    # n "He sets his hand against the device. A second shadow falls across the floor. Escher, in the doorway, glasses catching the light."
+    n "Ele apoia a mão no dispositivo. Uma segunda sombra cai no chão. Escher, na porta, com os óculos refletindo a luz."
 
 # game/scenes/act2.rpy:395
 translate portuguese act2_2_11_ce1d156e:
@@ -958,11 +1120,29 @@ translate portuguese act2_2_11_ce1d156e:
     # escher "That is a very generous plan, Niwa. Unfortunately I need your heart more than your courage."
     escher "Um plano muito generoso, Niwa. Infelizmente, preciso mais do seu coração do que da sua coragem."
 
+# game/scenes/act2.rpy:464
+translate portuguese act2_2_11_9edba637:
+
+    # n "The light goes out of the room."
+    n "A luz abandona a sala."
+
+# game/scenes/act2.rpy:468
+translate portuguese act2_2_11_3742047e:
+
+    # n "Later. Niwa’s workbench, the hammer still on it. A scrap of paper under the hammer."
+    n "Mais tarde. A bancada de Niwa, com o martelo ainda em cima. Debaixo do martelo, um pedaço de papel."
+
 # game/scenes/act2.rpy:403
 translate portuguese act2_2_11_4f17cd7b:
 
     # echo "..."
     echo "…"
+
+# game/scenes/act2.rpy:473
+translate portuguese act2_2_11_3e4e67d1:
+
+    # n "The Echo doesn’t move. He doesn’t speak. The ink at his feet begins to crack."
+    n "O Eco não se mexe. Não fala. A tinta aos pés dele começa a rachar."
 
 # game/scenes/act2.rpy:405
 translate portuguese act2_2_11_19e16aa0:
@@ -982,11 +1162,23 @@ translate portuguese act2_2_11_831d25e3:
     # echo "I spent five centuries hating a man who was going to give his life and I... I hated him. I hated his family. I broke his bloodline’s school with my own hands."
     echo "Passei cinco séculos odiando um homem que ia dar a própria vida, e eu… eu o odiei. Odiei a família dele. Destruí a escola da linhagem dele com minhas próprias mãos."
 
+# game/scenes/act2.rpy:482
+translate portuguese act2_2_11_830d1be6:
+
+    # n "He turns on the Folio. His hand shoots toward the open page, not to touch it. To tear it out."
+    n "Ele se volta contra o Fólio. A mão dispara na direção da página aberta, não para tocá-la. Para arrancá-la."
+
 # game/scenes/act2.rpy:409
 translate portuguese act2_2_11_3648c784:
 
     # echo "Take it back. Strike it. Strike the whole name. If it’s me, if it’s all me, then take me out of it—"
     echo "Desfaça. Risque. Risque o nome inteiro. Se sou eu, se fui eu o tempo todo, então me tire da história—"
+
+# game/scenes/act2.rpy:484
+translate portuguese act2_2_11_7d094973:
+
+    # n "The ink around him splits with a sound like a bell cracking."
+    n "A tinta em volta dele se parte com o som de um sino rachando."
 
 # game/scenes/act2.rpy:428
 translate portuguese act2_2_11_3708647f:
@@ -1030,6 +1222,12 @@ translate portuguese act2_2_11_e7e4feb7:
     # echo "You held me still."
     echo "Você… me segurou."
 
+# game/scenes/act2.rpy:516
+translate portuguese act2_2_11_101a4851:
+
+    # n "You step back. The Wanderer crosses the threshold completely, for the first time."
+    n "Você dá um passo para trás. O Andarilho cruza o limiar por inteiro, pela primeira vez."
+
 # game/scenes/act2.rpy:442
 translate portuguese act2_2_11_8b4946e3:
 
@@ -1059,6 +1257,12 @@ translate portuguese act2_2_11_ad15cac8:
 
     # wanderer "I don’t know. I’m still looking for that. But I can tell you the answer isn’t going away."
     wanderer "Não sei. Ainda estou procurando. Mas posso dizer que a resposta não é sumir."
+
+# game/scenes/act2.rpy:528
+translate portuguese act2_2_11_da307600:
+
+    # n "The Echo’s knees go. The Wanderer goes down with him, one hand still around his arm. The ink beneath them steadies."
+    n "Os joelhos do Eco cedem. O Andarilho vai ao chão com ele, uma das mãos ainda em volta do braço dele. Embaixo dos dois, a tinta se acalma."
 
 # game/scenes/act2.rpy:457
 translate portuguese act2_2_12_a094f93e:
@@ -1120,6 +1324,12 @@ translate portuguese act2_2_13_c4a55033:
     # nahida "(voice only) The third room is the smallest. I’m sorry for that."
     nahida "(só a voz) A terceira sala é a menor. Sinto muito por isso."
 
+# game/scenes/act2.rpy:582
+translate portuguese act2_2_13_ea90bc32:
+
+    # n "This time the Wanderer does not stop at the door. He walks through and falls into step beside the Echo, not touching him, close enough to."
+    n "Desta vez o Andarilho não para na porta. Ele entra e acerta o passo com o Eco, sem tocá-lo, perto o bastante para isso."
+
 # game/scenes/act2.rpy:494
 translate portuguese act2_2_13_2884e696:
 
@@ -1143,6 +1353,12 @@ translate portuguese act2_2_13_2b6096a0:
 
     # wanderer "...Perhaps."
     wanderer "…Talvez."
+
+# game/scenes/act2.rpy:596
+translate portuguese act2_2_14_2bc9fe82:
+
+    # n "A boy of about eight sits propped against pillows, wrapped in a blanket twice his size. A barefoot puppet is trying, and failing, to cook rice."
+    n "Um menino de uns oito anos está recostado nos travesseiros, enrolado num cobertor com o dobro do tamanho dele. Uma marionete descalça tenta cozinhar arroz, sem sucesso."
 
 # game/scenes/act2.rpy:506
 translate portuguese act2_2_14_284f1721:
@@ -1168,6 +1384,12 @@ translate portuguese act2_2_14_204e78d4:
     # puppet "I thought it would help."
     puppet "Achei que ia ajudar."
 
+# game/scenes/act2.rpy:601
+translate portuguese act2_2_14_6d7da2c7:
+
+    # n "The boy laughs, and the laugh turns into a cough. The puppet is at his side before it ends."
+    n "O menino ri, e a risada vira tosse. A marionete já está ao lado dele antes que ela termine."
+
 # game/scenes/act2.rpy:511
 translate portuguese act2_2_14_cfa4a838:
 
@@ -1191,6 +1413,12 @@ translate portuguese act2_2_14_0d3b20c9:
 
     # echo "I never corrected him."
     echo "Nunca o corrigi."
+
+# game/scenes/act2.rpy:612
+translate portuguese act2_2_14_a37ae16b:
+
+    # n "Inside, the boy has stopped coughing. He pulls a crumpled paper from under his pillow and holds it up."
+    n "Lá dentro, o menino parou de tossir. Ele tira um papel amassado de baixo do travesseiro e o levanta."
 
 # game/scenes/act2.rpy:516
 translate portuguese act2_2_14_3d9c98a5:
@@ -1228,11 +1456,23 @@ translate portuguese act2_2_14_982f6c6c:
     # boy "You’re doing it right now, Kabu."
     boy "Você tá sendo agora mesmo, Kabu."
 
+# game/scenes/act2.rpy:622
+translate portuguese act2_2_14_eedbc854:
+
+    # n "He holds out a small hand, little finger crooked."
+    n "Ele estende a mãozinha, com o mindinho dobrado."
+
 # game/scenes/act2.rpy:526
 translate portuguese act2_2_14_dd0ddd45:
 
     # boy "Promise. We’ll live together. Always."
     boy "Promete. A gente vai morar junto. Pra sempre."
+
+# game/scenes/act2.rpy:624
+translate portuguese act2_2_14_40fdaa85:
+
+    # n "The puppet stares at the finger. After a long moment, he hooks his own around it."
+    n "A marionete encara o dedo. Depois de um longo momento, enlaça nele o seu."
 
 # game/scenes/act2.rpy:531
 translate portuguese act2_2_14_39797d30:
@@ -1251,6 +1491,18 @@ translate portuguese act2_2_15_3718289d:
 
     # echo "I came back on the sixth night."
     echo "Voltei na sexta noite."
+
+# game/scenes/act2.rpy:641
+translate portuguese act2_2_15_231610a5:
+
+    # n "The puppet stands in the doorway, holding the satchel. He doesn’t come in."
+    n "A marionete está parada na porta, segurando a bolsa de ervas. Não entra."
+
+# game/scenes/act2.rpy:645
+translate portuguese act2_2_15_1d132b91:
+
+    # n "The ink around the puppet cracks. Then the ink around the Echo cracks. They are the same crack."
+    n "A tinta em volta da marionete racha. Depois racha a tinta em volta do Eco. É a mesma rachadura."
 
 # game/scenes/act2.rpy:549
 translate portuguese act2_2_15_0e14e763:
@@ -1275,6 +1527,12 @@ translate portuguese act2_2_15_ce209c11:
 
     # echo "There was nobody to blame. I looked anyway. I kept looking long after I knew there was no one."
     echo "Não havia ninguém para culpar. Procurei mesmo assim. Continuei procurando muito depois de saber que não havia ninguém."
+
+# game/scenes/act2.rpy:668
+translate portuguese act2_2_15_771dcb1b:
+
+    # n "You stay. The crack stops at your feet. It does not close, but it stops."
+    n "Você fica. A rachadura para aos seus pés. Ela não se fecha, mas para."
 
 # game/scenes/act2.rpy:570
 translate portuguese act2_2_15_d11d7275:
@@ -1384,6 +1642,12 @@ translate portuguese act2_2_16_051e24cb:
     # echo "(a pause) ...Plain. Fine. Plain I can believe."
     echo "(uma pausa) …Sem rodeios. Muito bem. Sem rodeios, eu consigo acreditar."
 
+# game/scenes/act2.rpy:723
+translate portuguese act2_2_16_4446732c:
+
+    # n "He looks at the finger the way one looks at a snake, or a gift. He doesn’t take it."
+    n "Ele olha para o dedo como quem olha para uma cobra, ou para um presente. Não o segura."
+
 # game/scenes/act2.rpy:614
 translate portuguese act2_2_16_5249998d:
 
@@ -1407,6 +1671,12 @@ translate portuguese act2_2_16_e0f1b977:
 
     # wanderer "...Both of us. Fine."
     wanderer "…Nós dois. Certo."
+
+# game/scenes/act2.rpy:743
+translate portuguese act2_2_17_32115813:
+
+    # n "The Echo takes the cup. No sugar. He drinks it all the way down."
+    n "O Eco pega a xícara. Sem açúcar. Bebe até o fim."
 
 # game/scenes/act2.rpy:629
 translate portuguese act2_2_17_d138a76b:
@@ -1432,6 +1702,24 @@ translate portuguese act2_2_17_9982d95b:
     # echo "It’s... acceptable."
     echo "Está… tolerável."
 
+# game/scenes/act2.rpy:752
+translate portuguese act2_2_17_bb750da6:
+
+    # n "The Wanderer almost smiles. He catches himself. He doesn’t catch himself soon enough."
+    n "O Andarilho quase sorri. Ele se contém. Não se contém a tempo."
+
+# game/scenes/act2.rpy:753
+translate portuguese act2_2_17_e711c8c5:
+
+    # n "The Folio lies on the table between the cups. You turn it to the contents page. Three headings in clear ink: The Pavilion. Tatarasuna. The Boy."
+    n "O Fólio está sobre a mesa, entre as xícaras. Você o abre no sumário. Três títulos em tinta nítida: O Pavilhão. Tatarasuna. O Menino."
+
+# game/scenes/act2.rpy:754
+translate portuguese act2_2_17_34408417:
+
+    # n "And below them, a fourth line. The ink is pale, almost invisible. There is no title. Just a page number: 30."
+    n "E, abaixo deles, uma quarta linha. A tinta é pálida, quase invisível. Não há título. Só um número de página: 30."
+
 # game/scenes/act2.rpy:636
 translate portuguese act2_2_17_5fb029a9:
 
@@ -1443,6 +1731,12 @@ translate portuguese act2_2_17_4e9e31a3:
 
     # nahida "I’m afraid that one is not mine to write."
     nahida "Receio que essa não caiba a mim escrever."
+
+# game/scenes/act2.rpy:761
+translate portuguese act2_2_17_6ee52e4b:
+
+    # n "She looks at you."
+    n "Ela olha para você."
 
 # game/scenes/act2.rpy:639
 translate portuguese act2_2_17_79cbcb00:

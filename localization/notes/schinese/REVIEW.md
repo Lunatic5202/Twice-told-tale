@@ -73,3 +73,12 @@ The English inconsistencies once listed here were fixed in the English and in ev
 
 - Music “Page Walk” is kept as the poetic 页间漫步. The in-story term is 入页. Should it be 入页 for strict consistency?
 - Ending C “The Passenger” → 同舟人 (the two share one body). 同行者 is the plainer alternative.
+
+## Restored story text (second pass)
+
+185 lines added from the script comments, in the same voice as the rest of the narration. Adapted lines:
+
+- **4.3**: “It was never a pen. It is the quill…” → “它从来就不是什么笔。它是你修补第十一页时用的那支羽笔。” — 笔 / 羽笔 payoff.
+- **1.7**: “The scribbler has a spine.” → “写字的还挺有胆量。” — 胆量 for "spine".
+- **1.7**: “So much for one more night.” → “这一晚等得可真值。” — said as sarcasm.
+- **endings G**: “It is worse: recognition.” → “比愤怒更糟的：早知如此。” — "should have known" instead of 认出.

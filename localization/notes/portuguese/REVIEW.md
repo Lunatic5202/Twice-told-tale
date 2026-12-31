@@ -80,3 +80,12 @@ Lead-editor pass over every file in `game/tl/portuguese/`, read twice in story o
 - Tighnari's “Hat Guy” → “Chapeludo”: no official PT-BR form found. Swap it if HoYoverse has one.
 - The glossary lists “Deus da Sabedoria”; the game says “Deusa da Sabedoria”. Consider updating the glossary.
 - Cyno's 1.2 pun (“Dois chapéus… e quem levou o chapéu fomos nós”) uses the football sense of “levar um chapéu”. It is groan-worthy as intended, but players who don't follow football may only get the hat half.
+
+## Restored story text (second pass)
+
+185 lines added from the script comments, in the same voice as the rest of the narration. Adapted lines:
+
+- **4.3**: “It was never a pen. It is the quill…” → “Ela nunca foi uma pena qualquer. É a peninha com que você remendou a página onze.” — Pena / peninha payoff, "never just any pen".
+- **1.7**: “The scribbler has a spine.” → “A rabiscadora tem coragem.” — plain "coragem".
+- **1.7**: “So much for one more night.” → “Valeu muito a pena esperar mais uma noite.” — sarcasm, with a small pun on pena.
+- **endings G**: “It is worse: recognition.” → “É pior: ele já esperava por isso.” — "reconhecimento" would read as gratitude.

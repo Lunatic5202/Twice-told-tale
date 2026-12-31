@@ -23,6 +23,12 @@ translate tchinese ending_shared_beat_bddba00a:
     # nahida "And you never thought anyone else might answer back."
     nahida "卻從沒想過，別人也會開口回嘴。"
 
+# game/scenes/endings.rpy:18
+translate tchinese ending_shared_beat_d7ae6390:
+
+    # n "The Wanderer and the Echo press their palms to the open page. The Folio answers with their joined mark; Dottore’s ink peels away from the margin."
+    n "流浪者與回響把手掌按在攤開的書頁上。書冊以兩人合一的印記作答，多托雷的墨跡從頁邊剝落下來。"
+
 # game/scenes/endings.rpy:25
 translate tchinese ending_shared_beat_b661488c:
 
@@ -40,6 +46,30 @@ translate tchinese ending_shared_beat_40d5aed3:
 
     # dottore "(softly) Fascinating."
     dottore "（輕聲）……有意思。"
+
+# game/scenes/endings.rpy:36
+translate tchinese ending_shared_beat_28e9e0c8:
+
+    # n "His false door folds shut. The gray masks scatter into the morning, leaving the street and the Folio in your hands."
+    n "他那扇虛假的門摺疊起來，關上了。灰色的面具四散在晨光裡，把長街與書冊留在了你手中。"
+
+# game/scenes/endings.rpy:50
+translate tchinese ending_wanderer_2807214f:
+
+    # n "You write the Wanderer’s name on the last line, in full. The ink holds."
+    n "你在最後一行寫下流浪者的名字，一字不少。墨跡留住了。"
+
+# game/scenes/endings.rpy:51
+translate tchinese ending_wanderer_b33f1dce:
+
+    # n "The air goes quiet. Beside the Wanderer, the shimmer of the Echo thins to a breath, then to a light, then to a mark on the page."
+    n "四下寂靜。流浪者身旁，回響的微光漸漸淡去，淡成一縷氣息，淡成一點光，最後化作書頁上的一道印記。"
+
+# game/scenes/endings.rpy:55
+translate tchinese ending_wanderer_dbf11137:
+
+    # n "The Echo steps back, not erased but settled. He smiles. It isn’t unkind."
+    n "回響退後一步。他不是被抹去，而是有了歸處。他笑了，笑裡沒有刻薄。"
 
 # game/scenes/endings.rpy:41
 translate tchinese ending_wanderer_10762294:
@@ -95,17 +125,47 @@ translate tchinese ending_wanderer_4441959b:
     # echo "Constantly."
     echo "每一杯都挑。"
 
+# game/scenes/endings.rpy:70
+translate tchinese ending_wanderer_5e5c633a:
+
+    # n "Weeks later, the Wanderer sits alone at the annex table. He has made two cups of tea. He drinks one. He leaves the other, steaming, on the other side."
+    n "幾週後，流浪者獨自坐在附樓的桌邊。他泡了兩杯茶，自己喝了一杯，另一杯冒著熱氣，留在對面。"
+
 # game/scenes/endings.rpy:54
 translate tchinese ending_wanderer_4df98583:
 
     # wanderer "(to the empty chair) ...It’s not sugary."
     wanderer "（對著空椅子）……沒放糖。"
 
+# game/scenes/endings.rpy:72
+translate tchinese ending_wanderer_760d7fdb:
+
+    # n "The cup is empty when he looks back. Neither of them is surprised."
+    n "等他再看時，杯子已經空了。他們兩個誰都不意外。"
+
+# game/scenes/endings.rpy:73
+translate tchinese ending_wanderer_239dba26:
+
+    # n "He puts on his hat. He steps into the sunlight. Behind him, the Folio closes of its own accord, and the cover reads:"
+    n "他戴上帽子，走進陽光裡。身後，書冊自己合上了，封面上寫著："
+
 # game/scenes/endings.rpy:57
 translate tchinese ending_wanderer_1384d69a:
 
     # n "A Tale Told Once, and Well."
     n "一個故事，只講一遍，便已講好。"
+
+# game/scenes/endings.rpy:97
+translate tchinese ending_scaramouche_8cc650fc:
+
+    # n "You write the Echo’s name. His real one. The one he gave you in the dark, in the first week, and told you to forget."
+    n "你寫下回響的名字。他真正的名字。第一週的黑暗裡，他告訴了你，又叫你忘掉的那個名字。"
+
+# game/scenes/endings.rpy:100
+translate tchinese ending_scaramouche_4e9fa5a8:
+
+    # n "The Wanderer’s shoulders drop. For a heartbeat he looks frightened, as someone does before a door they chose to walk through. Then he exhales."
+    n "流浪者的肩膀垂了下來。有那麼一瞬，他看起來很害怕，像一個人站在自己選擇要走進的門前。然後，他呼出一口氣。"
 
 # game/scenes/endings.rpy:79
 translate tchinese ending_scaramouche_ef78d36a:
@@ -149,6 +209,12 @@ translate tchinese ending_scaramouche_792576a2:
     # wanderer "I know. I just needed to hear you say it."
     wanderer "我知道。我只是需要聽你親口說出來。"
 
+# game/scenes/endings.rpy:117
+translate tchinese ending_scaramouche_6197c06e:
+
+    # n "The Wanderer passes the hat to him. It is the only goodbye he knows how to give."
+    n "流浪者把帽子遞給他。這是他唯一懂得的告別方式。"
+
 # game/scenes/endings.rpy:90
 translate tchinese ending_scaramouche_9fd9d384:
 
@@ -173,11 +239,41 @@ translate tchinese ending_scaramouche_555cf390:
     # wanderer "I know."
     wanderer "我知道。"
 
+# game/scenes/endings.rpy:123
+translate tchinese ending_scaramouche_8d496aa9:
+
+    # n "Time passes. The Echo, now whole, keeps the archive. He lights the lamps. He labels the shelves in an angry, beautiful hand."
+    n "時光流逝。回響如今完整了，守著這座檔案館。他點燈。他給書架寫標籤，字跡怒氣沖沖，卻很漂亮。"
+
+# game/scenes/endings.rpy:124
+translate tchinese ending_scaramouche_12e71469:
+
+    # n "He is not kind to scholars. He is very kind to the ones who forget their umbrellas."
+    n "他對學者不怎麼客氣。對忘帶傘的人，倒是好得很。"
+
+# game/scenes/endings.rpy:125
+translate tchinese ending_scaramouche_caa9cc37:
+
+    # n "On the first day of each month, the Folio opens on the table, and a new line appears in the margin, in a hand like his own, but softer."
+    n "每個月的第一天，書冊會在桌上自己翻開，頁邊浮現出新的一行，筆跡像他，卻更柔和。"
+
 # game/scenes/endings.rpy:97
 translate tchinese ending_scaramouche_13fc649e:
 
     # margin "Tea’s getting cold. Come to bed."
     margin "茶要涼了。來睡吧。"
+
+# game/scenes/endings.rpy:127
+translate tchinese ending_scaramouche_ca60c7ba:
+
+    # n "He smiles at it, as if he’d written it himself. Maybe he did."
+    n "他對著那行字微笑，彷彿是他自己寫的。也許真是他寫的。"
+
+# game/scenes/endings.rpy:150
+translate tchinese ending_true_0226e5cd:
+
+    # n "You set the pen down on the page."
+    n "你把筆放在書頁上。"
 
 # game/scenes/endings.rpy:119
 translate tchinese ending_true_c788d20b:
@@ -227,6 +323,18 @@ translate tchinese ending_true_a7504fb4:
     # echo "You’ve been explaining. I’ve been shouting. You keep calling that a conversation."
     echo "你在解釋，我在吼。你偏要管這叫談話。"
 
+# game/scenes/endings.rpy:167
+translate tchinese ending_true_1b2044dd:
+
+    # n "A pause. Then both of them, at the same time, begin to laugh, helplessly, the way two people do at the end of a very long funeral."
+    n "片刻的停頓。隨後，兩人同時笑了起來，怎麼也止不住，就像人們在一場漫長的葬禮結束時那樣。"
+
+# game/scenes/endings.rpy:171
+translate tchinese ending_true_9691bc8e:
+
+    # n "They pick it up together. Two hands on one pen. They write."
+    n "他們一起拿起了它。一支筆，兩隻手。他們寫了起來。"
+
 # game/scenes/endings.rpy:133
 translate tchinese ending_true_e367a51e:
 
@@ -262,6 +370,24 @@ translate tchinese ending_true_46d09573:
 
     # wanderer "He came back. And he had to learn what to do next."
     wanderer "他回來了。然後，得學著弄明白接下來該怎麼做。"
+
+# game/scenes/endings.rpy:179
+translate tchinese ending_true_8e5f9c23:
+
+    # n "The page fills itself. The words rise from white into gold. When it is done, the Folio snaps shut with a sound like a door closing in a house that is, at last, warm."
+    n "書頁自行寫滿。字跡由白轉金，一一浮現。寫完的那一刻，書冊啪地合上，那聲音，像一間終於暖和起來的屋子裡，有人關上了門。"
+
+# game/scenes/endings.rpy:186
+translate tchinese ending_true_eace5546:
+
+    # n "The Wanderer and the Echo sit on either side of you. They have, somehow, begun to share the body: the Echo steps out for an hour each evening, for tea, and steps back in for the night."
+    n "流浪者與回響坐在你的兩旁。不知怎麼，他們開始共用那具身體了：每天傍晚，回響出來待一個小時，喝杯茶，夜裡再回去。"
+
+# game/scenes/endings.rpy:187
+translate tchinese ending_true_c66a2108:
+
+    # n "The arrangement is not elegant. It is theirs."
+    n "這樣的安排算不上優雅。但它是他們自己的。"
 
 # game/scenes/endings.rpy:144
 translate tchinese ending_true_f1088bab:
@@ -377,6 +503,12 @@ translate tchinese ending_gnosis_box_ababf560:
     # mc "I don’t know. Every time I try to describe it, I remember a different room."
     mc "我不知道。每次我想描述它，記起來的都是另一個房間。"
 
+# game/scenes/endings.rpy:237
+translate tchinese ending_gnosis_box_1de62578:
+
+    # n "The Wanderer reaches for the case. The Echo catches his wrist. For once, neither makes a joke."
+    n "流浪者伸手去拿匣子。回響抓住了他的手腕。難得一次，兩人都沒有開玩笑。"
+
 # game/scenes/endings.rpy:187
 translate tchinese ending_gnosis_box_92d6a9bb:
 
@@ -407,6 +539,12 @@ translate tchinese ending_gnosis_box_241da3bf:
     # echo "The part where you convince yourself that knowing a thing and surviving it are the same achievement."
     echo "就是你說服自己：弄清一件事，和熬過一件事，是同一種成就。"
 
+# game/scenes/endings.rpy:245
+translate tchinese ending_gnosis_box_c1b2b373:
+
+    # n "A thin violet line appears between the lid and the case. It does not brighten. It does not fade."
+    n "匣蓋與匣身之間，現出一道細細的紫線。它沒有變亮，也沒有消失。"
+
 # game/scenes/endings.rpy:193
 translate tchinese ending_gnosis_box_a9dbabae:
 
@@ -431,12 +569,29 @@ translate tchinese ending_gnosis_box_15521111:
     # mc "Which version?"
     mc "哪個版本的實話？"
 
+# game/scenes/endings.rpy:250
+translate tchinese ending_gnosis_box_f298b23f:
+
+    # n "Silence. The case gives a small, dry click from the inside. Nobody touches it."
+    n "一片寂靜。匣子裡面傳來一聲輕而乾澀的喀噠。沒有人碰它。"
+
 # game/scenes/endings.rpy:198
 translate tchinese ending_gnosis_box_084678ba:
 
     # echo "Put it away, Quill. Not because it’s harmless. Because you don’t know what question you asked it."
     echo "收起來，羽筆。不是因為它無害。是因為你根本不知道，自己問了它什麼。"
 
+# game/scenes/endings.rpy:252
+translate tchinese ending_gnosis_box_b2234bce:
+
+    # n "You close the cabinet around the case. The violet line remains visible through the keyhole."
+    n "你把匣子鎖進櫃裡。透過鎖孔，那道紫線依然看得見。"
+
+# game/scenes/endings.rpy:276
+translate tchinese ending_burned_pages_5e369b52:
+
+    # n "You turn toward the Margin Door. It is the way out. The way back to the archive. The way you promised you would come."
+    n "你轉向頁邊之門。那是出口，是回檔案館的路，是你答應過會來的那條路。"
 
 # game/scenes/endings.rpy:222
 translate tchinese ending_burned_pages_d0b5c770:
@@ -468,17 +623,47 @@ translate tchinese ending_burned_pages_e1d123e5:
     # echo "You promised you’d be at the door. You are. Look at it. You’re standing in front of it and still looking for somewhere else to run."
     echo "你答應的是會在門口。你現在就在。看看它。你人都站在門前了，還在找別的地方逃。"
 
+# game/scenes/endings.rpy:284
+translate tchinese ending_burned_pages_b8f1e31e:
+
+    # n "The Margin Door opens. Beyond it is the Archive Annex, warm lamplight and the familiar low table. The distance is only a few steps."
+    n "頁邊之門開了。門後是檔案館附樓，有溫暖的燈光，還有那張熟悉的矮桌。只有幾步之遙。"
+
 # game/scenes/endings.rpy:228
 translate tchinese ending_burned_pages_854a073c:
 
     # wanderer "Then come back. We’ll do it together."
     wanderer "那就回來。我們一起來。"
 
+# game/scenes/endings.rpy:290
+translate tchinese ending_burned_pages_8f1920a1:
+
+    # n "The Pen grows hot in your hand. A burning line travels from the nib across the page, toward the two figures."
+    n "筆在你手中發燙。一道燃燒的線從筆尖蔓延開去，越過書頁，燒向那兩個身影。"
+
+# game/scenes/endings.rpy:291
+translate tchinese ending_burned_pages_1bc228fe:
+
+    # n "The door is open. The choice is not whether you can reach it. It is whether you will leave them to finish the page without you."
+    n "門開著。問題不在於你能不能走到。而在於，你會不會丟下他們，讓他們獨自寫完這一頁。"
+
 # game/scenes/endings.rpy:230
 translate tchinese ending_burned_pages_11b1f5e8:
 
     # mc "I’m sorry."
     mc "對不起。"
+
+# game/scenes/endings.rpy:296
+translate tchinese ending_burned_pages_bed84bd4:
+
+    # n "You step through the Margin Door. It shuts like a book. On the other side, the room is empty. The tea is cold. The Folio is open to a page with no words on it."
+    n "你穿過頁邊之門。它像一本書那樣合上了。門的另一邊，房間空空蕩蕩。茶涼了。書冊攤開著，那一頁上一個字也沒有。"
+
+# game/scenes/endings.rpy:302
+translate tchinese ending_burned_pages_d1de20de:
+
+    # n "The archive door at dawn. The Wanderer and the Echo stand where you left them. The last page burns between them, but neither lets go."
+    n "黎明，檔案館門前。流浪者與回響還站在你離開他們的地方。最後一頁在他們之間燃燒，可誰都沒有鬆手。"
 
 # game/scenes/endings.rpy:233
 translate tchinese ending_burned_pages_454d4768:
@@ -504,11 +689,29 @@ translate tchinese ending_burned_pages_7814aeae_1:
     # echo "I know."
     echo "我知道。"
 
+# game/scenes/endings.rpy:309
+translate tchinese ending_burned_pages_b4ad9243:
+
+    # n "The Echo looks toward the empty street. His expression is not anger. It is worse: recognition."
+    n "回響望向空蕩蕩的街道。他臉上的神情不是憤怒，而是比憤怒更糟的：早知如此。"
+
 # game/scenes/endings.rpy:238
 translate tchinese ending_burned_pages_912b8c6f:
 
     # echo "I believed her."
     echo "我信了她。"
+
+# game/scenes/endings.rpy:311
+translate tchinese ending_burned_pages_6fb4d1e7:
+
+    # n "The page folds inward. The two names remain legible for one last second, side by side. Then the ink goes gray."
+    n "書頁向內蜷折。那兩個名字並排著，在最後一秒裡依然清晰可辨。然後，墨跡化作了灰。"
+
+# game/scenes/endings.rpy:316
+translate tchinese ending_burned_pages_6d273642:
+
+    # n "Later, you reach for the Pen to rewrite the page. The nib will not touch the paper. The Wanderer, appearing in the doorway, gently closes the Folio."
+    n "後來，你伸手去拿筆，想重寫那一頁。筆尖卻怎麼也落不到紙上。流浪者出現在門口，輕輕合上了書冊。"
 
 # game/scenes/endings.rpy:241
 translate tchinese ending_burned_pages_7559944d:
@@ -516,12 +719,23 @@ translate tchinese ending_burned_pages_7559944d:
     # wanderer "Don’t. You don’t get to take it back just because you regret it."
     wanderer "別。不是你後悔了，就能收回的。"
 
+# game/scenes/endings.rpy:320
+translate tchinese ending_burned_pages_43689760:
+
+    # n "He leaves the book with you. No one writes on the page again."
+    n "他把書留給了你。再也沒有人在那一頁上寫過字。"
 
 # game/scenes/endings.rpy:266
 translate tchinese ending_blank_page_bfd31ea2:
 
     # dottore "How interesting. You have learned to fear the Pen. Tell me, Archivist: if the corrector is wrong, who corrects the corrector?"
     dottore "真有意思。你學會畏懼這支筆了。告訴我，檔案員：若是改錯的人錯了，又由誰來改他？"
+
+# game/scenes/endings.rpy:346
+translate tchinese ending_blank_page_95096eb0:
+
+    # n "You look down. The nib is black. Your fingers are clean."
+    n "你低下頭。筆尖是黑的。你的手指是乾淨的。"
 
 # game/scenes/endings.rpy:268
 translate tchinese ending_blank_page_f5db71b9:
@@ -540,6 +754,12 @@ translate tchinese ending_blank_page_fb282334:
 
     # dottore "And does it belong to you?"
     dottore "那麼，答案歸你所有嗎？"
+
+# game/scenes/endings.rpy:354
+translate tchinese ending_blank_page_48847782:
+
+    # n "The two figures stand on either side of you. Their outlines tremble, not like ink running, but like a drawing waiting for its artist to decide whether it should remain."
+    n "兩個身影站在你的兩旁。他們的輪廓在顫動，不像墨在暈開，倒像一幅畫，正等著畫師決定要不要把它留下。"
 
 # game/scenes/endings.rpy:272
 translate tchinese ending_blank_page_7cbb11dd:
@@ -565,6 +785,12 @@ translate tchinese ending_blank_page_0624f880:
     # wanderer "Sometimes they do. Sometimes you have to ask what someone needs first."
     wanderer "有時候能。有時候，你得先問問對方需要什麼。"
 
+# game/scenes/endings.rpy:359
+translate tchinese ending_blank_page_b34b430e:
+
+    # n "The Echo looks at the last line. There is room for his name. Room for the Wanderer’s. Room for both. The page waits, patient and terrible."
+    n "回響看著最後一行。那裡寫得下他的名字，寫得下流浪者的名字，也寫得下兩個名字。書頁等待著，耐心，而又可怕。"
+
 # game/scenes/endings.rpy:277
 translate tchinese ending_blank_page_320cd7cd:
 
@@ -589,6 +815,35 @@ translate tchinese ending_blank_page_bcabd07e:
     # wanderer "And if you write nothing, don’t call it mercy on our behalf. Let it be your choice—and let us be more than the thing you leave blank."
     wanderer "如果你什麼都不寫，也別說那是替我們著想的仁慈。讓它是你自己的選擇——也別讓我們只是你留下的一片空白。"
 
+# game/scenes/endings.rpy:364
+translate tchinese ending_blank_page_98103ee7:
+
+    # n "The Pen lowers. Its tip hovers above the paper. A drop of ink gathers, perfectly round."
+    n "筆落了下去。筆尖懸在紙面上方。一滴墨慢慢聚起，渾圓無瑕。"
+
+# game/scenes/endings.rpy:367
+translate tchinese ending_blank_page_32e12ba8:
+
+    # n "It falls. For a moment, the dot is the only mark in the world."
+    n "它落下了。有那麼一瞬，那個點是世上唯一的痕跡。"
+
+# game/scenes/endings.rpy:370
+translate tchinese ending_blank_page_8423d5d1:
+
+    # n "The dot vanishes. Nothing is written."
+    n "那個點消失了。什麼也沒有寫下。"
+
+# game/scenes/endings.rpy:371
+translate tchinese ending_blank_page_8d3d68ed:
+
+    # n "The page remains. The figures are not visible; the page may simply be too white to show them. There is no sound of a door closing. There is no sound of a book closing."
+    n "書頁還在。那兩個身影看不見了；也許只是書頁太白，照不出他們。沒有關門的聲音。沒有合書的聲音。"
+
+# game/scenes/endings.rpy:395
+translate tchinese ending_neutral_5bf4972e:
+
+    # n "The Echo steps forward and takes the pen from your hand, gently. It’s the first time he has ever touched something of yours without being asked."
+    n "回響走上前，輕輕從你手中拿走了筆。這是他頭一回，沒等人開口，就碰了你的東西。"
 
 # game/scenes/endings.rpy:308
 translate tchinese ending_neutral_d3e669c5:
@@ -632,12 +887,17 @@ translate tchinese ending_neutral_4b73708e:
     # echo "It’s an honest one. You can improve it tomorrow."
     echo "可它誠實。你明天再把它改好。"
 
+# game/scenes/endings.rpy:409
+translate tchinese ending_neutral_446e7331:
+
+    # n "Weeks later, their arguments still fill the annex. This time, neither mistakes an argument for a goodbye."
+    n "幾週後，附樓裡依舊滿是他們的爭吵聲。只是這一次，誰都不會再把爭吵錯當成告別。"
+
 # game/scenes/endings.rpy:320
 translate tchinese ending_neutral_05047b20:
 
     # wanderer "Tea?"
     wanderer "喝茶嗎？"
-
 
 # game/scenes/endings.rpy:322
 translate tchinese ending_neutral_555cf390:
@@ -669,11 +929,23 @@ translate tchinese ending_neutral_000ff509:
     # n "They do not forgive each other today. They do not leave, either. The page stays open."
     n "今天，他們沒有原諒彼此。可也沒有誰離開。書頁依然敞開著。"
 
+# game/scenes/endings.rpy:445
+translate tchinese ending_archivist_46abdd3d:
+
+    # n "The Doctor takes the pen without a word. He doesn’t gloat. That is the worst thing about it."
+    n "博士一言不發地接過筆。他沒有得意。這才是最糟的地方。"
+
 # game/scenes/endings.rpy:348
 translate tchinese ending_archivist_a8d7ff8c:
 
     # dottore "Thank you. I’ll be fair. A very small fee. One page."
     dottore "多謝。我向來公道。只收一點點費用——一頁就好。"
+
+# game/scenes/endings.rpy:450
+translate tchinese ending_archivist_1c16ac53:
+
+    # n "He writes. The Echo’s name goes first, then the Wanderer’s. Then, last, yours."
+    n "他寫了起來。最先消失的是回響的名字，接著是流浪者的。最後，是你的。"
 
 # game/scenes/endings.rpy:350
 translate tchinese ending_archivist_5bfea997:
@@ -687,6 +959,18 @@ translate tchinese ending_archivist_e3df521c:
     # echo "(almost kind) You’re not stupid. You were frightened. That’s different."
     echo "（近乎溫柔）你不是蠢。你是害怕。這是兩回事。"
 
+# game/scenes/endings.rpy:456
+translate tchinese ending_archivist_663180a8:
+
+    # n "The street is empty. The lamp outside the archive is out."
+    n "街上空無一人。檔案館外的那盞燈，熄了。"
+
+# game/scenes/endings.rpy:479
+translate tchinese ending_burn_it_down_6e4bd82d:
+
+    # n "You pull the Folio apart. The paper screams."
+    n "你把書冊扯成兩半。紙張發出尖叫。"
+
 # game/scenes/endings.rpy:376
 translate tchinese ending_burn_it_down_bbb25c5d:
 
@@ -698,6 +982,12 @@ translate tchinese ending_burn_it_down_944d88a1:
 
     # echo "(laughing, high and cracked) You broke it. You broke the only place we were both real."
     echo "（笑聲尖利而破碎）你把它毀了。你毀了唯一一個我們倆都真實存在的地方。"
+
+# game/scenes/endings.rpy:482
+translate tchinese ending_burn_it_down_801a89c4:
+
+    # n "The Echo steps back into the flame. The Wanderer reaches for him. The page between their hands goes gray, and then goes out."
+    n "回響退進火焰裡。流浪者伸手去抓他。兩人手中的那一頁變成灰色，隨後熄滅了。"
 
 # game/scenes/endings.rpy:401
 translate tchinese ending_quiet_page_1ed5272b:
@@ -723,6 +1013,18 @@ translate tchinese ending_quiet_page_9cbd11aa:
     # echo "Then don’t write. Just stay with us."
     echo "那就別寫。留下來陪著我們就好。"
 
+# game/scenes/endings.rpy:512
+translate tchinese ending_quiet_page_a63d68da:
+
+    # n "The Echo waits at the door. The street fills with light. You are not there."
+    n "回響守在門邊。街道漸漸被光填滿。你不在那裡。"
+
+# game/scenes/endings.rpy:517
+translate tchinese ending_quiet_page_3599aafe:
+
+    # n "The Wanderer is the one who finally comes to find you, hat in his hand and eyes red."
+    n "最後來找你的是流浪者。他把帽子拿在手裡，眼睛通紅。"
+
 # game/scenes/endings.rpy:408
 translate tchinese ending_quiet_page_12d11161:
 
@@ -735,18 +1037,35 @@ translate tchinese ending_quiet_page_8aaf925d:
     # wanderer "He wasn’t angry. That’s what I can’t forgive."
     wanderer "他沒有生氣。這才是我沒法原諒的。"
 
+# game/scenes/endings.rpy:540
+translate tchinese ending_epilogue_62e82052:
+
+    # n "The Folio, open on a shelf in a library you’ve never seen. A hand, which might be anyone’s, turns the page."
+    n "書冊攤開在一個書架上，那是一座你從未見過的圖書館。一隻不知屬於誰的手，翻過了一頁。"
+
+# game/scenes/endings.rpy:541
+translate tchinese ending_epilogue_4afe5ec5:
+
+    # n "There is one more line below the last one, in a hand that isn’t the Wanderer’s or the Echo’s or yours."
+    n "最後一行的下面，還有一行。那筆跡不是流浪者的，不是回響的，也不是你的。"
+
 # game/scenes/endings.rpy:431
 translate tchinese ending_epilogue_cfe7f243:
 
     # newline_char "And if you find this book, mend it gently. It’s been through a lot."
     newline_char "倘若你尋到這本書，修補時請輕一些。它已經吃了不少苦頭。"
 
+# game/scenes/endings.rpy:543
+translate tchinese ending_epilogue_72b359a6:
+
+    # n "The hand closes the cover."
+    n "那隻手合上了封面。"
+
 # game/scenes/endings.rpy:433
 translate tchinese ending_epilogue_87039d56:
 
     # n "TWICE-TOLD TALE"
     n "TWICE-TOLD TALE"
-
 
 # game/scenes/endings.rpy:200
 translate tchinese ending_gnosis_box_52102821:
@@ -771,4 +1090,3 @@ translate tchinese ending_neutral_f13e6783:
 
     # echo "You know I don’t like it bitter."
     echo "你知道我不喜歡苦的。"
-

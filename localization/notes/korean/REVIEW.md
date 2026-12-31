@@ -69,3 +69,12 @@ The English inconsistencies once listed here were fixed in the English and in ev
 - Official Korean names of the Futsu / Hyakume / Senju schools could not be verified. The last may be 센쥬 in HoYoverse's Korean text.
 - The official Korean name of the Shakkei Pavilion was not found. The game only says "The Pavilion", so 정자 is used.
 - Prologue "her": is it meant to be Nahida, Ei, or left open? The Korean leaves it open (그 여자).
+
+## Restored story text (second pass)
+
+185 lines added from the script comments, in the same voice as the rest of the narration. Adapted lines:
+
+- **4.3**: “It was never a pen. It is the quill…” → “그것은 애초에 펜이 아니었다. 11페이지를 기웠던, 그 깃펜이다.” — 펜 / 깃펜 payoff.
+- **1.7**: “The scribbler has a spine.” → “글쟁이한테도 배짱이란 게 있었군.” — 배짱 for "spine".
+- **1.7**: “So much for one more night.” → “하룻밤 더 기다린 보람이 있군.” — said as sarcasm.
+- **endings G**: “It is worse: recognition.” → “더 나쁜 것이다. 이럴 줄 알았다는 얼굴.” — the literal noun (인식) says nothing here.

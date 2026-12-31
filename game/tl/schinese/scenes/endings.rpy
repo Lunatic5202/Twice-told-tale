@@ -23,6 +23,12 @@ translate schinese ending_shared_beat_bddba00a:
     # nahida "And you never thought anyone else might answer back."
     nahida "却从没想过，别人也会开口回嘴。"
 
+# game/scenes/endings.rpy:18
+translate schinese ending_shared_beat_d7ae6390:
+
+    # n "The Wanderer and the Echo press their palms to the open page. The Folio answers with their joined mark; Dottore’s ink peels away from the margin."
+    n "流浪者与回响把手掌按在摊开的书页上。书册以两人合一的印记作答，多托雷的墨迹从页边剥落下来。"
+
 # game/scenes/endings.rpy:25
 translate schinese ending_shared_beat_b661488c:
 
@@ -40,6 +46,30 @@ translate schinese ending_shared_beat_40d5aed3:
 
     # dottore "(softly) Fascinating."
     dottore "（轻声）……有意思。"
+
+# game/scenes/endings.rpy:36
+translate schinese ending_shared_beat_28e9e0c8:
+
+    # n "His false door folds shut. The gray masks scatter into the morning, leaving the street and the Folio in your hands."
+    n "他那扇虚假的门折叠起来，合上了。灰色的面具四散在晨光里，把长街与书册留在了你手中。"
+
+# game/scenes/endings.rpy:50
+translate schinese ending_wanderer_2807214f:
+
+    # n "You write the Wanderer’s name on the last line, in full. The ink holds."
+    n "你在最后一行写下流浪者的名字，一字不少。墨迹留住了。"
+
+# game/scenes/endings.rpy:51
+translate schinese ending_wanderer_b33f1dce:
+
+    # n "The air goes quiet. Beside the Wanderer, the shimmer of the Echo thins to a breath, then to a light, then to a mark on the page."
+    n "四下寂静。流浪者身旁，回响的微光渐渐淡去，淡成一缕气息，淡成一点光，最后化作书页上的一道印记。"
+
+# game/scenes/endings.rpy:55
+translate schinese ending_wanderer_dbf11137:
+
+    # n "The Echo steps back, not erased but settled. He smiles. It isn’t unkind."
+    n "回响退后一步。他不是被抹去，而是有了归处。他笑了，笑里没有刻薄。"
 
 # game/scenes/endings.rpy:41
 translate schinese ending_wanderer_10762294:
@@ -95,17 +125,47 @@ translate schinese ending_wanderer_4441959b:
     # echo "Constantly."
     echo "每一杯都挑。"
 
+# game/scenes/endings.rpy:70
+translate schinese ending_wanderer_5e5c633a:
+
+    # n "Weeks later, the Wanderer sits alone at the annex table. He has made two cups of tea. He drinks one. He leaves the other, steaming, on the other side."
+    n "几周后，流浪者独自坐在附楼的桌边。他泡了两杯茶，自己喝了一杯，另一杯冒着热气，留在对面。"
+
 # game/scenes/endings.rpy:54
 translate schinese ending_wanderer_4df98583:
 
     # wanderer "(to the empty chair) ...It’s not sugary."
     wanderer "（对着空椅子）……没放糖。"
 
+# game/scenes/endings.rpy:72
+translate schinese ending_wanderer_760d7fdb:
+
+    # n "The cup is empty when he looks back. Neither of them is surprised."
+    n "等他再看时，杯子已经空了。他们俩谁都不意外。"
+
+# game/scenes/endings.rpy:73
+translate schinese ending_wanderer_239dba26:
+
+    # n "He puts on his hat. He steps into the sunlight. Behind him, the Folio closes of its own accord, and the cover reads:"
+    n "他戴上帽子，走进阳光里。身后，书册自己合上了，封面上写着："
+
 # game/scenes/endings.rpy:57
 translate schinese ending_wanderer_1384d69a:
 
     # n "A Tale Told Once, and Well."
     n "一个故事，只讲一遍，便已讲好。"
+
+# game/scenes/endings.rpy:97
+translate schinese ending_scaramouche_8cc650fc:
+
+    # n "You write the Echo’s name. His real one. The one he gave you in the dark, in the first week, and told you to forget."
+    n "你写下回响的名字。他真正的名字。第一周的黑暗里，他告诉了你，又叫你忘掉的那个名字。"
+
+# game/scenes/endings.rpy:100
+translate schinese ending_scaramouche_4e9fa5a8:
+
+    # n "The Wanderer’s shoulders drop. For a heartbeat he looks frightened, as someone does before a door they chose to walk through. Then he exhales."
+    n "流浪者的肩膀垂了下来。有那么一瞬，他看上去很害怕，像一个人站在自己选择要走进的门前。然后，他呼出一口气。"
 
 # game/scenes/endings.rpy:79
 translate schinese ending_scaramouche_ef78d36a:
@@ -149,6 +209,12 @@ translate schinese ending_scaramouche_792576a2:
     # wanderer "I know. I just needed to hear you say it."
     wanderer "我知道。我只是需要听你亲口说出来。"
 
+# game/scenes/endings.rpy:117
+translate schinese ending_scaramouche_6197c06e:
+
+    # n "The Wanderer passes the hat to him. It is the only goodbye he knows how to give."
+    n "流浪者把帽子递给他。这是他唯一懂得的告别方式。"
+
 # game/scenes/endings.rpy:90
 translate schinese ending_scaramouche_9fd9d384:
 
@@ -173,11 +239,41 @@ translate schinese ending_scaramouche_555cf390:
     # wanderer "I know."
     wanderer "我知道。"
 
+# game/scenes/endings.rpy:123
+translate schinese ending_scaramouche_8d496aa9:
+
+    # n "Time passes. The Echo, now whole, keeps the archive. He lights the lamps. He labels the shelves in an angry, beautiful hand."
+    n "时光流逝。回响如今完整了，守着这座档案馆。他点灯。他给书架写标签，字迹怒气冲冲，却很漂亮。"
+
+# game/scenes/endings.rpy:124
+translate schinese ending_scaramouche_12e71469:
+
+    # n "He is not kind to scholars. He is very kind to the ones who forget their umbrellas."
+    n "他对学者不怎么客气。对忘带伞的人，却好得很。"
+
+# game/scenes/endings.rpy:125
+translate schinese ending_scaramouche_caa9cc37:
+
+    # n "On the first day of each month, the Folio opens on the table, and a new line appears in the margin, in a hand like his own, but softer."
+    n "每个月的第一天，书册会在桌上自己翻开，页边浮现出新的一行，笔迹像他，却更柔和。"
+
 # game/scenes/endings.rpy:97
 translate schinese ending_scaramouche_13fc649e:
 
     # margin "Tea’s getting cold. Come to bed."
     margin "茶要凉了。来睡吧。"
+
+# game/scenes/endings.rpy:127
+translate schinese ending_scaramouche_ca60c7ba:
+
+    # n "He smiles at it, as if he’d written it himself. Maybe he did."
+    n "他对着那行字微笑，仿佛是他自己写的。也许真是他写的。"
+
+# game/scenes/endings.rpy:150
+translate schinese ending_true_0226e5cd:
+
+    # n "You set the pen down on the page."
+    n "你把笔放在书页上。"
 
 # game/scenes/endings.rpy:119
 translate schinese ending_true_c788d20b:
@@ -227,6 +323,18 @@ translate schinese ending_true_a7504fb4:
     # echo "You’ve been explaining. I’ve been shouting. You keep calling that a conversation."
     echo "你在解释，我在吼。你偏要管这叫谈话。"
 
+# game/scenes/endings.rpy:167
+translate schinese ending_true_1b2044dd:
+
+    # n "A pause. Then both of them, at the same time, begin to laugh, helplessly, the way two people do at the end of a very long funeral."
+    n "片刻的停顿。随后，两人同时笑了起来，怎么也止不住，就像人们在一场漫长的葬礼结束时那样。"
+
+# game/scenes/endings.rpy:171
+translate schinese ending_true_9691bc8e:
+
+    # n "They pick it up together. Two hands on one pen. They write."
+    n "他们一起拿起了它。一支笔，两只手。他们写了起来。"
+
 # game/scenes/endings.rpy:133
 translate schinese ending_true_e367a51e:
 
@@ -262,6 +370,24 @@ translate schinese ending_true_46d09573:
 
     # wanderer "He came back. And he had to learn what to do next."
     wanderer "他回来了。然后，得学着弄明白接下来该怎么做。"
+
+# game/scenes/endings.rpy:179
+translate schinese ending_true_8e5f9c23:
+
+    # n "The page fills itself. The words rise from white into gold. When it is done, the Folio snaps shut with a sound like a door closing in a house that is, at last, warm."
+    n "书页自行写满。字迹由白转金，一一浮现。写完的那一刻，书册啪地合上，那声音，像一间终于暖和起来的屋子里，有人关上了门。"
+
+# game/scenes/endings.rpy:186
+translate schinese ending_true_eace5546:
+
+    # n "The Wanderer and the Echo sit on either side of you. They have, somehow, begun to share the body: the Echo steps out for an hour each evening, for tea, and steps back in for the night."
+    n "流浪者与回响坐在你的两旁。不知怎么，他们开始共用那具身体了：每天傍晚，回响出来待一个小时，喝杯茶，夜里再回去。"
+
+# game/scenes/endings.rpy:187
+translate schinese ending_true_c66a2108:
+
+    # n "The arrangement is not elegant. It is theirs."
+    n "这样的安排算不上优雅。但它是他们自己的。"
 
 # game/scenes/endings.rpy:144
 translate schinese ending_true_f1088bab:
@@ -377,6 +503,12 @@ translate schinese ending_gnosis_box_ababf560:
     # mc "I don’t know. Every time I try to describe it, I remember a different room."
     mc "我不知道。每次我想描述它，记起来的都是另一个房间。"
 
+# game/scenes/endings.rpy:237
+translate schinese ending_gnosis_box_1de62578:
+
+    # n "The Wanderer reaches for the case. The Echo catches his wrist. For once, neither makes a joke."
+    n "流浪者伸手去拿匣子。回响抓住了他的手腕。难得一次，两人都没有开玩笑。"
+
 # game/scenes/endings.rpy:187
 translate schinese ending_gnosis_box_92d6a9bb:
 
@@ -407,6 +539,12 @@ translate schinese ending_gnosis_box_241da3bf:
     # echo "The part where you convince yourself that knowing a thing and surviving it are the same achievement."
     echo "就是你说服自己：弄清一件事，和熬过一件事，是同一种成就。"
 
+# game/scenes/endings.rpy:245
+translate schinese ending_gnosis_box_c1b2b373:
+
+    # n "A thin violet line appears between the lid and the case. It does not brighten. It does not fade."
+    n "匣盖与匣身之间，现出一道细细的紫线。它没有变亮，也没有消失。"
+
 # game/scenes/endings.rpy:193
 translate schinese ending_gnosis_box_a9dbabae:
 
@@ -431,12 +569,29 @@ translate schinese ending_gnosis_box_15521111:
     # mc "Which version?"
     mc "哪个版本的实话？"
 
+# game/scenes/endings.rpy:250
+translate schinese ending_gnosis_box_f298b23f:
+
+    # n "Silence. The case gives a small, dry click from the inside. Nobody touches it."
+    n "一片寂静。匣子里面传来一声轻而干涩的咔哒。没有人碰它。"
+
 # game/scenes/endings.rpy:198
 translate schinese ending_gnosis_box_084678ba:
 
     # echo "Put it away, Quill. Not because it’s harmless. Because you don’t know what question you asked it."
     echo "收起来，羽笔。不是因为它无害。是因为你根本不知道，自己问了它什么。"
 
+# game/scenes/endings.rpy:252
+translate schinese ending_gnosis_box_b2234bce:
+
+    # n "You close the cabinet around the case. The violet line remains visible through the keyhole."
+    n "你把匣子锁进柜里。透过锁孔，那道紫线依然看得见。"
+
+# game/scenes/endings.rpy:276
+translate schinese ending_burned_pages_5e369b52:
+
+    # n "You turn toward the Margin Door. It is the way out. The way back to the archive. The way you promised you would come."
+    n "你转向页边之门。那是出口，是回档案馆的路，是你答应过会来的那条路。"
 
 # game/scenes/endings.rpy:222
 translate schinese ending_burned_pages_d0b5c770:
@@ -468,17 +623,47 @@ translate schinese ending_burned_pages_e1d123e5:
     # echo "You promised you’d be at the door. You are. Look at it. You’re standing in front of it and still looking for somewhere else to run."
     echo "你答应的是会在门口。你现在就在。看看它。你人都站在门前了，还在找别的地方逃。"
 
+# game/scenes/endings.rpy:284
+translate schinese ending_burned_pages_b8f1e31e:
+
+    # n "The Margin Door opens. Beyond it is the Archive Annex, warm lamplight and the familiar low table. The distance is only a few steps."
+    n "页边之门开了。门后是档案馆附楼，有温暖的灯光，还有那张熟悉的矮桌。只有几步之遥。"
+
 # game/scenes/endings.rpy:228
 translate schinese ending_burned_pages_854a073c:
 
     # wanderer "Then come back. We’ll do it together."
     wanderer "那就回来。我们一起来。"
 
+# game/scenes/endings.rpy:290
+translate schinese ending_burned_pages_8f1920a1:
+
+    # n "The Pen grows hot in your hand. A burning line travels from the nib across the page, toward the two figures."
+    n "笔在你手中发烫。一道燃烧的线从笔尖蔓延开去，越过书页，烧向那两个身影。"
+
+# game/scenes/endings.rpy:291
+translate schinese ending_burned_pages_1bc228fe:
+
+    # n "The door is open. The choice is not whether you can reach it. It is whether you will leave them to finish the page without you."
+    n "门开着。问题不在于你能不能走到。而在于，你会不会丢下他们，让他们独自写完这一页。"
+
 # game/scenes/endings.rpy:230
 translate schinese ending_burned_pages_11b1f5e8:
 
     # mc "I’m sorry."
     mc "对不起。"
+
+# game/scenes/endings.rpy:296
+translate schinese ending_burned_pages_bed84bd4:
+
+    # n "You step through the Margin Door. It shuts like a book. On the other side, the room is empty. The tea is cold. The Folio is open to a page with no words on it."
+    n "你穿过页边之门。它像一本书那样合上了。门的另一边，房间空空荡荡。茶凉了。书册摊开着，那一页上一个字也没有。"
+
+# game/scenes/endings.rpy:302
+translate schinese ending_burned_pages_d1de20de:
+
+    # n "The archive door at dawn. The Wanderer and the Echo stand where you left them. The last page burns between them, but neither lets go."
+    n "黎明，档案馆门前。流浪者与回响还站在你离开他们的地方。最后一页在他们之间燃烧，可谁都没有松手。"
 
 # game/scenes/endings.rpy:233
 translate schinese ending_burned_pages_454d4768:
@@ -504,11 +689,29 @@ translate schinese ending_burned_pages_7814aeae_1:
     # echo "I know."
     echo "我知道。"
 
+# game/scenes/endings.rpy:309
+translate schinese ending_burned_pages_b4ad9243:
+
+    # n "The Echo looks toward the empty street. His expression is not anger. It is worse: recognition."
+    n "回响望向空荡荡的街道。他脸上的神情不是愤怒，而是比愤怒更糟的：早知如此。"
+
 # game/scenes/endings.rpy:238
 translate schinese ending_burned_pages_912b8c6f:
 
     # echo "I believed her."
     echo "我信了她。"
+
+# game/scenes/endings.rpy:311
+translate schinese ending_burned_pages_6fb4d1e7:
+
+    # n "The page folds inward. The two names remain legible for one last second, side by side. Then the ink goes gray."
+    n "书页向内蜷折。那两个名字并排着，在最后一秒里依然清晰可辨。然后，墨迹化作了灰。"
+
+# game/scenes/endings.rpy:316
+translate schinese ending_burned_pages_6d273642:
+
+    # n "Later, you reach for the Pen to rewrite the page. The nib will not touch the paper. The Wanderer, appearing in the doorway, gently closes the Folio."
+    n "后来，你伸手去拿笔，想重写那一页。笔尖却怎么也落不到纸上。流浪者出现在门口，轻轻合上了书册。"
 
 # game/scenes/endings.rpy:241
 translate schinese ending_burned_pages_7559944d:
@@ -516,12 +719,23 @@ translate schinese ending_burned_pages_7559944d:
     # wanderer "Don’t. You don’t get to take it back just because you regret it."
     wanderer "别。不是你后悔了，就能收回的。"
 
+# game/scenes/endings.rpy:320
+translate schinese ending_burned_pages_43689760:
+
+    # n "He leaves the book with you. No one writes on the page again."
+    n "他把书留给了你。再也没有人在那一页上写过字。"
 
 # game/scenes/endings.rpy:266
 translate schinese ending_blank_page_bfd31ea2:
 
     # dottore "How interesting. You have learned to fear the Pen. Tell me, Archivist: if the corrector is wrong, who corrects the corrector?"
     dottore "真有意思。你学会畏惧这支笔了。告诉我，档案员：若是改错的人错了，又由谁来改他？"
+
+# game/scenes/endings.rpy:346
+translate schinese ending_blank_page_95096eb0:
+
+    # n "You look down. The nib is black. Your fingers are clean."
+    n "你低下头。笔尖是黑的。你的手指是干净的。"
 
 # game/scenes/endings.rpy:268
 translate schinese ending_blank_page_f5db71b9:
@@ -540,6 +754,12 @@ translate schinese ending_blank_page_fb282334:
 
     # dottore "And does it belong to you?"
     dottore "那么，答案归你所有吗？"
+
+# game/scenes/endings.rpy:354
+translate schinese ending_blank_page_48847782:
+
+    # n "The two figures stand on either side of you. Their outlines tremble, not like ink running, but like a drawing waiting for its artist to decide whether it should remain."
+    n "两个身影站在你的两旁。他们的轮廓在颤动，不像墨在晕开，倒像一幅画，正等着画师决定要不要把它留下。"
 
 # game/scenes/endings.rpy:272
 translate schinese ending_blank_page_7cbb11dd:
@@ -565,6 +785,12 @@ translate schinese ending_blank_page_0624f880:
     # wanderer "Sometimes they do. Sometimes you have to ask what someone needs first."
     wanderer "有时候能。有时候，你得先问问对方需要什么。"
 
+# game/scenes/endings.rpy:359
+translate schinese ending_blank_page_b34b430e:
+
+    # n "The Echo looks at the last line. There is room for his name. Room for the Wanderer’s. Room for both. The page waits, patient and terrible."
+    n "回响看着最后一行。那里写得下他的名字，写得下流浪者的名字，也写得下两个名字。书页等待着，耐心，而又可怕。"
+
 # game/scenes/endings.rpy:277
 translate schinese ending_blank_page_320cd7cd:
 
@@ -589,6 +815,35 @@ translate schinese ending_blank_page_bcabd07e:
     # wanderer "And if you write nothing, don’t call it mercy on our behalf. Let it be your choice—and let us be more than the thing you leave blank."
     wanderer "如果你什么都不写，也别说那是替我们着想的仁慈。让它是你自己的选择——也别让我们只是你留下的一片空白。"
 
+# game/scenes/endings.rpy:364
+translate schinese ending_blank_page_98103ee7:
+
+    # n "The Pen lowers. Its tip hovers above the paper. A drop of ink gathers, perfectly round."
+    n "笔落了下去。笔尖悬在纸面上方。一滴墨慢慢聚起，浑圆无瑕。"
+
+# game/scenes/endings.rpy:367
+translate schinese ending_blank_page_32e12ba8:
+
+    # n "It falls. For a moment, the dot is the only mark in the world."
+    n "它落下了。有那么一瞬，那个点是世上唯一的痕迹。"
+
+# game/scenes/endings.rpy:370
+translate schinese ending_blank_page_8423d5d1:
+
+    # n "The dot vanishes. Nothing is written."
+    n "那个点消失了。什么也没有写下。"
+
+# game/scenes/endings.rpy:371
+translate schinese ending_blank_page_8d3d68ed:
+
+    # n "The page remains. The figures are not visible; the page may simply be too white to show them. There is no sound of a door closing. There is no sound of a book closing."
+    n "书页还在。那两个身影看不见了；也许只是书页太白，照不出他们。没有关门的声音。没有合书的声音。"
+
+# game/scenes/endings.rpy:395
+translate schinese ending_neutral_5bf4972e:
+
+    # n "The Echo steps forward and takes the pen from your hand, gently. It’s the first time he has ever touched something of yours without being asked."
+    n "回响走上前，轻轻从你手中拿走了笔。这是他头一回，没等人开口，就碰了你的东西。"
 
 # game/scenes/endings.rpy:308
 translate schinese ending_neutral_d3e669c5:
@@ -632,12 +887,17 @@ translate schinese ending_neutral_4b73708e:
     # echo "It’s an honest one. You can improve it tomorrow."
     echo "可它诚实。你明天再把它改好。"
 
+# game/scenes/endings.rpy:409
+translate schinese ending_neutral_446e7331:
+
+    # n "Weeks later, their arguments still fill the annex. This time, neither mistakes an argument for a goodbye."
+    n "几周后，附楼里依旧满是他们的争吵声。只是这一次，谁都不会再把争吵错当成告别。"
+
 # game/scenes/endings.rpy:320
 translate schinese ending_neutral_05047b20:
 
     # wanderer "Tea?"
     wanderer "喝茶吗？"
-
 
 # game/scenes/endings.rpy:322
 translate schinese ending_neutral_555cf390:
@@ -669,11 +929,23 @@ translate schinese ending_neutral_000ff509:
     # n "They do not forgive each other today. They do not leave, either. The page stays open."
     n "今天，他们没有原谅彼此。可也没有谁离开。书页依然敞开着。"
 
+# game/scenes/endings.rpy:445
+translate schinese ending_archivist_46abdd3d:
+
+    # n "The Doctor takes the pen without a word. He doesn’t gloat. That is the worst thing about it."
+    n "博士一言不发地接过笔。他没有得意。这才是最糟的地方。"
+
 # game/scenes/endings.rpy:348
 translate schinese ending_archivist_a8d7ff8c:
 
     # dottore "Thank you. I’ll be fair. A very small fee. One page."
     dottore "多谢。我向来公道。只收一点点费用——一页就好。"
+
+# game/scenes/endings.rpy:450
+translate schinese ending_archivist_1c16ac53:
+
+    # n "He writes. The Echo’s name goes first, then the Wanderer’s. Then, last, yours."
+    n "他写了起来。最先消失的是回响的名字，接着是流浪者的。最后，是你的。"
 
 # game/scenes/endings.rpy:350
 translate schinese ending_archivist_5bfea997:
@@ -687,6 +959,18 @@ translate schinese ending_archivist_e3df521c:
     # echo "(almost kind) You’re not stupid. You were frightened. That’s different."
     echo "（近乎温柔）你不是蠢。你是害怕。这是两回事。"
 
+# game/scenes/endings.rpy:456
+translate schinese ending_archivist_663180a8:
+
+    # n "The street is empty. The lamp outside the archive is out."
+    n "街上空无一人。档案馆外的那盏灯，熄了。"
+
+# game/scenes/endings.rpy:479
+translate schinese ending_burn_it_down_6e4bd82d:
+
+    # n "You pull the Folio apart. The paper screams."
+    n "你把书册扯成两半。纸张发出尖叫。"
+
 # game/scenes/endings.rpy:376
 translate schinese ending_burn_it_down_bbb25c5d:
 
@@ -698,6 +982,12 @@ translate schinese ending_burn_it_down_944d88a1:
 
     # echo "(laughing, high and cracked) You broke it. You broke the only place we were both real."
     echo "（笑声尖利而破碎）你把它毁了。你毁了唯一一个我们俩都真实存在的地方。"
+
+# game/scenes/endings.rpy:482
+translate schinese ending_burn_it_down_801a89c4:
+
+    # n "The Echo steps back into the flame. The Wanderer reaches for him. The page between their hands goes gray, and then goes out."
+    n "回响退进火焰里。流浪者伸手去抓他。两人手中的那一页变成灰色，随后熄灭了。"
 
 # game/scenes/endings.rpy:401
 translate schinese ending_quiet_page_1ed5272b:
@@ -723,6 +1013,18 @@ translate schinese ending_quiet_page_9cbd11aa:
     # echo "Then don’t write. Just stay with us."
     echo "那就别写。留下来陪着我们就好。"
 
+# game/scenes/endings.rpy:512
+translate schinese ending_quiet_page_a63d68da:
+
+    # n "The Echo waits at the door. The street fills with light. You are not there."
+    n "回响守在门边。街道渐渐被光填满。你不在那里。"
+
+# game/scenes/endings.rpy:517
+translate schinese ending_quiet_page_3599aafe:
+
+    # n "The Wanderer is the one who finally comes to find you, hat in his hand and eyes red."
+    n "最后来找你的是流浪者。他把帽子拿在手里，眼睛通红。"
+
 # game/scenes/endings.rpy:408
 translate schinese ending_quiet_page_12d11161:
 
@@ -735,18 +1037,35 @@ translate schinese ending_quiet_page_8aaf925d:
     # wanderer "He wasn’t angry. That’s what I can’t forgive."
     wanderer "他没有生气。这才是我没法原谅的。"
 
+# game/scenes/endings.rpy:540
+translate schinese ending_epilogue_62e82052:
+
+    # n "The Folio, open on a shelf in a library you’ve never seen. A hand, which might be anyone’s, turns the page."
+    n "书册摊开在一个书架上，那是一座你从未见过的图书馆。一只不知属于谁的手，翻过了一页。"
+
+# game/scenes/endings.rpy:541
+translate schinese ending_epilogue_4afe5ec5:
+
+    # n "There is one more line below the last one, in a hand that isn’t the Wanderer’s or the Echo’s or yours."
+    n "最后一行的下面，还有一行。那笔迹不是流浪者的，不是回响的，也不是你的。"
+
 # game/scenes/endings.rpy:431
 translate schinese ending_epilogue_cfe7f243:
 
     # newline_char "And if you find this book, mend it gently. It’s been through a lot."
     newline_char "倘若你寻到这本书，修补时请轻一些。它已经吃了不少苦头。"
 
+# game/scenes/endings.rpy:543
+translate schinese ending_epilogue_72b359a6:
+
+    # n "The hand closes the cover."
+    n "那只手合上了封面。"
+
 # game/scenes/endings.rpy:433
 translate schinese ending_epilogue_87039d56:
 
     # n "TWICE-TOLD TALE"
     n "TWICE-TOLD TALE"
-
 
 # game/scenes/endings.rpy:200
 translate schinese ending_gnosis_box_52102821:
@@ -771,4 +1090,3 @@ translate schinese ending_neutral_f13e6783:
 
     # echo "You know I don’t like it bitter."
     echo "你知道我不喜欢苦的。"
-

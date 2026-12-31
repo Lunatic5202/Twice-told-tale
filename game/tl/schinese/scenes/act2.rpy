@@ -23,6 +23,12 @@ translate schinese act2_2_1_8c5f7d0b:
     # nahida "If the ink cracks, stop. It means someone is being hurt. I cannot always tell who."
     nahida "墨迹一旦开裂，就停下。那说明有人正在受伤。是谁，我也不总能分辨。"
 
+# game/scenes/act2.rpy:21
+translate schinese act2_2_1_194f955f:
+
+    # n "Ahead, a wooden veranda emerges from the mist. A hidden mansion, half swallowed by moss and ferns. A single lantern burns inside."
+    n "前方，一道木质回廊从雾中浮现。那是一座隐秘的宅邸，半掩在青苔与蕨草之间，屋里只亮着一盏灯。"
+
 # game/scenes/act2.rpy:19
 translate schinese act2_2_1_4cd73b04:
 
@@ -59,6 +65,12 @@ translate schinese act2_2_1_be6093e8:
     # echo "I had time."
     echo "反正我有的是时间。"
 
+# game/scenes/act2.rpy:32
+translate schinese act2_2_1_05a6dccc:
+
+    # n "The Wanderer stops at the last step of the veranda. He does not cross the threshold. His hand rests on the doorframe, white-knuckled."
+    n "流浪者在回廊的最后一级台阶上停住了。他没有跨过门槛。扶着门框的手，指节发白。"
+
 # game/scenes/act2.rpy:26
 translate schinese act2_2_1_fc9f6659:
 
@@ -89,11 +101,23 @@ translate schinese act2_2_1_09822279:
     # n "The Wanderer looks down, as if the step has personally betrayed him."
     n "流浪者低头看了一眼，仿佛这级台阶亲自背叛了他。"
 
+# game/scenes/act2.rpy:40
+translate schinese act2_2_1_d2143ae8:
+
+    # n "The Echo walks in. You follow."
+    n "回响走了进去。你跟在后面。"
+
 # game/scenes/act2.rpy:42
 translate schinese act2_2_2_7a6c7140:
 
     # echo "(very quiet) Hm. They made me smaller than I remember."
     echo "（声音极轻）呵。他们把我做得比我记得的还小。"
+
+# game/scenes/act2.rpy:52
+translate schinese act2_2_2_b48f523f:
+
+    # n "Footsteps. The screens slide open. Two women enter. One in purple and silver, her expression a grief held very still. The other in white and red, ears forward, a small curve to her mouth."
+    n "脚步声。纸门滑开，两名女子走了进来。一个身着紫与银，脸上的悲伤被按得纹丝不动；另一个身着白与红，狐耳前倾，唇边噙着一点笑意。"
 
 # game/scenes/act2.rpy:48
 translate schinese act2_2_2_15948a3e:
@@ -136,6 +160,12 @@ translate schinese act2_2_2_4ef084ad:
 
     # miko "No. But it will be his problem if you leave him here."
     miko "确实不是。可你若把他扔在这儿，那就成了他的麻烦。"
+
+# game/scenes/act2.rpy:69
+translate schinese act2_2_2_e878318c:
+
+    # n "Ei kneels. Her hand hovers over the puppet’s face and does not touch it."
+    n "影跪了下来。她的手悬在人偶的脸上方，没有落下。"
 
 # game/scenes/act2.rpy:61
 translate schinese act2_2_2_603e02cd:
@@ -185,6 +215,12 @@ translate schinese act2_2_2_260fc443:
     # ei "(a long breath) Then he will have rest."
     ei "（长长吐出一口气）那他便得以安歇。"
 
+# game/scenes/act2.rpy:80
+translate schinese act2_2_2_d7855142:
+
+    # n "She takes a small gold feather from her sleeve and presses it into the sleeper’s hand. His fingers curl around it without waking."
+    n "她从袖中取出一根小小的金羽毛，按进沉睡者的手心。他没有醒，手指却蜷起来，握住了它。"
+
 # game/scenes/act2.rpy:72
 translate schinese act2_2_2_777f4fee:
 
@@ -208,6 +244,12 @@ translate schinese act2_2_2_b41ea8b2:
 
     # ei "I hope he never has to wonder."
     ei "但愿他永远不必去想。"
+
+# game/scenes/act2.rpy:90
+translate schinese act2_2_2_4ced1ceb:
+
+    # n "The ink on the floor splits: a hairline crack running toward the Echo’s feet."
+    n "地上的墨迹裂开了，一道发丝般的细纹直奔回响脚下。"
 
 # game/scenes/act2.rpy:82
 translate schinese act2_2_2_43f9afba:
@@ -334,6 +376,12 @@ translate schinese act2_2_3_ccfc98a7:
 
     # wanderer "It made me angrier. Then it made me feel stupid for being angry. Neither was fair to him."
     wanderer "看完只是更火大。然后又觉得为这个发火的自己很蠢。哪一种对他都不公平。"
+
+# game/scenes/act2.rpy:145
+translate schinese act2_2_3_9ec64891:
+
+    # n "He finally steps inside, one pace, and then stops."
+    n "他终于往里走了一步，又停下了。"
 
 # game/scenes/act2.rpy:129
 translate schinese act2_2_3_e3b626d2:
@@ -623,12 +671,23 @@ translate schinese act2_2_4_228e2019:
     # n "The Folio lies open between you. Its next page smells faintly of iron and salt. Nobody reaches for it until the rain changes direction."
     n "书册摊开在你们之间。下一页隐约透出铁与盐的气味。直到雨换了方向，才有人伸手去碰它。"
 
+# game/scenes/act2.rpy:264
+translate schinese act2_2_4_8edd57b9:
+
+    # n "Two students whisper at a window."
+    n "两个学生在窗边窃窃私语。"
 
 # game/scenes/act2.rpy:229
 translate schinese act2_2_4_125652fa:
 
     # student "...a Fatui doctor. Asking about old Irminsul records. Nobody’s seen his face."
     student "……说是愚人众的一个博士。在打听世界树的旧记录。谁都没见过他的脸。"
+
+# game/scenes/act2.rpy:268
+translate schinese act2_2_4_2634af11:
+
+    # n "The Wanderer stops. His cup taps the sill once; he sets it down before it can slip."
+    n "流浪者停下脚步。茶杯在窗台上轻磕了一下，他赶在它脱手之前放下了。"
 
 # game/scenes/act2.rpy:231
 translate schinese act2_2_4_b940f708:
@@ -648,11 +707,23 @@ translate schinese act2_2_4_56b1592a:
     # wanderer "Then stop repeating it in the corridor."
     wanderer "那就别在走廊里传了。"
 
+# game/scenes/act2.rpy:274
+translate schinese act2_2_4_71f28ab5:
+
+    # n "He walks on before the student can answer. He has not looked at either of you."
+    n "不等学生回答，他就走开了。从头到尾，他没有看你们俩一眼。"
+
 # game/scenes/act2.rpy:243
 translate schinese act2_2_5_f17cf739:
 
     # nahida "(voice only) This is the second room."
     nahida "（只有声音）这是第二个房间。"
+
+# game/scenes/act2.rpy:288
+translate schinese act2_2_5_3e75c4d5:
+
+    # n "Behind you, the Wanderer takes one step across the doorway. Then a second. Then stops."
+    n "在你们身后，流浪者跨过门口，迈出一步。又一步。然后停住了。"
 
 # game/scenes/act2.rpy:245
 translate schinese act2_2_5_08f010f3:
@@ -678,11 +749,23 @@ translate schinese act2_2_5_91370bbb:
     # echo "I’m saying it so you don’t have to pretend you’re fine."
     echo "我说出来，是省得你还要装作没事。"
 
+# game/scenes/act2.rpy:299
+translate schinese act2_2_6_f238ee47:
+
+    # n "A man with a tied-back topknot and a worn yoriki’s coat leads a barefoot puppet into the yard. A red feather is stitched into his collar."
+    n "一个束着发髻、穿着旧与力外褂的男人，领着一个赤脚的人偶走进工场。他的领口缝着一根红色羽毛。"
+
 # game/scenes/act2.rpy:256
 translate schinese act2_2_6_45c20a78:
 
     # katsuragi "Found him wandering by the shore. No name, no people. Poor thing doesn’t even know where he’s from."
     katsuragi "在海边捡到的，一个人瞎晃悠。没名字，没亲人。可怜见的，连自己打哪儿来都不知道。"
+
+# game/scenes/act2.rpy:301
+translate schinese act2_2_6_4118de79:
+
+    # n "His smile stays in place until the workers turn away."
+    n "直到工人们转过身去，他脸上的笑才收了起来。"
 
 # game/scenes/act2.rpy:258
 translate schinese act2_2_6_74aa06b6:
@@ -714,6 +797,12 @@ translate schinese act2_2_6_f53b7aa8:
     # katsuragi "No. It isn’t."
     katsuragi "是啊。不算。"
 
+# game/scenes/act2.rpy:307
+translate schinese act2_2_6_dd5268c3:
+
+    # n "The puppet nods. He does not understand. He holds the feather close to his chest."
+    n "人偶点点头。他并不明白，只是把羽毛紧紧贴在胸口。"
+
 # game/scenes/act2.rpy:270
 translate schinese act2_2_6_8d8a4a2d:
 
@@ -725,6 +814,12 @@ translate schinese act2_2_6_507b2685:
 
     # worker2 "Look at the hat. Look at the feet."
     worker2 "瞧那顶帽子。再瞧那双光脚。"
+
+# game/scenes/act2.rpy:316
+translate schinese act2_2_6_3941bc02:
+
+    # n "A broad-shouldered smith with a scarred forearm shoves a hammer into the puppet’s hands."
+    n "一个肩膀宽阔、前臂带疤的铁匠，把一柄锤子塞进了人偶手里。"
 
 # game/scenes/act2.rpy:273
 translate schinese act2_2_6_a5d5fb60:
@@ -774,6 +869,12 @@ translate schinese act2_2_7_081416de:
     # niwa "(shouting over the music) Kabukimono! Show them how a wanderer dances!"
     niwa "（扯着嗓子压过乐声）倾奇者！跳一段，让他们瞧瞧流浪的人是怎么跳舞的！"
 
+# game/scenes/act2.rpy:341
+translate schinese act2_2_7_16311d9a:
+
+    # n "Beside you, the Echo’s foot is tapping the beat. He has not noticed."
+    n "在你身旁，回响的脚正跟着拍子轻点。他自己还没发觉。"
+
 # game/scenes/act2.rpy:308
 translate schinese act2_2_7_eaf408a4:
 
@@ -791,6 +892,12 @@ translate schinese act2_2_7_22973294:
 
     # echo "I was. (He laughs, then doesn’t.) That’s the problem with it."
     echo "是啊。（他笑了一下，又笑不出来了。）问题就出在这儿。"
+
+# game/scenes/act2.rpy:370
+translate schinese act2_2_7_992bac47:
+
+    # n "He notices. He looks at your foot. He looks away. His own does not stop."
+    n "他发觉了。他看了看你的脚，又移开了目光。他自己的脚却没停。"
 
 # game/scenes/act2.rpy:322
 translate schinese act2_2_8_581aaeb6:
@@ -810,6 +917,12 @@ translate schinese act2_2_8_41a8bbb4:
     # escher "Skepticism is healthy. Try it first. I’ll stay as long as you like."
     escher "怀疑精神很健康。先试试看。您想让我待多久，我就待多久。"
 
+# game/scenes/act2.rpy:384
+translate schinese act2_2_8_0d3c8cd0:
+
+    # n "The Wanderer, two paces inside the door, goes gray."
+    n "流浪者进门才两步，脸色一下子灰了。"
+
 # game/scenes/act2.rpy:326
 translate schinese act2_2_8_38f2eaba:
 
@@ -828,11 +941,23 @@ translate schinese act2_2_8_670b8833:
     # wanderer "Look at his hands. Watch how he takes notes."
     wanderer "看他的手。看他记笔记的样子。"
 
+# game/scenes/act2.rpy:388
+translate schinese act2_2_8_67429f5c:
+
+    # n "Escher smiles at a worker. The smile is the exact shape of a man examining a specimen."
+    n "埃舍尔朝一名工人微笑。那笑容，和一个人端详标本时的神情分毫不差。"
+
 # game/scenes/act2.rpy:340
 translate schinese act2_2_9_9a7c77ba:
 
     # n "The crystal marrow is the remains of a serpent. It was never going to burn clean."
     n "晶化骨髓是大蛇的遗骸。它从一开始就不可能烧得干净。"
+
+# game/scenes/act2.rpy:400
+translate schinese act2_2_9_dcf91130:
+
+    # n "The puppet runs along the cots, bare feet gone black with soot. He is carrying a bundle of wet cloth."
+    n "人偶在一排排病榻间奔跑，赤着的双脚被煤灰染得漆黑，怀里抱着一捆湿布。"
 
 # game/scenes/act2.rpy:342
 translate schinese act2_2_9_1a99397d:
@@ -869,6 +994,12 @@ translate schinese act2_2_9_0c9504bd:
 
     # miko "I never lie about help. I only lie about how long it takes."
     miko "帮不帮忙，我从不说谎。我只在“要多久”这件事上说谎。"
+
+# game/scenes/act2.rpy:418
+translate schinese act2_2_9_2a7b3c4f:
+
+    # n "The Echo, watching, makes a tiny sound that is nearly a laugh."
+    n "一旁看着的回响发出极轻的一声，差一点就是笑了。"
 
 # game/scenes/act2.rpy:356
 translate schinese act2_2_9_eb7e1693:
@@ -918,17 +1049,35 @@ translate schinese act2_2_10_f41fa653:
     # escher "People say a great many things when they want to comfort someone."
     escher "人想安慰别人的时候，什么话都说得出口。"
 
+# game/scenes/act2.rpy:437
+translate schinese act2_2_10_20c2fb5c:
+
+    # n "A wooden box is pressed into the puppet’s hands."
+    n "一只木匣被塞进了人偶手里。"
+
 # game/scenes/act2.rpy:373
 translate schinese act2_2_10_8cc63f52:
 
     # escher "The furnace needs purging. Take this to the heart of it. You’re the only one who can survive it."
     escher "炉心需要净化。把这个送到炉心深处去。只有你能活着出来。"
 
+# game/scenes/act2.rpy:444
+translate schinese act2_2_10_4cb5123c:
+
+    # n "He comes out. He is alive. The box is open. Inside lies a small, withered, human heart."
+    n "他出来了。他还活着。匣子开着，里面是一颗小小的、干瘪的人心。"
+
 # game/scenes/act2.rpy:380
 translate schinese act2_2_10_90e72933:
 
     # escher "(softly) From a man Niwa killed. For you. He knew what you wanted."
     escher "（轻声）丹羽杀了一个人，从他身上取的。给你的。他知道你想要什么。"
+
+# game/scenes/act2.rpy:446
+translate schinese act2_2_10_bbd81504:
+
+    # n "The puppet drops the box. He throws the heart as far as he can. Then he runs."
+    n "人偶丢下匣子，用尽全力把那颗心远远扔了出去。然后，他逃走了。"
 
 # game/scenes/act2.rpy:382
 translate schinese act2_2_10_f1345bdd:
@@ -942,11 +1091,23 @@ translate schinese act2_2_10_9781e710:
     # echo "I have thought about it for five hundred years. He left. He left me a heart in a box and he left."
     echo "这件事，我想了五百年。他走了。他把一颗心装在匣子里留给我，然后就走了。"
 
+# game/scenes/act2.rpy:458
+translate schinese act2_2_11_81b1d38b:
+
+    # n "The red fades. The ink on the page turns white, then silver. The warping stops. Everything is suddenly, painfully clear."
+    n "红色褪去。书页上的墨迹变白，又变成银色。扭曲停止了。一切忽然清晰起来，清晰得令人作痛。"
+
 # game/scenes/act2.rpy:393
 translate schinese act2_2_11_2ad763c9:
 
     # niwa "(to himself) If I go into the heart of it, I can hold it steady. Long enough. Just long enough."
     niwa "（自言自语）只要我进到炉心里，就能把它稳住。撑得够久就行。只要够久。"
+
+# game/scenes/act2.rpy:462
+translate schinese act2_2_11_0a9d9fca:
+
+    # n "He sets his hand against the device. A second shadow falls across the floor. Escher, in the doorway, glasses catching the light."
+    n "他把手按在装置上。第二道影子落在地上。埃舍尔站在门口，镜片上闪着光。"
 
 # game/scenes/act2.rpy:395
 translate schinese act2_2_11_ce1d156e:
@@ -954,11 +1115,29 @@ translate schinese act2_2_11_ce1d156e:
     # escher "That is a very generous plan, Niwa. Unfortunately I need your heart more than your courage."
     escher "真是慷慨的计划啊，丹羽。可惜，比起您的勇气，我更需要您的心脏。"
 
+# game/scenes/act2.rpy:464
+translate schinese act2_2_11_9edba637:
+
+    # n "The light goes out of the room."
+    n "屋里的光熄灭了。"
+
+# game/scenes/act2.rpy:468
+translate schinese act2_2_11_3742047e:
+
+    # n "Later. Niwa’s workbench, the hammer still on it. A scrap of paper under the hammer."
+    n "后来。丹羽的工作台，锤子还在上面。锤子底下压着一张纸片。"
+
 # game/scenes/act2.rpy:403
 translate schinese act2_2_11_4f17cd7b:
 
     # echo "..."
     echo "……"
+
+# game/scenes/act2.rpy:473
+translate schinese act2_2_11_3e4e67d1:
+
+    # n "The Echo doesn’t move. He doesn’t speak. The ink at his feet begins to crack."
+    n "回响没有动，也没有说话。他脚下的墨迹开始开裂。"
 
 # game/scenes/act2.rpy:405
 translate schinese act2_2_11_19e16aa0:
@@ -978,11 +1157,23 @@ translate schinese act2_2_11_831d25e3:
     # echo "I spent five centuries hating a man who was going to give his life and I... I hated him. I hated his family. I broke his bloodline’s school with my own hands."
     echo "那个人本打算舍出自己的命，而我恨了他整整五百年，我……我恨他。恨他的家人。我亲手毁了他一脉相传的流派。"
 
+# game/scenes/act2.rpy:482
+translate schinese act2_2_11_830d1be6:
+
+    # n "He turns on the Folio. His hand shoots toward the open page, not to touch it. To tear it out."
+    n "他猛地转向书册，伸手抓向摊开的那一页。不是要碰它，而是要把它撕下来。"
+
 # game/scenes/act2.rpy:409
 translate schinese act2_2_11_3648c784:
 
     # echo "Take it back. Strike it. Strike the whole name. If it’s me, if it’s all me, then take me out of it—"
     echo "收回去。划掉。把整个名字都划掉。如果是我，如果全都是我，那就把我从里面抹掉——"
+
+# game/scenes/act2.rpy:484
+translate schinese act2_2_11_7d094973:
+
+    # n "The ink around him splits with a sound like a bell cracking."
+    n "他周围的墨迹骤然裂开，声如钟碎。"
 
 # game/scenes/act2.rpy:428
 translate schinese act2_2_11_3708647f:
@@ -1020,6 +1211,12 @@ translate schinese act2_2_11_e7e4feb7:
     # echo "You held me still."
     echo "你……把我定住了。"
 
+# game/scenes/act2.rpy:516
+translate schinese act2_2_11_101a4851:
+
+    # n "You step back. The Wanderer crosses the threshold completely, for the first time."
+    n "你退后一步。流浪者第一次完完全全地跨过了门槛。"
+
 # game/scenes/act2.rpy:439
 translate schinese act2_2_11_8b4946e3:
 
@@ -1049,6 +1246,12 @@ translate schinese act2_2_11_ad15cac8:
 
     # wanderer "I don’t know. I’m still looking for that. But I can tell you the answer isn’t going away."
     wanderer "不知道。我还在找。但我可以告诉你：答案不是消失。"
+
+# game/scenes/act2.rpy:528
+translate schinese act2_2_11_da307600:
+
+    # n "The Echo’s knees go. The Wanderer goes down with him, one hand still around his arm. The ink beneath them steadies."
+    n "回响双膝一软。流浪者随他一起跪倒，一只手仍抓着他的胳膊。他们身下的墨迹渐渐平息。"
 
 # game/scenes/act2.rpy:454
 translate schinese act2_2_12_a094f93e:
@@ -1104,12 +1307,17 @@ translate schinese act2_2_12_0ccf539a:
     # mc "Into a furnace, apparently."
     mc "看样子，火炉我都跟你进过了。"
 
-
 # game/scenes/act2.rpy:489
 translate schinese act2_2_13_c4a55033:
 
     # nahida "(voice only) The third room is the smallest. I’m sorry for that."
     nahida "（只有声音）第三个房间最小。这一点，我很抱歉。"
+
+# game/scenes/act2.rpy:582
+translate schinese act2_2_13_ea90bc32:
+
+    # n "This time the Wanderer does not stop at the door. He walks through and falls into step beside the Echo, not touching him, close enough to."
+    n "这一次，流浪者没有在门口停下。他径直走了进来，与回响并肩而行，没有碰到他，却近得随时可以碰到。"
 
 # game/scenes/act2.rpy:491
 translate schinese act2_2_13_2884e696:
@@ -1135,6 +1343,12 @@ translate schinese act2_2_13_2b6096a0:
     # wanderer "...Perhaps."
     wanderer "……也许吧。"
 
+# game/scenes/act2.rpy:596
+translate schinese act2_2_14_2bc9fe82:
+
+    # n "A boy of about eight sits propped against pillows, wrapped in a blanket twice his size. A barefoot puppet is trying, and failing, to cook rice."
+    n "一个八岁上下的男孩靠着枕头，裹在比他大出一倍的毯子里。一个赤脚的人偶正在努力煮饭，却怎么也煮不好。"
+
 # game/scenes/act2.rpy:503
 translate schinese act2_2_14_284f1721:
 
@@ -1159,6 +1373,12 @@ translate schinese act2_2_14_204e78d4:
     # puppet "I thought it would help."
     puppet "我以为多加点会好一些。"
 
+# game/scenes/act2.rpy:601
+translate schinese act2_2_14_6d7da2c7:
+
+    # n "The boy laughs, and the laugh turns into a cough. The puppet is at his side before it ends."
+    n "男孩笑了，笑声变成了咳嗽。咳声还没停，人偶已经守在他身边。"
+
 # game/scenes/act2.rpy:508
 translate schinese act2_2_14_cfa4a838:
 
@@ -1182,6 +1402,12 @@ translate schinese act2_2_14_0d3b20c9:
 
     # echo "I never corrected him."
     echo "我从没纠正过他。"
+
+# game/scenes/act2.rpy:612
+translate schinese act2_2_14_a37ae16b:
+
+    # n "Inside, the boy has stopped coughing. He pulls a crumpled paper from under his pillow and holds it up."
+    n "屋里，男孩不咳了。他从枕头底下抽出一张皱巴巴的纸，举了起来。"
 
 # game/scenes/act2.rpy:513
 translate schinese act2_2_14_3d9c98a5:
@@ -1219,11 +1445,23 @@ translate schinese act2_2_14_982f6c6c:
     # boy "You’re doing it right now, Kabu."
     boy "你现在就在当啊，阿倾。"
 
+# game/scenes/act2.rpy:622
+translate schinese act2_2_14_eedbc854:
+
+    # n "He holds out a small hand, little finger crooked."
+    n "他伸出一只小手，弯着小指。"
+
 # game/scenes/act2.rpy:523
 translate schinese act2_2_14_dd0ddd45:
 
     # boy "Promise. We’ll live together. Always."
     boy "拉钩。我们要一直住在一起。永远。"
+
+# game/scenes/act2.rpy:624
+translate schinese act2_2_14_40fdaa85:
+
+    # n "The puppet stares at the finger. After a long moment, he hooks his own around it."
+    n "人偶盯着那根小指。过了许久，他伸出自己的小指，勾了上去。"
 
 # game/scenes/act2.rpy:528
 translate schinese act2_2_14_39797d30:
@@ -1242,6 +1480,18 @@ translate schinese act2_2_15_3718289d:
 
     # echo "I came back on the sixth night."
     echo "第六天夜里，我回来了。"
+
+# game/scenes/act2.rpy:641
+translate schinese act2_2_15_231610a5:
+
+    # n "The puppet stands in the doorway, holding the satchel. He doesn’t come in."
+    n "人偶站在门口，手里攥着药草袋。他没有进来。"
+
+# game/scenes/act2.rpy:645
+translate schinese act2_2_15_1d132b91:
+
+    # n "The ink around the puppet cracks. Then the ink around the Echo cracks. They are the same crack."
+    n "人偶周围的墨迹裂开了。接着，回响周围的墨迹也裂开了。那是同一道裂痕。"
 
 # game/scenes/act2.rpy:546
 translate schinese act2_2_15_0e14e763:
@@ -1266,6 +1516,12 @@ translate schinese act2_2_15_ce209c11:
 
     # echo "There was nobody to blame. I looked anyway. I kept looking long after I knew there was no one."
     echo "没有谁可以怪。我还是去找了。明知道找不到，我还是一直找，找了很久很久。"
+
+# game/scenes/act2.rpy:668
+translate schinese act2_2_15_771dcb1b:
+
+    # n "You stay. The crack stops at your feet. It does not close, but it stops."
+    n "你留了下来。裂痕在你脚边停住了。它没有合拢，但它停住了。"
 
 # game/scenes/act2.rpy:567
 translate schinese act2_2_15_d11d7275:
@@ -1375,6 +1631,12 @@ translate schinese act2_2_16_051e24cb:
     # echo "(a pause) ...Plain. Fine. Plain I can believe."
     echo "（停顿）……平实。好。平实的话，我信得过。"
 
+# game/scenes/act2.rpy:723
+translate schinese act2_2_16_4446732c:
+
+    # n "He looks at the finger the way one looks at a snake, or a gift. He doesn’t take it."
+    n "他看着那根小指，像在看一条蛇，又像在看一份礼物。他没有勾上去。"
+
 # game/scenes/act2.rpy:611
 translate schinese act2_2_16_5249998d:
 
@@ -1398,6 +1660,12 @@ translate schinese act2_2_16_e0f1b977:
 
     # wanderer "...Both of us. Fine."
     wanderer "……我们俩。行。"
+
+# game/scenes/act2.rpy:743
+translate schinese act2_2_17_32115813:
+
+    # n "The Echo takes the cup. No sugar. He drinks it all the way down."
+    n "回响接过茶杯。没加糖。他一口气喝到了底。"
 
 # game/scenes/act2.rpy:626
 translate schinese act2_2_17_d138a76b:
@@ -1423,6 +1691,24 @@ translate schinese act2_2_17_9982d95b:
     # echo "It’s... acceptable."
     echo "尚……可入口。"
 
+# game/scenes/act2.rpy:752
+translate schinese act2_2_17_bb750da6:
+
+    # n "The Wanderer almost smiles. He catches himself. He doesn’t catch himself soon enough."
+    n "流浪者差点笑出来。他赶紧忍住，可惜慢了一拍。"
+
+# game/scenes/act2.rpy:753
+translate schinese act2_2_17_e711c8c5:
+
+    # n "The Folio lies on the table between the cups. You turn it to the contents page. Three headings in clear ink: The Pavilion. Tatarasuna. The Boy."
+    n "书册躺在茶杯之间。你把它翻到目录页。三个标题，墨色清晰：借景之馆。踏鞴砂。少年。"
+
+# game/scenes/act2.rpy:754
+translate schinese act2_2_17_34408417:
+
+    # n "And below them, a fourth line. The ink is pale, almost invisible. There is no title. Just a page number: 30."
+    n "它们下面，还有第四行。墨色极淡，几乎看不见。没有标题，只有一个页码：30。"
+
 # game/scenes/act2.rpy:633
 translate schinese act2_2_17_5fb029a9:
 
@@ -1435,12 +1721,17 @@ translate schinese act2_2_17_4e9e31a3:
     # nahida "I’m afraid that one is not mine to write."
     nahida "恐怕那一页，不该由我来写。"
 
+# game/scenes/act2.rpy:761
+translate schinese act2_2_17_6ee52e4b:
+
+    # n "She looks at you."
+    n "她看向你。"
+
 # game/scenes/act2.rpy:636
 translate schinese act2_2_17_79cbcb00:
 
     # nahida "And the Doctor is in Sumeru City. He asked for the archive by name."
     nahida "还有，博士已经到了须弥城。他点名要找档案馆。"
-
 
 translate schinese strings:
 

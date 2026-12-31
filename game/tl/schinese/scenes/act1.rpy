@@ -35,6 +35,12 @@ translate schinese act1_1_1_2002d441:
     # wanderer "Hmph. I’m leaving."
     wanderer "哼。我走了。"
 
+# game/scenes/act1.rpy:27
+translate schinese act1_1_1_1658da30:
+
+    # n "He turns on his heel. The air in the doorway ripples green. Something small steps through it, as if the door had been waiting for her."
+    n "他转身就走。门口的空气漾起一圈绿意，一个小小的身影从中踏了出来，仿佛那扇门一直在等她。"
+
 # game/scenes/act1.rpy:30
 translate schinese act1_1_1_d0ebef88:
 
@@ -70,6 +76,12 @@ translate schinese act1_1_1_66b84578:
 
     # nahida "I don’t know how it happened. I know the book has been changed, and I know you’re both here."
     nahida "我不知道这是怎么发生的。我只知道书被改动了，而你们两个都在这里。"
+
+# game/scenes/act1.rpy:50
+translate schinese act1_1_1_76e4b7f1:
+
+    # n "She looks at you. Both men look at you."
+    n "她看着你。那两个男人也看着你。"
 
 # game/scenes/act1.rpy:53
 translate schinese act1_1_1_053645ac:
@@ -173,6 +185,12 @@ translate schinese act1_1_1_a3d4a782:
     # echo "Drafts are where the truth is."
     echo "真话都写在草稿里。"
 
+# game/scenes/act1.rpy:78
+translate schinese act1_1_1_4a3ea4c0:
+
+    # n "They stare at each other the way two people stare into a mirror that talks back."
+    n "他们彼此瞪着，像是各自对着一面会顶嘴的镜子。"
+
 # game/scenes/act1.rpy:82
 translate schinese act1_1_1_5fea5b8a:
 
@@ -196,6 +214,12 @@ translate schinese act1_1_1_96acad5e:
 
     # nahida "I considered it. If I burn the book, he burns with it."
     nahida "我考虑过。可要是烧了书，他也会跟着烧掉。"
+
+# game/scenes/act1.rpy:87
+translate schinese act1_1_1_a325448a:
+
+    # n "The Wanderer’s jaw tightens. He says nothing."
+    n "流浪者咬紧了牙关，一言不发。"
 
 # game/scenes/act1.rpy:91
 translate schinese act1_1_1_9ac2f331:
@@ -232,6 +256,12 @@ translate schinese act1_1_1_a9fc006f:
 
     # nahida "And no one outside this room learns that there are two. Not yet. The Doctor reads Irminsul the way you read menus."
     nahida "还有，这间屋子以外，谁都不能知道有两个他。暂时不能。博士读世界树，就像你们读菜单一样。"
+
+# game/scenes/act1.rpy:97
+translate schinese act1_1_1_11c42778:
+
+    # n "The Wanderer’s hat tilts. Only slightly."
+    n "流浪者的帽檐偏了偏。只偏了一点点。"
 
 # game/scenes/act1.rpy:107
 translate schinese choice_1_1_bd3aa390:
@@ -293,6 +323,12 @@ translate schinese act1_1_2_53f28f13:
     # wanderer "So do some students, if you ask the wrong professor."
     wanderer "在某些教授眼里，学生个个都是鸭子——死鸭子嘴硬。"
 
+# game/scenes/act1.rpy:137
+translate schinese act1_1_2_a6b4eb90:
+
+    # n "Two familiar silhouettes cross the courtyard. Tighnari first, ears up. Cyno behind him with a card deck."
+    n "两个熟悉的身影穿过庭院。提纳里走在前面，耳朵竖着；赛诺跟在后头，手里拿着一副牌。"
+
 # game/scenes/act1.rpy:144
 translate schinese act1_1_2_65c3fdb8:
 
@@ -329,6 +365,17 @@ translate schinese act1_1_2_c44dac88:
     # cyno "It needed a little more time."
     cyno "这个梗，火候还差一点。"
 
+# game/scenes/act1.rpy:153
+translate schinese act1_1_2_a9401866:
+
+    # n "Tighnari’s eyes pass over the Echo. Nothing. No flicker. He does not know him at all."
+    n "提纳里的目光从回响身上扫过。什么也没有，连一丝波动都没有。他根本不认识他。"
+
+# game/scenes/act1.rpy:154
+translate schinese act1_1_2_68edf57a:
+
+    # n "The Echo’s smile slips for half a second."
+    n "回响的笑容垮了半秒。"
 
 # game/scenes/act1.rpy:164
 translate schinese act1_1_2_e2c9d18c:
@@ -414,6 +461,12 @@ translate schinese act1_1_3_4fbacefe:
     # n "The Wanderer has no use for dinner. He says this whenever someone offers him food, which is often enough that people have stopped asking. Still, he keeps looking at the empty place across from him."
     n "流浪者用不着吃晚饭。每当有人递吃的给他，他都这么说，次数多到大家已经不再问了。可他的目光，总是落回对面那个空座位上。"
 
+# game/scenes/act1.rpy:217
+translate schinese act1_1_3_3fa4afc5:
+
+    # n "You set two places. Then, after a moment, a third."
+    n "你摆好两副碗筷。过了一会儿，又添了第三副。"
+
 # game/scenes/act1.rpy:223
 translate schinese act1_1_3_bef71277:
 
@@ -431,6 +484,12 @@ translate schinese act1_1_3_f3703018:
 
     # mc "I know. Sit anyway."
     mc "我知道。坐下就是了。"
+
+# game/scenes/act1.rpy:225
+translate schinese act1_1_3_2e9f40f1:
+
+    # n "He sits. The Echo, after a long, theatrical sigh, sits across from him."
+    n "他坐下了。回响拖着长腔、夸张地叹了口气，也在他对面坐下。"
 
 # game/scenes/act1.rpy:233
 translate schinese act1_1_3_458c521e:
@@ -486,6 +545,12 @@ translate schinese act1_1_3_320fd817:
     # echo "Spoken like someone who has made peace with swallowing things."
     echo "说得真像个咽惯了苦水的人。"
 
+# game/scenes/act1.rpy:244
+translate schinese act1_1_3_dfc6f7e5:
+
+    # n "Silence. The Wanderer looks into his cup."
+    n "一阵沉默。流浪者望着自己的杯子。"
+
 # game/scenes/act1.rpy:255
 translate schinese choice_1_3_8a4aaa0f:
 
@@ -534,6 +599,12 @@ translate schinese choice_1_3_cdc83a28:
     # wanderer "(almost a smile) That’s how it starts."
     wanderer "（几乎笑了）一开始都是这样。"
 
+# game/scenes/act1.rpy:281
+translate schinese act1_1_4_cae5fe31:
+
+    # n "The Echo sits against a bookcase, one hand pressed over his ear. The Wanderer stands over him with a small velvet roll of tools."
+    n "回响靠着书架坐在地上，一只手捂着耳朵。流浪者站在他跟前，手里拿着一小卷丝绒工具包。"
+
 # game/scenes/act1.rpy:287
 translate schinese act1_1_4_21679492:
 
@@ -563,6 +634,12 @@ translate schinese act1_1_4_ba111d3c:
 
     # wanderer "You need a very small screwdriver and someone patient. I’m neither. So."
     wanderer "你需要一把很小的螺丝刀，再加一个有耐心的人。这两样我都不是。所以——"
+
+# game/scenes/act1.rpy:292
+translate schinese act1_1_4_874151a7:
+
+    # n "He looks at you. You are already holding the Pen."
+    n "他看向你。笔已经在你手里了。"
 
 # game/scenes/act1.rpy:304
 translate schinese choice_1_4_46ca3016:
@@ -617,6 +694,12 @@ translate schinese act1_1_5_2833fdde:
 
     # echo "You can."
     echo "你读得了。"
+
+# game/scenes/act1.rpy:338
+translate schinese act1_1_5_a6f82442:
+
+    # n "The Wanderer shuts the Folio with a flat hand."
+    n "流浪者一掌合上了书册。"
 
 # game/scenes/act1.rpy:342
 translate schinese act1_1_5_dc88cade:
@@ -713,7 +796,6 @@ translate schinese act1_1_5b_38f30585:
 
     # n "You find the Wanderer in the narrow aisle between the shelves. He has taken the Folio from the table but has not opened it. The Echo stands at the far end of the aisle, pretending to inspect a book whose title is upside down."
     n "你在书架间那条窄窄的过道里找到了流浪者。他从桌上拿走了书册，却没有翻开。回响站在过道另一头，假装在端详一本书——书名是倒着的。"
-
 
 # game/scenes/act1.rpy:390
 translate schinese act1_1_5b_80e11331:
@@ -967,6 +1049,12 @@ translate schinese act1_1_6_16304571:
     # wanderer "I was the only thing missing."
     wanderer "唯一不见了的，只有我。"
 
+# game/scenes/act1.rpy:475
+translate schinese act1_1_6_d0fbbe8a:
+
+    # n "He turns his cup in his hands."
+    n "他在两手间转着茶杯。"
+
 # game/scenes/act1.rpy:479
 translate schinese act1_1_6_dce09604:
 
@@ -1002,6 +1090,18 @@ translate schinese choice_1_6_1c08894b:
 
     # wanderer "(long silence) I think I’d like not to have to answer that tonight."
     wanderer "（沉默良久）我想……今晚能不回答这个，就好了。"
+
+# game/scenes/act1.rpy:499
+translate schinese choice_1_6_f17852bb:
+
+    # n "A foot on the roof stairs below. A pause. Then the stairs again, quickly."
+    n "楼下的屋顶楼梯上传来一声脚步。停了停。接着又是脚步声，急匆匆的。"
+
+# game/scenes/act1.rpy:501
+translate schinese choice_1_6_b66f694e:
+
+    # n "He leans over the stairwell. The Echo’s hat is just visible, disappearing down the dark."
+    n "他探身往楼梯间里看。回响的帽子只剩一点影子，正没入下方的黑暗。"
 
 # game/scenes/act1.rpy:506
 translate schinese choice_1_6_3088f924:
@@ -1045,6 +1145,12 @@ translate schinese act1_1_7_680b3ab8:
     # nahida "Three doors, three rooms. Three betrayals. You’ve been carrying them for a long time. I’d rather you didn’t carry them alone anymore."
     nahida "三扇门，三个房间，三次背叛。你背着它们已经很久了。我希望今后你不必再独自背着。"
 
+# game/scenes/act1.rpy:531
+translate schinese act1_1_7_84c1b09c:
+
+    # n "At the back of the annex, the shelves shift. A small door opens in the margin of the world."
+    n "附楼深处，书架挪动了。世界的页边上，开了一扇小小的门。"
+
 # game/scenes/act1.rpy:547
 translate schinese act1_1_7_8cf73137:
 
@@ -1062,6 +1168,48 @@ translate schinese act1_1_7_240d908f:
 
     # echo "Then I will regret it with my eyes open."
     echo "那我就睁着眼睛后悔。"
+
+# game/scenes/act1.rpy:554
+translate schinese choice_1_7_b427aeb5:
+
+    # echo "How touching. Try not to hold my hand."
+    echo "真感人。可别来牵我的手。"
+
+# game/scenes/act1.rpy:555
+translate schinese choice_1_7_71e34e26:
+
+    # wanderer "I wasn’t going to."
+    wanderer "没打算牵。"
+
+# game/scenes/act1.rpy:560
+translate schinese choice_1_7_c2c87f2a:
+
+    # n "A page burns anyway."
+    n "可还是烧掉了一页。"
+
+# game/scenes/act1.rpy:561
+translate schinese choice_1_7_09fde4ea:
+
+    # echo "So much for one more night."
+    echo "这一晚等得可真值。"
+
+# game/scenes/act1.rpy:562
+translate schinese choice_1_7_09c6a9fe:
+
+    # wanderer "(quietly) It was worth asking."
+    wanderer "（轻声）问一句总不亏。"
+
+# game/scenes/act1.rpy:566
+translate schinese choice_1_7_f5173122:
+
+    # echo "(delighted) Well. The scribbler has a spine."
+    echo "（乐了）哟，写字的还挺有胆量。"
+
+# game/scenes/act1.rpy:567
+translate schinese choice_1_7_6af56854:
+
+    # wanderer "Don’t sound so pleased. Go after her."
+    wanderer "别那么高兴。还不快跟上去。"
 
 translate schinese strings:
 

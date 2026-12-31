@@ -1,4 +1,10 @@
 ﻿
+# game/scenes/act3.rpy:16
+translate korean act3_3_1_a6a93d81:
+
+    # n "The Wanderer is walking half a step ahead of you. The Echo is a shade at your shoulder, visible only as a tint in the air where he stands."
+    n "방랑자는 반걸음 앞서 걷고 있다. 잔향은 어깨 옆의 그림자다. 그가 선 자리의 공기에 옅은 빛깔이 배어 있는 것만 겨우 보인다."
+
 # game/scenes/act3.rpy:13
 translate korean act3_3_1_487b08ac:
 
@@ -36,6 +42,12 @@ translate korean act3_3_1_1d369f07:
     echo "아니면 찾아냈다고 착각하게 만들고 싶거나. 어느 쪽이든 앞장서지 마."
 
 # game/scenes/act3.rpy:23
+translate korean act3_3_1_9a35eab8:
+
+    # n "A courier in a gray coat crosses the plaza and presses a small flat case into your hands before you can step away. He is gone into the crowd by the time you look up."
+    n "회색 외투를 입은 전달자가 광장을 가로질러 오더니, 물러설 틈도 없이 작고 납작한 상자를 손에 떠안긴다. 고개를 들었을 때는 이미 인파 속으로 사라진 뒤다."
+
+# game/scenes/act3.rpy:23
 translate korean act3_3_1_909cd867:
 
     # wanderer "Don’t."
@@ -46,6 +58,12 @@ translate korean act3_3_1_7b23a23c:
 
     # echo "(softly) Open it."
     echo "(나지막이) 열어."
+
+# game/scenes/act3.rpy:43
+translate korean act3_3_1_ce803320:
+
+    # n "You hold it between the three of you. The brass clicks."
+    n "셋의 한가운데에 상자를 든다. 놋쇠 걸쇠가 딸깍 열린다."
 
 # game/scenes/act3.rpy:44
 translate korean act3_3_1_ade416f1:
@@ -59,12 +77,17 @@ translate korean act3_3_1_42726767:
     # wanderer "Then we don’t leave it in his hands."
     wanderer "그럼 그자 손에 둘 순 없지."
 
-
 # game/scenes/act3.rpy:48
 translate korean act3_3_1_ed37e38b:
 
     # wanderer "(taking it, surprised) ...Thank you."
     wanderer "(받아 들며, 놀란 듯) ……고마워."
+
+# game/scenes/act3.rpy:53
+translate korean act3_3_1_14b529e7:
+
+    # n "He opens it with two fingers, as one handles something dead."
+    n "그가 두 손가락으로 상자를 연다. 죽은 것이라도 만지는 듯한 손길이다."
 
 # game/scenes/act3.rpy:54
 translate korean act3_3_1_ade416f1_1:
@@ -78,6 +101,17 @@ translate korean act3_3_1_d04d8741:
     # wanderer "I know. I’m not taking it from you."
     wanderer "알아. 너한테서 뺏으려는 거 아니야."
 
+# game/scenes/act3.rpy:65
+translate korean act3_3_1_ba388630:
+
+    # n "Behind the pillar the latch pops easily. You’re alone with it for four seconds."
+    n "기둥 뒤에서 걸쇠는 쉽게 풀린다. 4초 동안, 그것과 단둘이다."
+
+# game/scenes/act3.rpy:67
+translate korean act3_3_1_5ea54cb0:
+
+    # n "It is cold, and in the middle of it hangs a tiny captive electric glow."
+    n "차갑다. 그 한가운데에, 갇혀 있는 작은 번개의 빛이 떠 있다."
 
 # game/scenes/act3.rpy:62
 translate korean act3_3_1_7b66b21a:
@@ -97,6 +131,11 @@ translate korean act3_3_1_6e747790:
     # echo "(a sound that is almost a laugh) Don’t. Don’t make it ours now."
     echo "(웃음에 가까운 소리를 내며) 그러지 마. 이제 와서 ‘우리’ 거라고 하지 마."
 
+# game/scenes/act3.rpy:78
+translate korean act3_3_1_574863e0:
+
+    # n "A note lies folded beneath it."
+    n "그 아래에 접힌 쪽지가 놓여 있다."
 
 # game/scenes/act3.rpy:76
 translate korean act3_3_2_a50ea3a2:
@@ -139,6 +178,12 @@ translate korean act3_3_2_7a4d4285:
 
     # nahida "And then he’ll make a thousand of them."
     nahida "그다음엔 그런 걸 천 개쯤 만들어 내겠지."
+
+# game/scenes/act3.rpy:101
+translate korean act3_3_2_a518fb4a:
+
+    # n "Nobody speaks."
+    n "아무도 말하지 않는다."
 
 # game/scenes/act3.rpy:84
 translate korean act3_3_2_30c81ba7:
@@ -205,7 +250,6 @@ translate korean act3_3_2_9e8d72ea:
 
     # mc "I won’t ask you to be anyone else."
     mc "너한테 다른 누가 되라고는 안 할게."
-
 
 # game/scenes/act3.rpy:133
 translate korean act3_3_2b_5d0e6155:
@@ -357,7 +401,6 @@ translate korean act3_3_2b_0bb35c82:
     # echo "And yet it sounds like something I would have said."
     echo "그런데 묘하게 내가 했을 법한 말이군."
 
-
 # game/scenes/act3.rpy:182
 translate korean act3_3_3_b32da5df:
 
@@ -382,6 +425,11 @@ translate korean act3_3_3_99fe05d1:
     # dottore "I’m looking at the room. You happen to be the most interesting thing missing from it."
     dottore "방을 보고 있는 겁니다. 그쪽이 마침, 이 방에서 빠진 것 중 가장 흥미로울 뿐이지요."
 
+# game/scenes/act3.rpy:220
+translate korean act3_3_3_0f0209c9:
+
+    # n "He smiles. The smile goes nowhere near his eyes."
+    n "그가 미소 짓는다. 그 미소는 눈 근처에도 가지 못한다."
 
 # game/scenes/act3.rpy:190
 translate korean act3_3_3_bcba07cd:
@@ -412,6 +460,12 @@ translate korean act3_3_3_2693c5ce:
 
     # dottore "That does tend to shorten negotiations."
     dottore "그러면 협상이 짧아지는 경향이 있긴 하지요."
+
+# game/scenes/act3.rpy:228
+translate korean act3_3_3_5766d882:
+
+    # n "He takes a slim vial from his pocket and sets it on the glass table. It glows a pale gold."
+    n "그가 주머니에서 가느다란 약병을 꺼내 유리 탁자 위에 놓는다. 옅은 금빛으로 빛난다."
 
 # game/scenes/act3.rpy:196
 translate korean act3_3_3_56bbc9c9:
@@ -485,6 +539,18 @@ translate korean act3_3_3_75c15bbf:
     # echo "I understand you want me to stop answering back."
     echo "내가 말대꾸를 그만했으면 좋겠다는 건 이해했지."
 
+# game/scenes/act3.rpy:244
+translate korean act3_3_3_52b99481:
+
+    # n "The Echo’s voice has gone thin. The Wanderer’s hand has tightened on his own sleeve."
+    n "잔향의 목소리가 가늘어졌다. 방랑자의 손은 제 소매를 꽉 움켜쥐고 있다."
+
+# game/scenes/act3.rpy:245
+translate korean act3_3_3_4916b5cf:
+
+    # n "They both look at you."
+    n "두 사람 모두 이쪽을 본다."
+
 # game/scenes/act3.rpy:234
 translate korean act3_3_3_58d284fe:
 
@@ -514,6 +580,12 @@ translate korean act3_3_3_d87c1f29:
 
     # echo "(a long beat) ...And I’d like to keep my seat at the table. Small as it is."
     echo "(긴 침묵 끝에) ……그리고 식탁의 내 자리는 지키고 싶어. 작은 자리일지언정."
+
+# game/scenes/act3.rpy:277
+translate korean act3_3_3_86a127fa:
+
+    # n "The vial is warm against your palm. The Doctor’s smile deepens."
+    n "손바닥에 닿은 약병이 따뜻하다. 박사의 미소가 짙어진다."
 
 # game/scenes/act3.rpy:245
 translate korean act3_3_3_dc91d539:
@@ -587,7 +659,6 @@ translate korean act3_3_4_68ec10d7:
     # mc "I don't."
     mc "후회할 일 없어."
 
-
 # game/scenes/act3.rpy:275
 translate korean act3_3_4_b87f1ef1:
 
@@ -642,11 +713,23 @@ translate korean act3_3_4_37e48ed7:
     # echo "I know what he does. I remember the part he leaves out when he tells the story."
     echo "저자가 무슨 짓을 하는지 알아. 저자가 이야기할 때 쏙 빼놓는 대목을, 난 기억하거든."
 
+# game/scenes/act3.rpy:319
+translate korean act3_3_4_91bad136:
+
+    # n "The glass cube’s walls begin to hum."
+    n "유리 상자의 벽이 웅웅 울리기 시작한다."
+
 # game/scenes/act3.rpy:306
 translate korean act3_3_4_d436e537:
 
     # dottore "Then we wait. I’m very good at waiting. It is, I believe, the one trait the two of us share."
     dottore "그럼 기다리지요. 저는 기다리는 데 아주 능합니다. 아마 우리 둘의 유일한 공통점일 겁니다."
+
+# game/scenes/act3.rpy:349
+translate korean act3_3_4_e431b23f:
+
+    # n "Dottore examines the page against the light for four full seconds."
+    n "도토레가 꼬박 4초 동안 페이지를 불빛에 비춰 살핀다."
 
 # game/scenes/act3.rpy:309
 translate korean act3_3_4_b209b00d:
@@ -654,11 +737,23 @@ translate korean act3_3_4_b209b00d:
     # dottore "(with something like admiration) ...Clever. Not enough. But clever."
     dottore "(감탄에 가까운 기색으로) ……영리하군요. 충분하진 않습니다. 그래도 영리해요."
 
+# game/scenes/act3.rpy:352
+translate korean act3_3_4_d3a485c5:
+
+    # n "The word flares; hairline cracks race across the glass, then stop at the frame."
+    n "단어가 타오른다. 실금이 유리를 가로질러 내달리다가 테두리에서 멈춘다."
+
 # game/scenes/act3.rpy:315
 translate korean act3_3_4_5f5751be:
 
     # dottore "A lovely attempt. The glass is still stronger than one word. For now."
     dottore "훌륭한 시도였습니다. 그래도 유리가 단어 하나보다는 단단하군요. 아직은."
+
+# game/scenes/act3.rpy:363
+translate korean act3_3_4_0994a1e2:
+
+    # n "The Folio slides through the slot. The Doctor takes it, but keeps it within sight."
+    n "폴리오가 투입구로 미끄러져 들어간다. 박사는 그것을 집어 들지만, 이쪽 눈에 보이는 곳에 둔다."
 
 # game/scenes/act3.rpy:319
 translate korean act3_3_4_f4d5eab4:
@@ -702,6 +797,24 @@ translate korean act3_3_5_ef6831c5:
     # n "The Echo stares at him through the glass. Then he puts his palm against it, fingers spread. The Wanderer matches him from the other side."
     n "잔향이 유리 너머의 방랑자를 빤히 바라본다. 그러고는 손가락을 활짝 편 채 유리에 손바닥을 댄다. 방랑자가 맞은편에서 똑같이 손을 맞댄다."
 
+# game/scenes/act3.rpy:386
+translate korean act3_3_5_7be24416:
+
+    # n "The glass cube falls in a cascade of bright dust."
+    n "유리 상자가 반짝이는 먼지가 되어 폭포처럼 쏟아져 내린다."
+
+# game/scenes/act3.rpy:391
+translate korean act3_3_5_3416a85f:
+
+    # n "And in the dust, for the first time, the two of them are standing side by side in the same room: the Wanderer’s body, and the Echo, visible and solid, to every eye in the laboratory."
+    n "그 먼지 속에, 처음으로 두 사람이 같은 방에 나란히 서 있다. 방랑자의 몸과, 그리고 잔향. 연구실에 있는 모두의 눈에 똑똑히 보이는, 온전한 모습으로."
+
+# game/scenes/act3.rpy:392
+translate korean act3_3_5_366f854e:
+
+    # n "It lasts four seconds. It looks like both of them are about to fall over."
+    n "그 순간은 4초 동안 이어진다. 둘 다 금방이라도 쓰러질 것 같다."
+
 # game/scenes/act3.rpy:339
 translate korean act3_3_5_7a1a87f2:
 
@@ -713,6 +826,12 @@ translate korean act3_3_5_c7dbf1d6:
 
     # dottore "Thank you. Truly. That’s the data I needed."
     dottore "감사합니다. 진심으로요. 제게 필요했던 데이터가 바로 그겁니다."
+
+# game/scenes/act3.rpy:399
+translate korean act3_3_5_7fc65a29:
+
+    # n "He steps back through a door that wasn’t there a moment ago. It closes. A lock turns."
+    n "그가 뒷걸음질로, 조금 전까지 없던 문을 지나간다. 문이 닫힌다. 자물쇠가 돌아간다."
 
 # game/scenes/act3.rpy:342
 translate korean act3_3_5_1ee8b36d:
@@ -732,11 +851,29 @@ translate korean act3_3_5_770b4822:
     # echo "The book!"
     echo "책!"
 
+# game/scenes/act3.rpy:407
+translate korean act3_3_5_c60e3c9b:
+
+    # n "The Echo pulls the Folio back through the broken slot. The Wanderer catches it as it skids across the floor."
+    n "잔향이 부서진 투입구로 폴리오를 끌어당긴다. 바닥을 미끄러져 오는 책을 방랑자가 붙잡는다."
+
 # game/scenes/act3.rpy:348
 translate korean act3_3_5_5318294a:
 
     # wanderer "Got it."
     wanderer "잡았어."
+
+# game/scenes/act3.rpy:413
+translate korean act3_3_5_bb95c6d3:
+
+    # n "On the floor, in the glittering dust, lies a small velvet case. It is open. The Gnosis is gone."
+    n "반짝이는 먼지가 깔린 바닥에 작은 벨벳 상자가 놓여 있다. 열려 있다. 신의 마음은 사라졌다."
+
+# game/scenes/act3.rpy:414
+translate korean act3_3_5_78142239:
+
+    # n "Beside it lie a torn corner of the Folio and a single line of the Doctor’s handwriting."
+    n "그 옆에 폴리오의 찢긴 귀퉁이 하나와, 박사의 필체로 쓰인 한 줄이 놓여 있다."
 
 # game/scenes/act3.rpy:352
 translate korean act3_3_5_bb21fafd:
@@ -756,6 +893,18 @@ translate korean act3_3_5_1cda7883:
     # note "Day 30. The old dawn. I’ll collect the rest then. —D."
     note "30일째, 옛 새벽에. 나머지는 그때 거두러 가겠습니다. ―D."
 
+# game/scenes/act3.rpy:418
+translate korean act3_3_5_2bcb6e66:
+
+    # n "The Wanderer picks up the empty case and carries it back to the annex."
+    n "방랑자가 빈 상자를 주워 별관으로 가져간다."
+
+# game/scenes/act3.rpy:430
+translate korean act3_3_6_720ecdeb:
+
+    # n "The Echo is solid, and cannot stop looking at his own hands."
+    n "잔향의 몸이 또렷하다. 그는 자기 손에서 눈을 떼지 못한다."
+
 # game/scenes/act3.rpy:364
 translate korean act3_3_6_c0131ccb:
 
@@ -773,6 +922,12 @@ translate korean act3_3_6_0980fcd5:
 
     # echo "Both can be true."
     echo "둘 다 사실일 수 있지."
+
+# game/scenes/act3.rpy:436
+translate korean act3_3_6_752efa78:
+
+    # n "The Wanderer lowers himself to the floor and leans his back against the table. The Echo does the same, a foot away. For a long moment neither speaks."
+    n "방랑자가 바닥에 내려앉아 탁자에 등을 기댄다. 잔향도 한 뼘 떨어져 똑같이 앉는다. 한동안 둘 다 말이 없다."
 
 # game/scenes/act3.rpy:369
 translate korean act3_3_6_74255e17:
@@ -810,6 +965,12 @@ translate korean act3_3_6_d4016b56:
     # echo "Then don’t say anything."
     echo "그럼 아무 말도 하지 마."
 
+# game/scenes/act3.rpy:445
+translate korean act3_3_6_550154ce:
+
+    # n "He pulls his knees up. He looks younger than he ever has."
+    n "그가 무릎을 끌어안는다. 그 어느 때보다 어려 보인다."
+
 # game/scenes/act3.rpy:376
 translate korean act3_3_6_46fe1fe0:
 
@@ -839,6 +1000,54 @@ translate korean act3_3_6_f593d61d:
 
     # n "The Wanderer looks as surprised by the word as the Echo does. Neither of them knows what to do with it, so the Echo leans his head back against the table and closes his eyes."
     n "그 말에 놀란 건 잔향만이 아니다. 방랑자도 똑같이 놀란 얼굴이다. 둘 다 그 말을 어찌해야 할지 몰라서, 잔향은 탁자에 머리를 기대고 눈을 감는다."
+
+# game/scenes/act3.rpy:456
+translate korean act3_3_6_e8093ca7:
+
+    # n "The two of them laugh, once, at the same time."
+    n "두 사람이 웃는다. 한 번, 동시에."
+
+# game/scenes/act3.rpy:475
+translate korean act3_3_6_f48268c3:
+
+    # n "You sit down between them. Nobody asks you to explain yourself."
+    n "두 사람 사이에 앉는다. 아무도 이유를 묻지 않는다."
+
+# game/scenes/act3.rpy:476
+translate korean act3_3_6_2cc8160f:
+
+    # n "After a while, the Echo’s shoulder comes to rest against yours. The Wanderer sees it and, for once, says nothing."
+    n "얼마 뒤, 잔향의 어깨가 이쪽 어깨에 기대어 온다. 방랑자는 그걸 보고도, 웬일로 아무 말이 없다."
+
+# game/scenes/act3.rpy:478
+translate korean act3_3_6_f1d730f7:
+
+    # n "You make tea. Three cups. The Echo opens one eye at the smell."
+    n "차를 끓인다. 세 잔. 차 향기에 잔향이 한쪽 눈을 뜬다."
+
+# game/scenes/act3.rpy:479
+translate korean act3_3_6_dabb701a:
+
+    # echo "Is it bitter?"
+    echo "쓴가?"
+
+# game/scenes/act3.rpy:480
+translate korean act3_3_6_f996696d:
+
+    # mc "Very."
+    mc "엄청."
+
+# game/scenes/act3.rpy:481
+translate korean act3_3_6_8a125a21:
+
+    # echo "Of course it is."
+    echo "그럴 줄 알았지."
+
+# game/scenes/act3.rpy:482
+translate korean act3_3_6_e9ee9b81:
+
+    # n "He holds out his hand for it anyway."
+    n "그러면서도 그는 손을 내민다."
 
 # game/scenes/act3.rpy:400
 translate korean act3_3_6_902e5f21:
@@ -1092,6 +1301,18 @@ translate korean act3_3_6b_6b687564:
     # echo "No. But we do have to be here when it comes."
     echo "그래. 하지만 결말이 찾아올 때 여기 있어야 하는 건 맞지."
 
+# game/scenes/act3.rpy:580
+translate korean act3_3_7_7e4a25fb:
+
+    # n "The Folio has three pages left that aren’t torn or inked, and the Doctor’s torn corner is stitched onto the margin with a thread of his own cold handwriting. The thread is shaped like a clean signature."
+    n "폴리오에 찢기지도, 글이 적히지도 않은 페이지는 세 장 남았다. 박사가 찢은 귀퉁이는 여백에 꿰매여 있다. 실은 박사의 차가운 필체 그 자체다. 말끔한 서명 같은 모양이다."
+
+# game/scenes/act3.rpy:583
+translate korean act3_3_7_8ed69ee6:
+
+    # n "Nahida appears at the stair door, very small against the dark."
+    n "계단 문가에 나히다가 나타난다. 어둠을 등진 모습이 아주 작다."
+
 # game/scenes/act3.rpy:477
 translate korean act3_3_7_e04d1719:
 
@@ -1116,11 +1337,23 @@ translate korean act3_3_7_afba980b:
     # nahida "Who gets to hold the pen."
     nahida "누가 펜을 쥐게 될지."
 
+# game/scenes/act3.rpy:588
+translate korean act3_3_7_d09a69c3:
+
+    # n "She looks at the sky."
+    n "그녀가 하늘을 올려다본다."
+
 # game/scenes/act3.rpy:482
 translate korean act3_3_7_d6cff59f:
 
     # nahida "One of them, or neither, or both. I won’t tell you which is right. I’m the God of Wisdom; I know that’s a lie that people mostly want to be told."
     nahida "둘 중 하나일 수도, 둘 다 아닐 수도, 둘 다일 수도 있지. 어느 쪽이 옳은지는 말해 주지 않을게. 나는 지혜의 신이니까, 알아. 그런 정답은 대개 사람들이 듣고 싶어 하는 거짓말이라는 걸."
+
+# game/scenes/act3.rpy:592
+translate korean act3_3_7_fa1e494c:
+
+    # n "She smiles, small and tired, and goes back down."
+    n "그녀가 미소 짓는다. 작고 지친 미소다. 그러고는 다시 계단을 내려간다."
 
 # game/scenes/act3.rpy:485
 translate korean act3_3_7_749acb38:
@@ -1133,7 +1366,6 @@ translate korean act3_3_7_f57df91d:
 
     # echo "He’s already writing."
     echo "그자가 벌써 쓰기 시작했어."
-
 
 translate korean strings:
 

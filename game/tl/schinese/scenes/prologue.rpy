@@ -41,6 +41,12 @@ translate schinese prologue_0_1_dcae45c9:
     # mc "One word. It needs an ending."
     mc "就写一个词。它还缺个结尾。"
 
+# game/scenes/prologue.rpy:40
+translate schinese prologue_0_1_6e4abd1c:
+
+    # n "The ink does not dry. It rises."
+    n "墨迹没有干。它浮了起来。"
+
 # game/scenes/prologue.rpy:45
 translate schinese prologue_0_1_7a105ab9:
 
@@ -89,6 +95,12 @@ translate schinese prologue_0_1_5b87769e:
     # echo "I came out of a book, apparently. Don’t look so pleased with yourself, scribbler."
     echo "看来，我是从一本书里出来的。别摆出一副得意的样子，写字的。"
 
+# game/scenes/prologue.rpy:65
+translate schinese prologue_0_1_c9944d47:
+
+    # n "He turns a full circle. His hand goes to his chest, to the gold feather there, and stays."
+    n "他原地转了一整圈。手抬到胸前，碰到那根金羽毛，便停在了那里。"
+
 # game/scenes/prologue.rpy:68
 translate schinese prologue_0_1_c802efcf:
 
@@ -124,6 +136,12 @@ translate schinese prologue_0_1_887813e5:
 
     # echo "I was dragged out of the dark by a typo."
     echo "我是被一个错字从黑暗里拖出来的。"
+
+# game/scenes/prologue.rpy:77
+translate schinese prologue_0_1_ab1624f6:
+
+    # n "He laughs. It is the laugh of someone who has run out of other options."
+    n "他笑了。那是一个人用尽了所有别的办法之后，才会有的笑。"
 
 # game/scenes/prologue.rpy:80
 translate schinese prologue_0_1_9939ccc8:
@@ -161,6 +179,12 @@ translate schinese prologue_0_1_70d8b7b0:
     # echo "I didn’t ask what your mother called you. It’s what I’m calling you until this gets less ridiculous."
     echo "我没问你母亲怎么叫你。在这桩荒唐事变得像样一点之前，你就叫羽笔。"
 
+# game/scenes/prologue.rpy:93
+translate schinese prologue_0_1_3050b55f:
+
+    # n "He strides toward the archive door. At the threshold he stops as if he has walked into glass."
+    n "他大步走向档案馆的门，却在门槛前猛地停住，像是一头撞上了玻璃。"
+
 # game/scenes/prologue.rpy:101
 translate schinese prologue_0_1_06df5927:
 
@@ -178,6 +202,12 @@ translate schinese prologue_0_1_f2bb9a4b:
 
     # mc "I don’t know! I didn’t know it could do anything!"
     mc "我不知道！我根本不知道它还能干这种事！"
+
+# game/scenes/prologue.rpy:105
+translate schinese prologue_0_1_0ba737a4:
+
+    # n "You lift the Folio. He takes one step toward you. The threshold lets him cross. He steps back. It stops him."
+    n "你拿起书册。他朝你迈了一步，门槛放他过去了。他退回一步，门槛又把他拦住了。"
 
 # game/scenes/prologue.rpy:110
 translate schinese prologue_0_1_1b0614f2:
@@ -299,11 +329,23 @@ translate schinese prologue_0_2_ac95ba79:
     # echo "And?"
     echo "所以呢？"
 
+# game/scenes/prologue.rpy:145
+translate schinese prologue_0_2_adf1de07:
+
+    # n "You turn the Folio toward the light. A new line has appeared at the bottom of page eleven, in a hand you do not know."
+    n "你把书册转向光亮处。第十一页的底部多出了一行字，是你不认得的笔迹。"
+
 # game/scenes/prologue.rpy:151
 translate schinese prologue_0_2_1e1acd73:
 
     # mc "“Thirty pages. One name will remain.”"
     mc "“三十页。只会留下一个名字。”"
+
+# game/scenes/prologue.rpy:151
+translate schinese prologue_0_2_fd15e040:
+
+    # n "The first light touches the window. The top corner of page one begins to curl, and a fine line of ash drifts up from it."
+    n "第一缕晨光触到窗子。第一页的上角开始卷曲，一缕细细的灰烬从中飘起。"
 
 # game/scenes/prologue.rpy:163
 translate schinese prologue_0_2_20dd67bf:
@@ -317,11 +359,23 @@ translate schinese prologue_0_2_c30c36ff:
     # mc "Something is. I think it just started."
     mc "是在倒数。我想，它才刚开始。"
 
+# game/scenes/prologue.rpy:165
+translate schinese prologue_0_2_38085edb:
+
+    # n "The door at the far end of the archive opens. Someone stands in it, holding a cup of tea, mid-sip. He is wearing a hat."
+    n "档案馆尽头的门开了。有人站在门口，手里端着一杯茶，正喝到一半。他戴着一顶帽子。"
+
 # game/scenes/prologue.rpy:182
 translate schinese prologue_0_2_f056a0e5:
 
     # wanderer "..."
     wanderer "……"
+
+# game/scenes/prologue.rpy:179
+translate schinese prologue_0_2_e0e7d275:
+
+    # n "The cup stops halfway to his mouth."
+    n "茶杯停在了送往唇边的半途。"
 
 translate schinese strings:
 

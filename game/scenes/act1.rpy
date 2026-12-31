@@ -24,8 +24,7 @@ label act1_1_1:
 
     wanderer "Hmph. I\u2019m leaving."
 
-    # [He turns on his heel. The air in the doorway ripples green. Something
-    #  small steps through it, as if the door had been waiting for her.]
+    n "He turns on his heel. The air in the doorway ripples green. Something small steps through it, as if the door had been waiting for her."
 
     nahida "Please don\u2019t. I\u2019ve only just gone to the trouble of arriving."
 
@@ -48,7 +47,7 @@ label act1_1_1:
 
     nahida "I don’t know how it happened. I know the book has been changed, and I know you’re both here."
 
-    # [She looks at MC. Both men look at MC.]
+    n "She looks at you. Both men look at you."
 
     mc "I changed one word. I didn’t know it could—" 
     wanderer "You keep saying that." 
@@ -76,8 +75,7 @@ label act1_1_1:
 
     echo "Drafts are where the truth is."
 
-    # [A beat. They stare at each other the way two people stare into a mirror
-    #  that talks back.]
+    n "They stare at each other the way two people stare into a mirror that talks back."
 
     nahida "There are thirty pages. One burns at dawn, whether we touch the book or not." 
     nahida "When the last page is gone, the Folio will keep one name. I’ve tried to find another way. I haven’t."
@@ -86,7 +84,7 @@ label act1_1_1:
 
     nahida "I considered it. If I burn the book, he burns with it."
 
-    # [The Wanderer's jaw tightens. He says nothing.]
+    n "The Wanderer’s jaw tightens. He says nothing."
 
     nahida "The Pen can change the text. Each change costs a page." 
     mc "You could have mentioned that before I used it." 
@@ -96,7 +94,7 @@ label act1_1_1:
 
     nahida "And no one outside this room learns that there are two. Not yet. The Doctor reads Irminsul the way you read menus."
 
-    # [The Wanderer's hat tilts. Only slightly.]
+    n "The Wanderer’s hat tilts. Only slightly."
 
     menu choice_1_1:
         "What do you say?"
@@ -136,8 +134,7 @@ label act1_1_2:
     echo "It has a beak."
     wanderer "So do some students, if you ask the wrong professor."
 
-    # [Two familiar silhouettes cross the courtyard. Tighnari first, ears up.
-    #  Cyno behind him with a card deck.]
+    n "Two familiar silhouettes cross the courtyard. Tighnari first, ears up. Cyno behind him with a card deck."
     show tighnari neutral at at_left_crowd with soft_dissolve
     show cyno neutral at at_right_crowd with soft_dissolve
 
@@ -153,9 +150,8 @@ label act1_1_2:
 
     cyno "It needed a little more time."
 
-    # [Tighnari's eyes pass over the Echo. Nothing. No flicker. He does not
-    #  know him at all.]
-    # [The Echo's smile slips for half a second.]
+    n "Tighnari’s eyes pass over the Echo. Nothing. No flicker. He does not know him at all."
+    n "The Echo’s smile slips for half a second."
 
     echo "You don’t remember me."
 
@@ -218,7 +214,7 @@ label act1_1_3:
 
     n "The Wanderer has no use for dinner. He says this whenever someone offers him food, which is often enough that people have stopped asking. Still, he keeps looking at the empty place across from him."
 
-    # [MC sets two places. Then, after a moment, a third.]
+    n "You set two places. Then, after a moment, a third."
 
     mc "Sit."
 
@@ -226,7 +222,7 @@ label act1_1_3:
 
     mc "I know. Sit anyway."
 
-    # [He sits. The Echo, after a long, theatrical sigh, sits across from him.]
+    n "He sits. The Echo, after a long, theatrical sigh, sits across from him."
 
     # [SFX: A teapot, a poured cup. Steam.]
 
@@ -245,7 +241,7 @@ label act1_1_3:
 
     echo "Spoken like someone who has made peace with swallowing things."
 
-    # [Silence. The Wanderer looks into his cup.]
+    n "Silence. The Wanderer looks into his cup."
 
     menu choice_1_3:
         "The tea is going cold between them."
@@ -278,11 +274,11 @@ label act1_1_4:
 
     play music audio.mechanical_ears fadein 2.0
 
-    # [BG: Low lamp. The Echo sits against a bookcase, one hand pressed over
-    #  his ear. The Wanderer stands over him with a small velvet roll of
-    #  tools.]
+    # [BG: Low lamp.]
     show echo cold at at_left with soft_dissolve
     show wanderer neutral at at_right with soft_dissolve
+
+    n "The Echo sits against a bookcase, one hand pressed over his ear. The Wanderer stands over him with a small velvet roll of tools."
 
     echo "There\u2019s a sound. Like a sheet of tin in the wind. I can hear the lamp thinking."
 
@@ -293,7 +289,7 @@ label act1_1_4:
 
     wanderer "You need a very small screwdriver and someone patient. I\u2019m neither. So."
 
-    # [He looks at MC. She is already holding the Pen.]
+    n "He looks at you. You are already holding the Pen."
 
     menu choice_1_4:
         "The ringing is making him wince."
@@ -339,7 +335,7 @@ label act1_1_5:
 
     echo "You can."
 
-    # [The Wanderer shuts the Folio with a flat hand.]
+    n "The Wanderer shuts the Folio with a flat hand."
 
     wanderer "Not yet."
 
@@ -382,6 +378,8 @@ label act1_1_5b:
     scene bg annex_night
     with soft_dissolve
     play music audio.what_he_can_t_read fadein 1.5
+    show echo cold at at_left with soft_dissolve
+    show wanderer guarded at at_right with soft_dissolve
 
     n "The argument should have ended there. Instead, it leaves a shape in the room, like a chair pulled out and nobody willing to sit in it."
 
@@ -476,7 +474,7 @@ label act1_1_6:
     wanderer "It didn’t work. History changed around the hole I left. The people I’d hurt were still hurt. The dead were still dead."
     wanderer "I was the only thing missing."
 
-    # [He turns his cup in his hands.]
+    n "He turns his cup in his hands."
 
     wanderer "And now he’s here, still thinking disappearing might fix things."
     wanderer "I don’t know how to tell him it won’t. I didn’t listen when anyone tried to tell me."
@@ -498,12 +496,11 @@ label act1_1_6:
             $ bump("w", 1)
             wanderer "(long silence) I think I\u2019d like not to have to answer that tonight."
 
-    # [SFX: A foot on the roof stairs below. A pause. Then the stairs again,
-    #  quickly.]
+    # [SFX: Footsteps on the roof stairs.]
     play sound audio.sfx_chime
+    n "A foot on the roof stairs below. A pause. Then the stairs again, quickly."
 
-    # [He leans over the stairwell. The Echo's hat is just visible,
-    #  disappearing down the dark.]
+    n "He leans over the stairwell. The Echo’s hat is just visible, disappearing down the dark."
 
     wanderer "...Forty paces."
 
@@ -533,8 +530,7 @@ label act1_1_7:
 
     nahida "Three doors, three rooms. Three betrayals. You\u2019ve been carrying them for a long time. I\u2019d rather you didn\u2019t carry them alone anymore."
 
-    # [At the back of the annex, the shelves shift. A small door opens in the
-    #  margin of the world.]
+    n "At the back of the annex, the shelves shift. A small door opens in the margin of the world."
 
     # [CG: A door in the margin, edged in gold ink. Beyond it, mist and the
     #  smell of wet stone.]
@@ -557,14 +553,20 @@ label act1_1_7:
 
         "\u201cTogether. All three of us.\u201d":
             $ bump("m", 1)
+            echo "How touching. Try not to hold my hand."
+            wanderer "I wasn’t going to."
 
         "\u201cWait one more night.\u201d":
             $ bump("w", 1)
-            # [a page burns anyway]
             $ set_page(21, 8)
+            n "A page burns anyway."
+            echo "So much for one more night."
+            wanderer "(quietly) It was worth asking."
 
         "Step through first.":
             $ bump("b", 1)
+            echo "(delighted) Well. The scribbler has a spine."
+            wanderer "Don’t sound so pleased. Go after her."
 
     # [END OF ACT 1]
 

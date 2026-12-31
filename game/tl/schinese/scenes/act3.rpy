@@ -1,4 +1,10 @@
 ﻿
+# game/scenes/act3.rpy:16
+translate schinese act3_3_1_a6a93d81:
+
+    # n "The Wanderer is walking half a step ahead of you. The Echo is a shade at your shoulder, visible only as a tint in the air where he stands."
+    n "流浪者走在你前方半步。回响是你肩边的一抹影子，只有他所站之处的空气，隐约透出一点颜色。"
+
 # game/scenes/act3.rpy:13
 translate schinese act3_3_1_487b08ac:
 
@@ -36,6 +42,12 @@ translate schinese act3_3_1_1d369f07:
     echo "或者，他想让我们以为是自己找到了他。不管哪种，都别第一个进门。"
 
 # game/scenes/act3.rpy:23
+translate schinese act3_3_1_9a35eab8:
+
+    # n "A courier in a gray coat crosses the plaza and presses a small flat case into your hands before you can step away. He is gone into the crowd by the time you look up."
+    n "一个灰衣信使穿过广场，不等你躲开，就把一只扁平的小匣子塞进你手里。等你抬起头，他已经消失在人群中。"
+
+# game/scenes/act3.rpy:23
 translate schinese act3_3_1_909cd867:
 
     # wanderer "Don’t."
@@ -46,6 +58,12 @@ translate schinese act3_3_1_7b23a23c:
 
     # echo "(softly) Open it."
     echo "（轻声）打开。"
+
+# game/scenes/act3.rpy:43
+translate schinese act3_3_1_ce803320:
+
+    # n "You hold it between the three of you. The brass clicks."
+    n "你把它捧在三人中间。铜扣咔哒一声弹开。"
 
 # game/scenes/act3.rpy:44
 translate schinese act3_3_1_ade416f1:
@@ -59,12 +77,17 @@ translate schinese act3_3_1_42726767:
     # wanderer "Then we don’t leave it in his hands."
     wanderer "那就更不能留在他手里。"
 
-
 # game/scenes/act3.rpy:48
 translate schinese act3_3_1_ed37e38b:
 
     # wanderer "(taking it, surprised) ...Thank you."
     wanderer "（接过来，有些意外）……谢谢。"
+
+# game/scenes/act3.rpy:53
+translate schinese act3_3_1_14b529e7:
+
+    # n "He opens it with two fingers, as one handles something dead."
+    n "他用两根手指打开它，像在摆弄什么死物。"
 
 # game/scenes/act3.rpy:54
 translate schinese act3_3_1_ade416f1_1:
@@ -78,6 +101,17 @@ translate schinese act3_3_1_d04d8741:
     # wanderer "I know. I’m not taking it from you."
     wanderer "我知道。我不会从你手里拿走它。"
 
+# game/scenes/act3.rpy:65
+translate schinese act3_3_1_ba388630:
+
+    # n "Behind the pillar the latch pops easily. You’re alone with it for four seconds."
+    n "柱子后面，搭扣一拨就开了。有四秒钟，只有你和它。"
+
+# game/scenes/act3.rpy:67
+translate schinese act3_3_1_5ea54cb0:
+
+    # n "It is cold, and in the middle of it hangs a tiny captive electric glow."
+    n "它是冷的，中央悬着一小团被囚住的电光。"
 
 # game/scenes/act3.rpy:62
 translate schinese act3_3_1_7b66b21a:
@@ -97,6 +131,11 @@ translate schinese act3_3_1_6e747790:
     # echo "(a sound that is almost a laugh) Don’t. Don’t make it ours now."
     echo "（一声近乎笑的气音）别。别偏偏这时候说成“我们的”。"
 
+# game/scenes/act3.rpy:78
+translate schinese act3_3_1_574863e0:
+
+    # n "A note lies folded beneath it."
+    n "底下压着一张折好的字条。"
 
 # game/scenes/act3.rpy:76
 translate schinese act3_3_2_a50ea3a2:
@@ -139,6 +178,12 @@ translate schinese act3_3_2_7a4d4285:
 
     # nahida "And then he’ll make a thousand of them."
     nahida "然后，他会造出一千本。"
+
+# game/scenes/act3.rpy:101
+translate schinese act3_3_2_a518fb4a:
+
+    # n "Nobody speaks."
+    n "没有人说话。"
 
 # game/scenes/act3.rpy:84
 translate schinese act3_3_2_30c81ba7:
@@ -205,7 +250,6 @@ translate schinese act3_3_2_9e8d72ea:
 
     # mc "I won’t ask you to be anyone else."
     mc "我不会要你变成别人。"
-
 
 # game/scenes/act3.rpy:133
 translate schinese act3_3_2b_5d0e6155:
@@ -357,7 +401,6 @@ translate schinese act3_3_2b_0bb35c82:
     # echo "And yet it sounds like something I would have said."
     echo "可听起来，倒像是我会说的话。"
 
-
 # game/scenes/act3.rpy:182
 translate schinese act3_3_3_b32da5df:
 
@@ -382,6 +425,11 @@ translate schinese act3_3_3_99fe05d1:
     # dottore "I’m looking at the room. You happen to be the most interesting thing missing from it."
     dottore "我只是在打量房间。碰巧，这房间里缺的东西当中，数你最有意思。"
 
+# game/scenes/act3.rpy:220
+translate schinese act3_3_3_0f0209c9:
+
+    # n "He smiles. The smile goes nowhere near his eyes."
+    n "他微微一笑。那笑意，离眼睛还远得很。"
 
 # game/scenes/act3.rpy:190
 translate schinese act3_3_3_bcba07cd:
@@ -412,6 +460,12 @@ translate schinese act3_3_3_2693c5ce:
 
     # dottore "That does tend to shorten negotiations."
     dottore "确实，这往往能让谈判简短许多。"
+
+# game/scenes/act3.rpy:228
+translate schinese act3_3_3_5766d882:
+
+    # n "He takes a slim vial from his pocket and sets it on the glass table. It glows a pale gold."
+    n "他从口袋里取出一只细长的药瓶，放在玻璃桌上。瓶里泛着淡淡的金光。"
 
 # game/scenes/act3.rpy:196
 translate schinese act3_3_3_56bbc9c9:
@@ -485,6 +539,18 @@ translate schinese act3_3_3_75c15bbf:
     # echo "I understand you want me to stop answering back."
     echo "我明白的是，你想让我别再回嘴。"
 
+# game/scenes/act3.rpy:244
+translate schinese act3_3_3_52b99481:
+
+    # n "The Echo’s voice has gone thin. The Wanderer’s hand has tightened on his own sleeve."
+    n "回响的声音变得单薄。流浪者的手攥紧了自己的袖子。"
+
+# game/scenes/act3.rpy:245
+translate schinese act3_3_3_4916b5cf:
+
+    # n "They both look at you."
+    n "他们都看向了你。"
+
 # game/scenes/act3.rpy:234
 translate schinese act3_3_3_58d284fe:
 
@@ -514,6 +580,12 @@ translate schinese act3_3_3_d87c1f29:
 
     # echo "(a long beat) ...And I’d like to keep my seat at the table. Small as it is."
     echo "（良久）……而我想保住我在桌边的位子。哪怕它再小。"
+
+# game/scenes/act3.rpy:277
+translate schinese act3_3_3_86a127fa:
+
+    # n "The vial is warm against your palm. The Doctor’s smile deepens."
+    n "药瓶贴着你的掌心，是温热的。博士的笑意更深了。"
 
 # game/scenes/act3.rpy:245
 translate schinese act3_3_3_dc91d539:
@@ -587,7 +659,6 @@ translate schinese act3_3_4_68ec10d7:
     # mc "I don't."
     mc "我不后悔。"
 
-
 # game/scenes/act3.rpy:275
 translate schinese act3_3_4_b87f1ef1:
 
@@ -642,11 +713,23 @@ translate schinese act3_3_4_37e48ed7:
     # echo "I know what he does. I remember the part he leaves out when he tells the story."
     echo "我知道他会做什么。他讲这个故事时略过不提的那部分，我都记得。"
 
+# game/scenes/act3.rpy:319
+translate schinese act3_3_4_91bad136:
+
+    # n "The glass cube’s walls begin to hum."
+    n "玻璃牢笼的四壁开始嗡嗡作响。"
+
 # game/scenes/act3.rpy:306
 translate schinese act3_3_4_d436e537:
 
     # dottore "Then we wait. I’m very good at waiting. It is, I believe, the one trait the two of us share."
     dottore "那我们就等。我很擅长等待。我想，这大概是我们俩唯一的共同点。"
+
+# game/scenes/act3.rpy:349
+translate schinese act3_3_4_e431b23f:
+
+    # n "Dottore examines the page against the light for four full seconds."
+    n "多托雷把那页纸对着光，足足端详了四秒。"
 
 # game/scenes/act3.rpy:309
 translate schinese act3_3_4_b209b00d:
@@ -654,11 +737,23 @@ translate schinese act3_3_4_b209b00d:
     # dottore "(with something like admiration) ...Clever. Not enough. But clever."
     dottore "（近乎赞赏）……聪明。还不够。但很聪明。"
 
+# game/scenes/act3.rpy:352
+translate schinese act3_3_4_d3a485c5:
+
+    # n "The word flares; hairline cracks race across the glass, then stop at the frame."
+    n "那个字骤然亮起。细密的裂纹窜过整面玻璃，在边框处停了下来。"
+
 # game/scenes/act3.rpy:315
 translate schinese act3_3_4_5f5751be:
 
     # dottore "A lovely attempt. The glass is still stronger than one word. For now."
     dottore "漂亮的尝试。只是这玻璃，还是比一个字结实。至少眼下如此。"
+
+# game/scenes/act3.rpy:363
+translate schinese act3_3_4_0994a1e2:
+
+    # n "The Folio slides through the slot. The Doctor takes it, but keeps it within sight."
+    n "书册从递物口滑了过去。博士拿起它，却始终没让它离开你的视线。"
 
 # game/scenes/act3.rpy:319
 translate schinese act3_3_4_f4d5eab4:
@@ -702,6 +797,24 @@ translate schinese act3_3_5_ef6831c5:
     # n "The Echo stares at him through the glass. Then he puts his palm against it, fingers spread. The Wanderer matches him from the other side."
     n "回响隔着玻璃盯着他。然后，他张开五指，将掌心贴上玻璃。另一侧，流浪者抬起手，与他掌心相对。"
 
+# game/scenes/act3.rpy:386
+translate schinese act3_3_5_7be24416:
+
+    # n "The glass cube falls in a cascade of bright dust."
+    n "玻璃牢笼化作闪亮的尘屑，倾泻而下。"
+
+# game/scenes/act3.rpy:391
+translate schinese act3_3_5_3416a85f:
+
+    # n "And in the dust, for the first time, the two of them are standing side by side in the same room: the Wanderer’s body, and the Echo, visible and solid, to every eye in the laboratory."
+    n "尘屑之中，他们俩第一次并肩站在同一个房间里：流浪者的身体，还有回响。他有了实体，实验室里的每一双眼睛都看得见。"
+
+# game/scenes/act3.rpy:392
+translate schinese act3_3_5_366f854e:
+
+    # n "It lasts four seconds. It looks like both of them are about to fall over."
+    n "这一刻持续了四秒。他们俩看上去都快要倒下了。"
+
 # game/scenes/act3.rpy:339
 translate schinese act3_3_5_7a1a87f2:
 
@@ -713,6 +826,12 @@ translate schinese act3_3_5_c7dbf1d6:
 
     # dottore "Thank you. Truly. That’s the data I needed."
     dottore "谢谢。真心的。这正是我需要的数据。"
+
+# game/scenes/act3.rpy:399
+translate schinese act3_3_5_7fc65a29:
+
+    # n "He steps back through a door that wasn’t there a moment ago. It closes. A lock turns."
+    n "他后退一步，穿过一扇片刻前还不存在的门。门关上了。锁转动了一下。"
 
 # game/scenes/act3.rpy:342
 translate schinese act3_3_5_1ee8b36d:
@@ -732,11 +851,29 @@ translate schinese act3_3_5_770b4822:
     # echo "The book!"
     echo "书！"
 
+# game/scenes/act3.rpy:407
+translate schinese act3_3_5_c60e3c9b:
+
+    # n "The Echo pulls the Folio back through the broken slot. The Wanderer catches it as it skids across the floor."
+    n "回响从破碎的递物口把书册拽了回来。书册滑过地面，被流浪者一把接住。"
+
 # game/scenes/act3.rpy:348
 translate schinese act3_3_5_5318294a:
 
     # wanderer "Got it."
     wanderer "接住了。"
+
+# game/scenes/act3.rpy:413
+translate schinese act3_3_5_bb95c6d3:
+
+    # n "On the floor, in the glittering dust, lies a small velvet case. It is open. The Gnosis is gone."
+    n "地上，闪烁的尘屑里躺着一只小小的丝绒匣子。匣子开着，神之心不见了。"
+
+# game/scenes/act3.rpy:414
+translate schinese act3_3_5_78142239:
+
+    # n "Beside it lie a torn corner of the Folio and a single line of the Doctor’s handwriting."
+    n "旁边是书册被撕下的一角，还有博士亲笔写的一行字。"
 
 # game/scenes/act3.rpy:352
 translate schinese act3_3_5_bb21fafd:
@@ -756,6 +893,18 @@ translate schinese act3_3_5_1cda7883:
     # note "Day 30. The old dawn. I’ll collect the rest then. —D."
     note "第三十天。旧日的黎明。届时，余下的部分我会亲自来取。——D"
 
+# game/scenes/act3.rpy:418
+translate schinese act3_3_5_2bcb6e66:
+
+    # n "The Wanderer picks up the empty case and carries it back to the annex."
+    n "流浪者捡起空匣子，把它带回了附楼。"
+
+# game/scenes/act3.rpy:430
+translate schinese act3_3_6_720ecdeb:
+
+    # n "The Echo is solid, and cannot stop looking at his own hands."
+    n "回响有了实体，却怎么也没法不去看自己的双手。"
+
 # game/scenes/act3.rpy:364
 translate schinese act3_3_6_c0131ccb:
 
@@ -773,6 +922,12 @@ translate schinese act3_3_6_0980fcd5:
 
     # echo "Both can be true."
     echo "两样都可以是真的。"
+
+# game/scenes/act3.rpy:436
+translate schinese act3_3_6_752efa78:
+
+    # n "The Wanderer lowers himself to the floor and leans his back against the table. The Echo does the same, a foot away. For a long moment neither speaks."
+    n "流浪者在地上坐下，背靠着桌子。回响也照样坐下，隔着一尺远。好一会儿，谁都没有开口。"
 
 # game/scenes/act3.rpy:369
 translate schinese act3_3_6_74255e17:
@@ -810,6 +965,12 @@ translate schinese act3_3_6_d4016b56:
     # echo "Then don’t say anything."
     echo "那就什么都别说。"
 
+# game/scenes/act3.rpy:445
+translate schinese act3_3_6_550154ce:
+
+    # n "He pulls his knees up. He looks younger than he ever has."
+    n "他把膝盖蜷到胸前。他看上去从没这么年轻过。"
+
 # game/scenes/act3.rpy:376
 translate schinese act3_3_6_46fe1fe0:
 
@@ -839,6 +1000,54 @@ translate schinese act3_3_6_f593d61d:
 
     # n "The Wanderer looks as surprised by the word as the Echo does. Neither of them knows what to do with it, so the Echo leans his head back against the table and closes his eyes."
     n "这三个字让流浪者自己也吃了一惊，不亚于回响。两人都不知道该拿它怎么办，于是回响把头往后一靠，抵着桌沿，闭上了眼睛。"
+
+# game/scenes/act3.rpy:456
+translate schinese act3_3_6_e8093ca7:
+
+    # n "The two of them laugh, once, at the same time."
+    n "他们俩笑了。只一声，在同一刻。"
+
+# game/scenes/act3.rpy:475
+translate schinese act3_3_6_f48268c3:
+
+    # n "You sit down between them. Nobody asks you to explain yourself."
+    n "你在他们中间坐下。没有人问你为什么。"
+
+# game/scenes/act3.rpy:476
+translate schinese act3_3_6_2cc8160f:
+
+    # n "After a while, the Echo’s shoulder comes to rest against yours. The Wanderer sees it and, for once, says nothing."
+    n "过了一阵，回响的肩膀靠上了你的肩膀。流浪者看见了，难得地什么也没说。"
+
+# game/scenes/act3.rpy:478
+translate schinese act3_3_6_f1d730f7:
+
+    # n "You make tea. Three cups. The Echo opens one eye at the smell."
+    n "你泡了茶，三杯。闻到茶香，回响睁开了一只眼。"
+
+# game/scenes/act3.rpy:479
+translate schinese act3_3_6_dabb701a:
+
+    # echo "Is it bitter?"
+    echo "苦吗？"
+
+# game/scenes/act3.rpy:480
+translate schinese act3_3_6_f996696d:
+
+    # mc "Very."
+    mc "很苦。"
+
+# game/scenes/act3.rpy:481
+translate schinese act3_3_6_8a125a21:
+
+    # echo "Of course it is."
+    echo "我就知道。"
+
+# game/scenes/act3.rpy:482
+translate schinese act3_3_6_e9ee9b81:
+
+    # n "He holds out his hand for it anyway."
+    n "话是这么说，他还是伸出了手。"
 
 # game/scenes/act3.rpy:400
 translate schinese act3_3_6_902e5f21:
@@ -1092,6 +1301,18 @@ translate schinese act3_3_6b_6b687564:
     # echo "No. But we do have to be here when it comes."
     echo "是不必。但它来的时候，我们得在。"
 
+# game/scenes/act3.rpy:580
+translate schinese act3_3_7_7e4a25fb:
+
+    # n "The Folio has three pages left that aren’t torn or inked, and the Doctor’s torn corner is stitched onto the margin with a thread of his own cold handwriting. The thread is shaped like a clean signature."
+    n "书册里没有破损、也没有落墨的，只剩三页。博士撕走的那一角被缝回了页边，缝线是他自己那冰冷的字迹，针脚走成一个工整的签名。"
+
+# game/scenes/act3.rpy:583
+translate schinese act3_3_7_8ed69ee6:
+
+    # n "Nahida appears at the stair door, very small against the dark."
+    n "纳西妲出现在楼梯口，衬着夜色，显得那么小。"
+
 # game/scenes/act3.rpy:477
 translate schinese act3_3_7_e04d1719:
 
@@ -1116,11 +1337,23 @@ translate schinese act3_3_7_afba980b:
     # nahida "Who gets to hold the pen."
     nahida "由谁来执笔。"
 
+# game/scenes/act3.rpy:588
+translate schinese act3_3_7_d09a69c3:
+
+    # n "She looks at the sky."
+    n "她望了望天空。"
+
 # game/scenes/act3.rpy:482
 translate schinese act3_3_7_d6cff59f:
 
     # nahida "One of them, or neither, or both. I won’t tell you which is right. I’m the God of Wisdom; I know that’s a lie that people mostly want to be told."
     nahida "他们中的一个，或者谁都不是，或者两个都是。我不会告诉你哪个才对。我是智慧之神，所以我知道，“正确答案”往往是人们最想听的那句谎话。"
+
+# game/scenes/act3.rpy:592
+translate schinese act3_3_7_fa1e494c:
+
+    # n "She smiles, small and tired, and goes back down."
+    n "她笑了笑，笑意浅而疲惫，然后转身下楼去了。"
 
 # game/scenes/act3.rpy:485
 translate schinese act3_3_7_749acb38:
@@ -1133,7 +1366,6 @@ translate schinese act3_3_7_f57df91d:
 
     # echo "He’s already writing."
     echo "他已经在写了。"
-
 
 translate schinese strings:
 

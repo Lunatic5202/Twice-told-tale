@@ -46,7 +46,7 @@ The other ending names (Her Name, The Lamp-Keeper, The Passenger, Margins, The A
   - Choice “Hand the pen to the Doctor. Always available.” (act4.rpy:507) looks like a design note. I kept it as 「博士にペンを渡す（いつでも選べる）」. If it is a note, drop the bracketed part.
   - The narration lines starting “END CARD:” look like production labels. I kept the structure and rendered the label as 「終幕：」 so it reads as a closing title card (no 。 after a title). If the label shouldn’t show, remove it in every language.
   - The narration line “Neutral and Bad Endings, and the Epilogue” at the end of the Blank Page ending looks like a leaked document heading. I rendered it as 「ノーマルエンドとバッドエンド、そしてエピローグ」. It probably shouldn’t be shown at all.
-- The Quill payoff (“It was never a pen. It is the quill you mended page eleven with.”) is only a `#` comment in act4.rpy, so players never see it in any language. The Pen stays ペン in the choices, following the glossary, and 羽ペン is only used as her nickname.
+- The Quill payoff (“It was never a pen. It is the quill you mended page eleven with.”) is shown to players since the second pass: 「それは最初から、ペンなどではなかった。十一ページを繕った、あの羽ペンだ。」 The Pen stays ペン in the choices, following the glossary.
 - “TWICE-TOLD TALE” on the epilogue card is kept in English as the logo (the checker allows this).
 - In Burned Pages I left the subject out of the Wanderer’s “She promised.” (「……約束したのにな」). Review: the Echo's “I believed her.” is now 「……信じてたんだ。羽ペンのことを。」 (her nickname, as in act2's 「羽ペンもわかってきたじゃないか」), instead of あいつ.
 - The Margin Note line “Tea’s getting cold. Come to bed.” is in a softer hand, so it is written gentle and gender-neutral: 「お茶が冷めるよ。もう休もう」.

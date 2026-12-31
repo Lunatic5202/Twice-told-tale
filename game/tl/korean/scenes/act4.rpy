@@ -149,6 +149,12 @@ translate korean act4_4_1_9f811124:
     # wanderer "I’m sorry I left you there."
     wanderer "거기 너를 두고 가서 미안해."
 
+# game/scenes/act4.rpy:67
+translate korean act4_4_1_5d31534a:
+
+    # n "The room holds its breath. Nobody speaks. It’s the kindest thing you could have done."
+    n "방이 숨을 죽인다. 아무도 말하지 않는다. 당신이 할 수 있었던 가장 다정한 일이다."
+
 # game/scenes/act4.rpy:63
 translate korean act4_4_1_945e115f:
 
@@ -323,6 +329,12 @@ translate korean act4_4_2_ac2c564a:
     # echo "I just don’t know if the true version is the whole of me."
     echo "다만, 진짜 판본이 나의 전부인지는 모르겠어."
 
+# game/scenes/act4.rpy:148
+translate korean act4_4_2_f3ea79c8:
+
+    # n "He says nothing for a long, long time. Then, abruptly:"
+    n "그는 아주, 아주 오랫동안 아무 말도 하지 않는다. 그러다 불쑥 내뱉는다."
+
 # game/scenes/act4.rpy:125
 translate korean act4_4_2_e8bff24e:
 
@@ -358,6 +370,18 @@ translate korean act4_4_2_bc478d92:
 
     # echo "(turning away) I’m aware. I’m saying it anyway."
     echo "(고개를 돌리며) 알아. 그래도 말하는 거야."
+
+# game/scenes/act4.rpy:171
+translate korean act4_4_3_02e3b7b6:
+
+    # n "You stand at the door. The Folio is under your arm. Behind you, the Wanderer and the Echo stand shoulder to shoulder, in the same weak light."
+    n "문 앞에 선다. 옆구리에는 폴리오를 끼고 있다. 뒤에는 방랑자와 잔향이 같은 희미한 빛 속에 어깨를 나란히 하고 서 있다."
+
+# game/scenes/act4.rpy:172
+translate korean act4_4_3_d8ef58e6:
+
+    # n "The street is empty. Then it isn’t."
+    n "거리는 텅 비어 있다. 그러다, 더는 그렇지 않다."
 
 # game/scenes/act4.rpy:145
 translate korean act4_4_3_c091c1b8:
@@ -407,6 +431,18 @@ translate korean act4_4_3_41d639a1:
     # echo "(at the same time) For once, I agree with him."
     echo "(동시에) 웬일로 저 녀석이랑 의견이 맞네."
 
+# game/scenes/act4.rpy:189
+translate korean act4_4_3_adada812:
+
+    # n "They look at each other. A flicker of something almost comic crosses both their faces. Then it’s gone."
+    n "두 사람이 서로를 본다. 거의 우스꽝스럽기까지 한 기색이 두 얼굴을 스친다. 그리고 사라진다."
+
+# game/scenes/act4.rpy:190
+translate korean act4_4_3_949e3b45:
+
+    # n "The air splits. Green light rolls across the street. The Folio flares in your arms, and the white pages turn themselves, one by one."
+    n "공기가 갈라진다. 초록빛이 거리를 휩쓴다. 품 안에서 폴리오가 타오르듯 빛나고, 하얀 페이지들이 저절로 한 장씩 넘어간다."
+
 # game/scenes/act4.rpy:157
 translate korean act4_4_3_5162f6a3:
 
@@ -430,6 +466,18 @@ translate korean act4_4_3_366b5afe:
 
     # nahida "But you can still choose what you write into it."
     nahida "하지만 거기에 무엇을 써넣을지는 아직 네가 고를 수 있어."
+
+# game/scenes/act4.rpy:200
+translate korean act4_4_3_42d2eb9c:
+
+    # n "The pen appears in your hand. It was never a pen. It is the quill you mended page eleven with."
+    n "손안에 펜이 나타난다. 그것은 애초에 펜이 아니었다. 11페이지를 기웠던, 그 깃펜이다."
+
+# game/scenes/act4.rpy:212
+translate korean act4_4_4_df15317d:
+
+    # n "Several lines wait on the page, unsigned. They are the ways the tale can end."
+    n "서명 없는 줄 몇 개가 페이지 위에서 기다린다. 이 이야기가 끝날 수 있는 방식들이다."
 
 translate korean strings:
 

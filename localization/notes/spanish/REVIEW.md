@@ -131,3 +131,12 @@ duplicated within the language.
   Sombrero» is kept.
 - Ending 1 «La Archivista paga» reads as “the Archivist pays”. If the card has
   room, «El precio de la Archivista» is closer to the English.
+
+## Restored story text (second pass)
+
+185 lines added from the script comments, in the same voice as the rest of the narration. Adapted lines:
+
+- **4.3**: “It was never a pen. It is the quill…” → “Nunca fue una pluma cualquiera. Es la plumilla con la que remendaste la página once.” — Pluma / plumilla payoff; "never a pen" would contradict itself in Spanish, so "never just any pen".
+- **1.7**: “The scribbler has a spine.” → “La garabateadora tiene agallas.” — agallas for "spine".
+- **1.7**: “So much for one more night.” → “Y para eso esperamos una noche más.” — dry, not a calque.
+- **endings G**: “It is worse: recognition.” → “Es peor: ya lo esperaba.” — "reconocimiento" would read as gratitude.

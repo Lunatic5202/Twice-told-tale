@@ -96,9 +96,33 @@ English and in every translation.
   apostrophes. They now read correctly in every language.
 - **Page counter:** "1 PAGES LEFT" now reads "LAST PAGE".
 
+## Restored story text
+
+A second pass put 185 lines back into the story. Most of them were already
+written, but only as `#` comments, so players never saw them. All are
+translated. Only light edits were made to the English:
+
+- "MC", "she" and "her" (the heroine) became "you", as in the other narration.
+- Cut-off comments end at their last whole thought (2.16 B, 3.1 C, 3.3 D), and
+  4.1 A ends "...you could have done."
+- 3.1 C leaves out "a glass lens the size of a coin", because the CG shows the
+  Gnosis itself.
+- 4.3 says "the white pages", not "the three white pages": the counter reads
+  LAST PAGE by then.
+- 3.6 keeps "The two of them laugh, once, at the same time." The rest repeated
+  the line before it.
+- Ending notes about "the characters' hands" and "CUT TO:" are worded as
+  narration.
+
+New lines, written because no comment held a reaction: the three choices in
+1.7, and choices A and B in 3.6. In 4.2 the midnight exchange now follows every
+choice instead of only the last one.
+
+Notes on music, sound, CG framing and gates stay comments.
+
 ## Checked
 
-- Ren'Py lint: no errors; all 875 dialogue blocks translated in each language.
+- Ren'Py lint: no errors; all 1,060 dialogue blocks translated in each language.
 - Regenerating translations finds no missing entries.
 - Screenshots of the main menu, preferences, scene titles, act cards, choices
   and the ending card in each language.

@@ -35,6 +35,12 @@ translate japanese act1_1_1_2002d441:
     # wanderer "Hmph. I’m leaving."
     wanderer "ふん。帰る。"
 
+# game/scenes/act1.rpy:27
+translate japanese act1_1_1_1658da30:
+
+    # n "He turns on his heel. The air in the doorway ripples green. Something small steps through it, as if the door had been waiting for her."
+    n "彼はくるりと背を向ける。戸口の空気が緑色にさざめいた。小さな誰かが、そこを通り抜けてくる。まるで扉のほうが、彼女を待っていたかのように。"
+
 # game/scenes/act1.rpy:30
 translate japanese act1_1_1_d0ebef88:
 
@@ -70,6 +76,12 @@ translate japanese act1_1_1_66b84578:
 
     # nahida "I don’t know how it happened. I know the book has been changed, and I know you’re both here."
     nahida "どうしてこうなったのかはわからない。わかっているのは、本が書き換えられたこと。そして、あなたたちがふたりともここにいること。"
+
+# game/scenes/act1.rpy:50
+translate japanese act1_1_1_76e4b7f1:
+
+    # n "She looks at you. Both men look at you."
+    n "彼女がこちらを見る。男ふたりも、こちらを見る。"
 
 # game/scenes/act1.rpy:53
 translate japanese act1_1_1_053645ac:
@@ -173,6 +185,12 @@ translate japanese act1_1_1_a3d4a782:
     # echo "Drafts are where the truth is."
     echo "本音が書いてあるのは、いつだって下書きのほうさ。"
 
+# game/scenes/act1.rpy:78
+translate japanese act1_1_1_4a3ea4c0:
+
+    # n "They stare at each other the way two people stare into a mirror that talks back."
+    n "ふたりは見つめ合う。口答えをする鏡でも覗き込んでいるように。"
+
 # game/scenes/act1.rpy:82
 translate japanese act1_1_1_5fea5b8a:
 
@@ -196,6 +214,12 @@ translate japanese act1_1_1_96acad5e:
 
     # nahida "I considered it. If I burn the book, he burns with it."
     nahida "それも考えたわ。でも本を燃やせば、彼も一緒に燃えてしまう。"
+
+# game/scenes/act1.rpy:87
+translate japanese act1_1_1_a325448a:
+
+    # n "The Wanderer’s jaw tightens. He says nothing."
+    n "放浪者の顎に力がこもる。何も言わない。"
 
 # game/scenes/act1.rpy:91
 translate japanese act1_1_1_9ac2f331:
@@ -232,6 +256,12 @@ translate japanese act1_1_1_a9fc006f:
 
     # nahida "And no one outside this room learns that there are two. Not yet. The Doctor reads Irminsul the way you read menus."
     nahida "それから、ふたりいることはこの部屋の外に漏らさないで。今はまだ。博士は世界樹を、お品書きでも眺めるみたいに読む人だから。"
+
+# game/scenes/act1.rpy:97
+translate japanese act1_1_1_11c42778:
+
+    # n "The Wanderer’s hat tilts. Only slightly."
+    n "放浪者の笠が傾く。ほんのわずかに。"
 
 # game/scenes/act1.rpy:107
 translate japanese choice_1_1_bd3aa390:
@@ -293,6 +323,12 @@ translate japanese act1_1_2_53f28f13:
     # wanderer "So do some students, if you ask the wrong professor."
     wanderer "教授に言わせれば、くちばしの黄色い学生なんて山ほどいる。"
 
+# game/scenes/act1.rpy:137
+translate japanese act1_1_2_a6b4eb90:
+
+    # n "Two familiar silhouettes cross the courtyard. Tighnari first, ears up. Cyno behind him with a card deck."
+    n "見慣れた人影がふたつ、中庭を横切ってくる。先に来るのは、耳をぴんと立てたティナリ。その後ろに、カードの束を手にしたセノ。"
+
 # game/scenes/act1.rpy:144
 translate japanese act1_1_2_65c3fdb8:
 
@@ -329,6 +365,17 @@ translate japanese act1_1_2_c44dac88:
     # cyno "It needed a little more time."
     cyno "……もう少し寝かせるべきだったか。"
 
+# game/scenes/act1.rpy:153
+translate japanese act1_1_2_a9401866:
+
+    # n "Tighnari’s eyes pass over the Echo. Nothing. No flicker. He does not know him at all."
+    n "ティナリの視線が残響の上を通り過ぎる。何もない。まばたきひとつ乱れない。まったく知らない相手を見る目だった。"
+
+# game/scenes/act1.rpy:154
+translate japanese act1_1_2_68edf57a:
+
+    # n "The Echo’s smile slips for half a second."
+    n "残響の笑みが、ほんの半秒、崩れる。"
 
 # game/scenes/act1.rpy:164
 translate japanese act1_1_2_e2c9d18c:
@@ -414,6 +461,12 @@ translate japanese act1_1_3_4fbacefe:
     # n "The Wanderer has no use for dinner. He says this whenever someone offers him food, which is often enough that people have stopped asking. Still, he keeps looking at the empty place across from him."
     n "放浪者に夕食は要らない。食べ物を勧められるたびにそう言うので、今では誰も勧めなくなった。それでも彼は、向かいの空いた席をずっと見ている。"
 
+# game/scenes/act1.rpy:217
+translate japanese act1_1_3_3fa4afc5:
+
+    # n "You set two places. Then, after a moment, a third."
+    n "ふたり分の席を用意する。それから少し間を置いて、もうひとり分。"
+
 # game/scenes/act1.rpy:223
 translate japanese act1_1_3_bef71277:
 
@@ -431,6 +484,12 @@ translate japanese act1_1_3_f3703018:
 
     # mc "I know. Sit anyway."
     mc "わかってる。いいから座って。"
+
+# game/scenes/act1.rpy:225
+translate japanese act1_1_3_2e9f40f1:
+
+    # n "He sits. The Echo, after a long, theatrical sigh, sits across from him."
+    n "彼は座った。残響も、長々と芝居がかったため息をついてから、その向かいに腰を下ろす。"
 
 # game/scenes/act1.rpy:233
 translate japanese act1_1_3_458c521e:
@@ -486,6 +545,12 @@ translate japanese act1_1_3_320fd817:
     # echo "Spoken like someone who has made peace with swallowing things."
     echo "いろいろ呑み込むのに慣れた奴の台詞だね。"
 
+# game/scenes/act1.rpy:244
+translate japanese act1_1_3_dfc6f7e5:
+
+    # n "Silence. The Wanderer looks into his cup."
+    n "沈黙。放浪者は自分のカップを覗き込んでいる。"
+
 # game/scenes/act1.rpy:255
 translate japanese choice_1_3_8a4aaa0f:
 
@@ -534,6 +599,12 @@ translate japanese choice_1_3_cdc83a28:
     # wanderer "(almost a smile) That’s how it starts."
     wanderer "（ほとんど笑みのような顔で）始まりは皆そうだ。"
 
+# game/scenes/act1.rpy:281
+translate japanese act1_1_4_cae5fe31:
+
+    # n "The Echo sits against a bookcase, one hand pressed over his ear. The Wanderer stands over him with a small velvet roll of tools."
+    n "残響は本棚にもたれて座り込み、片手で耳を押さえている。そのそばに放浪者が立っていた。手には、工具を巻き込んだ小さなビロードの包み。"
+
 # game/scenes/act1.rpy:287
 translate japanese act1_1_4_21679492:
 
@@ -563,6 +634,12 @@ translate japanese act1_1_4_ba111d3c:
 
     # wanderer "You need a very small screwdriver and someone patient. I’m neither. So."
     wanderer "要るのは、ごく小さなドライバーと、根気のある誰かだ。僕はどっちでもない。だから。"
+
+# game/scenes/act1.rpy:292
+translate japanese act1_1_4_874151a7:
+
+    # n "He looks at you. You are already holding the Pen."
+    n "彼がこちらを見る。ペンは、もう手の中にあった。"
 
 # game/scenes/act1.rpy:304
 translate japanese choice_1_4_46ca3016:
@@ -617,6 +694,12 @@ translate japanese act1_1_5_2833fdde:
 
     # echo "You can."
     echo "君は読めるんだろう。"
+
+# game/scenes/act1.rpy:338
+translate japanese act1_1_5_a6f82442:
+
+    # n "The Wanderer shuts the Folio with a flat hand."
+    n "放浪者が、手のひらでフォリオをぱたんと閉じる。"
 
 # game/scenes/act1.rpy:342
 translate japanese act1_1_5_dc88cade:
@@ -713,7 +796,6 @@ translate japanese act1_1_5b_38f30585:
 
     # n "You find the Wanderer in the narrow aisle between the shelves. He has taken the Folio from the table but has not opened it. The Echo stands at the far end of the aisle, pretending to inspect a book whose title is upside down."
     n "放浪者は書棚のあいだの細い通路にいた。テーブルからフォリオを持ち出してはいるが、開いてはいない。残響は通路の奥に立ち、題名が逆さまの本を熱心に調べるふりをしている。"
-
 
 # game/scenes/act1.rpy:390
 translate japanese act1_1_5b_80e11331:
@@ -967,6 +1049,12 @@ translate japanese act1_1_6_16304571:
     # wanderer "I was the only thing missing."
     wanderer "欠けたのは、僕ひとりだけだった。"
 
+# game/scenes/act1.rpy:475
+translate japanese act1_1_6_d0fbbe8a:
+
+    # n "He turns his cup in his hands."
+    n "彼は両手の中でカップを回す。"
+
 # game/scenes/act1.rpy:479
 translate japanese act1_1_6_dce09604:
 
@@ -1002,6 +1090,18 @@ translate japanese choice_1_6_1c08894b:
 
     # wanderer "(long silence) I think I’d like not to have to answer that tonight."
     wanderer "（長い沈黙）……今夜は、それに答えずに済ませたい。"
+
+# game/scenes/act1.rpy:499
+translate japanese choice_1_6_f17852bb:
+
+    # n "A foot on the roof stairs below. A pause. Then the stairs again, quickly."
+    n "下の屋上階段で、足音がひとつ。間。それからまた階段を踏む音。今度は、早足で。"
+
+# game/scenes/act1.rpy:501
+translate japanese choice_1_6_b66f694e:
+
+    # n "He leans over the stairwell. The Echo’s hat is just visible, disappearing down the dark."
+    n "彼は階段の下を覗き込む。残響の笠が、暗がりの奥へ消えていくところだった。"
 
 # game/scenes/act1.rpy:506
 translate japanese choice_1_6_3088f924:
@@ -1045,6 +1145,12 @@ translate japanese act1_1_7_680b3ab8:
     # nahida "Three doors, three rooms. Three betrayals. You’ve been carrying them for a long time. I’d rather you didn’t carry them alone anymore."
     nahida "三つの扉、三つの部屋。三つの裏切り。あなたは長いあいだ、それを背負ってきた。もう、ひとりで背負わないでほしいの。"
 
+# game/scenes/act1.rpy:531
+translate japanese act1_1_7_84c1b09c:
+
+    # n "At the back of the annex, the shelves shift. A small door opens in the margin of the world."
+    n "別館の奥で、書棚が動く。世界の余白に、小さな扉がひとつ開いた。"
+
 # game/scenes/act1.rpy:547
 translate japanese act1_1_7_8cf73137:
 
@@ -1062,6 +1168,48 @@ translate japanese act1_1_7_240d908f:
 
     # echo "Then I will regret it with my eyes open."
     echo "なら、目を開けたまま後悔してやるさ。"
+
+# game/scenes/act1.rpy:554
+translate japanese choice_1_7_b427aeb5:
+
+    # echo "How touching. Try not to hold my hand."
+    echo "泣かせるね。僕の手は握るなよ。"
+
+# game/scenes/act1.rpy:555
+translate japanese choice_1_7_71e34e26:
+
+    # wanderer "I wasn’t going to."
+    wanderer "握るつもりはない。"
+
+# game/scenes/act1.rpy:560
+translate japanese choice_1_7_c2c87f2a:
+
+    # n "A page burns anyway."
+    n "それでも、ページは一枚燃える。"
+
+# game/scenes/act1.rpy:561
+translate japanese choice_1_7_09fde4ea:
+
+    # echo "So much for one more night."
+    echo "一晩待った甲斐があったな。"
+
+# game/scenes/act1.rpy:562
+translate japanese choice_1_7_09c6a9fe:
+
+    # wanderer "(quietly) It was worth asking."
+    wanderer "（静かに）頼んでみる価値はあった。"
+
+# game/scenes/act1.rpy:566
+translate japanese choice_1_7_f5173122:
+
+    # echo "(delighted) Well. The scribbler has a spine."
+    echo "（嬉しそうに）へえ。物書きにも度胸があったとはね。"
+
+# game/scenes/act1.rpy:567
+translate japanese choice_1_7_6af56854:
+
+    # wanderer "Don’t sound so pleased. Go after her."
+    wanderer "嬉しそうにするな。早く追いかけろ。"
 
 translate japanese strings:
 
