@@ -41,6 +41,12 @@ translate japanese prologue_0_1_dcae45c9:
     # mc "One word. It needs an ending."
     mc "一語だけ。この文には、結びが要る。"
 
+# game/scenes/prologue.rpy:40
+translate japanese prologue_0_1_6e4abd1c:
+
+    # n "The ink does not dry. It rises."
+    n "インクは乾かない。立ちのぼっていく。"
+
 # game/scenes/prologue.rpy:45
 translate japanese prologue_0_1_7a105ab9:
 
@@ -89,6 +95,12 @@ translate japanese prologue_0_1_5b87769e:
     # echo "I came out of a book, apparently. Don’t look so pleased with yourself, scribbler."
     echo "どうやら本から出てきたらしいね。そう得意げな顔をするな、物書き。"
 
+# game/scenes/prologue.rpy:65
+translate japanese prologue_0_1_c9944d47:
+
+    # n "He turns a full circle. His hand goes to his chest, to the gold feather there, and stays."
+    n "彼はその場でぐるりと一周見回す。手が胸元へ、そこにある金の羽根へと伸び、そのまま動かなくなる。"
+
 # game/scenes/prologue.rpy:68
 translate japanese prologue_0_1_c802efcf:
 
@@ -124,6 +136,12 @@ translate japanese prologue_0_1_887813e5:
 
     # echo "I was dragged out of the dark by a typo."
     echo "この僕が、誤字ひとつで闇から引きずり出されたわけだ。"
+
+# game/scenes/prologue.rpy:77
+translate japanese prologue_0_1_ab1624f6:
+
+    # n "He laughs. It is the laugh of someone who has run out of other options."
+    n "彼は笑った。ほかの選択肢をすべて使い果たした者の笑い方だった。"
 
 # game/scenes/prologue.rpy:80
 translate japanese prologue_0_1_9939ccc8:
@@ -161,6 +179,12 @@ translate japanese prologue_0_1_70d8b7b0:
     # echo "I didn’t ask what your mother called you. It’s what I’m calling you until this gets less ridiculous."
     echo "母親に何と呼ばれていたかなんて訊いてない。この馬鹿げた状況が少しはましになるまで、僕はそう呼ぶ。"
 
+# game/scenes/prologue.rpy:93
+translate japanese prologue_0_1_3050b55f:
+
+    # n "He strides toward the archive door. At the threshold he stops as if he has walked into glass."
+    n "彼は大股で資料館の扉へ向かう。そして敷居のところで、ガラスにぶつかったように立ち止まった。"
+
 # game/scenes/prologue.rpy:101
 translate japanese prologue_0_1_06df5927:
 
@@ -178,6 +202,12 @@ translate japanese prologue_0_1_f2bb9a4b:
 
     # mc "I don’t know! I didn’t know it could do anything!"
     mc "知らないよ！　こんなことができるなんて知らなかったの！"
+
+# game/scenes/prologue.rpy:105
+translate japanese prologue_0_1_0ba737a4:
+
+    # n "You lift the Folio. He takes one step toward you. The threshold lets him cross. He steps back. It stops him."
+    n "フォリオを持ち上げる。彼がこちらへ一歩近づく。敷居は彼を通した。彼が一歩下がる。敷居は彼を止めた。"
 
 # game/scenes/prologue.rpy:110
 translate japanese prologue_0_1_1b0614f2:
@@ -299,11 +329,23 @@ translate japanese prologue_0_2_ac95ba79:
     # echo "And?"
     echo "それで？"
 
+# game/scenes/prologue.rpy:145
+translate japanese prologue_0_2_adf1de07:
+
+    # n "You turn the Folio toward the light. A new line has appeared at the bottom of page eleven, in a hand you do not know."
+    n "フォリオを光のほうへ向ける。十一ページのいちばん下に、新しい一行が現れていた。見覚えのない筆跡で。"
+
 # game/scenes/prologue.rpy:151
 translate japanese prologue_0_2_1e1acd73:
 
     # mc "“Thirty pages. One name will remain.”"
     mc "『三十ページ。残る名は、ひとつ』"
+
+# game/scenes/prologue.rpy:151
+translate japanese prologue_0_2_fd15e040:
+
+    # n "The first light touches the window. The top corner of page one begins to curl, and a fine line of ash drifts up from it."
+    n "朝の最初の光が窓に触れる。一ページ目の上の角が丸まりはじめ、細い灰の筋がふわりと立ちのぼった。"
 
 # game/scenes/prologue.rpy:163
 translate japanese prologue_0_2_20dd67bf:
@@ -317,11 +359,23 @@ translate japanese prologue_0_2_c30c36ff:
     # mc "Something is. I think it just started."
     mc "うん、何かがね。たぶん今、始まったところ。"
 
+# game/scenes/prologue.rpy:165
+translate japanese prologue_0_2_38085edb:
+
+    # n "The door at the far end of the archive opens. Someone stands in it, holding a cup of tea, mid-sip. He is wearing a hat."
+    n "資料館の奥の扉が開く。誰かが立っている。お茶のカップを手に、ちょうどひと口飲みかけたところで。頭には、笠。"
+
 # game/scenes/prologue.rpy:182
 translate japanese prologue_0_2_f056a0e5:
 
     # wanderer "..."
     wanderer "……"
+
+# game/scenes/prologue.rpy:179
+translate japanese prologue_0_2_e0e7d275:
+
+    # n "The cup stops halfway to his mouth."
+    n "カップは、口元へ届く途中で止まった。"
 
 translate japanese strings:
 

@@ -23,6 +23,12 @@ translate tchinese act2_2_1_8c5f7d0b:
     # nahida "If the ink cracks, stop. It means someone is being hurt. I cannot always tell who."
     nahida "墨跡一旦開裂，就停下。那說明有人正在受傷。是誰，我也不總能分辨。"
 
+# game/scenes/act2.rpy:21
+translate tchinese act2_2_1_194f955f:
+
+    # n "Ahead, a wooden veranda emerges from the mist. A hidden mansion, half swallowed by moss and ferns. A single lantern burns inside."
+    n "前方，一道木質迴廊從霧中浮現。那是一座隱秘的宅邸，半掩在青苔與蕨類之間，屋裡只亮著一盞燈。"
+
 # game/scenes/act2.rpy:19
 translate tchinese act2_2_1_4cd73b04:
 
@@ -59,6 +65,12 @@ translate tchinese act2_2_1_be6093e8:
     # echo "I had time."
     echo "反正我有的是時間。"
 
+# game/scenes/act2.rpy:32
+translate tchinese act2_2_1_05a6dccc:
+
+    # n "The Wanderer stops at the last step of the veranda. He does not cross the threshold. His hand rests on the doorframe, white-knuckled."
+    n "流浪者在迴廊的最後一級台階上停住了。他沒有跨過門檻。扶著門框的手，指節發白。"
+
 # game/scenes/act2.rpy:26
 translate tchinese act2_2_1_fc9f6659:
 
@@ -89,11 +101,23 @@ translate tchinese act2_2_1_09822279:
     # n "The Wanderer looks down, as if the step has personally betrayed him."
     n "流浪者低頭看了一眼，彷彿這級台階親自背叛了他。"
 
+# game/scenes/act2.rpy:40
+translate tchinese act2_2_1_d2143ae8:
+
+    # n "The Echo walks in. You follow."
+    n "回響走了進去。你跟在後面。"
+
 # game/scenes/act2.rpy:42
 translate tchinese act2_2_2_7a6c7140:
 
     # echo "(very quiet) Hm. They made me smaller than I remember."
     echo "（聲音極輕）呵。他們把我做得比我記得的還小。"
+
+# game/scenes/act2.rpy:52
+translate tchinese act2_2_2_b48f523f:
+
+    # n "Footsteps. The screens slide open. Two women enter. One in purple and silver, her expression a grief held very still. The other in white and red, ears forward, a small curve to her mouth."
+    n "腳步聲。紙門滑開，兩名女子走了進來。一個身著紫與銀，臉上的悲傷被按得紋絲不動；另一個身著白與紅，狐耳前傾，唇邊噙著一點笑意。"
 
 # game/scenes/act2.rpy:48
 translate tchinese act2_2_2_15948a3e:
@@ -136,6 +160,12 @@ translate tchinese act2_2_2_4ef084ad:
 
     # miko "No. But it will be his problem if you leave him here."
     miko "確實不是。可你若把他扔在這裡，那就成了他的麻煩。"
+
+# game/scenes/act2.rpy:69
+translate tchinese act2_2_2_e878318c:
+
+    # n "Ei kneels. Her hand hovers over the puppet’s face and does not touch it."
+    n "影跪了下來。她的手懸在人偶的臉上方，沒有落下。"
 
 # game/scenes/act2.rpy:61
 translate tchinese act2_2_2_603e02cd:
@@ -185,6 +215,12 @@ translate tchinese act2_2_2_260fc443:
     # ei "(a long breath) Then he will have rest."
     ei "（長長吐出一口氣）那他便得以安歇。"
 
+# game/scenes/act2.rpy:80
+translate tchinese act2_2_2_d7855142:
+
+    # n "She takes a small gold feather from her sleeve and presses it into the sleeper’s hand. His fingers curl around it without waking."
+    n "她從袖中取出一根小小的金羽毛，按進沉睡者的手心。他沒有醒，手指卻蜷起來，握住了它。"
+
 # game/scenes/act2.rpy:72
 translate tchinese act2_2_2_777f4fee:
 
@@ -208,6 +244,12 @@ translate tchinese act2_2_2_b41ea8b2:
 
     # ei "I hope he never has to wonder."
     ei "但願他永遠不必去想。"
+
+# game/scenes/act2.rpy:90
+translate tchinese act2_2_2_4ced1ceb:
+
+    # n "The ink on the floor splits: a hairline crack running toward the Echo’s feet."
+    n "地上的墨跡裂開了，一道髮絲般的細紋直奔回響腳下。"
 
 # game/scenes/act2.rpy:82
 translate tchinese act2_2_2_43f9afba:
@@ -334,6 +376,12 @@ translate tchinese act2_2_3_ccfc98a7:
 
     # wanderer "It made me angrier. Then it made me feel stupid for being angry. Neither was fair to him."
     wanderer "看完只是更火大。然後又覺得為這個發火的自己很蠢。哪一種對他都不公平。"
+
+# game/scenes/act2.rpy:145
+translate tchinese act2_2_3_9ec64891:
+
+    # n "He finally steps inside, one pace, and then stops."
+    n "他終於往裡走了一步，又停下了。"
 
 # game/scenes/act2.rpy:129
 translate tchinese act2_2_3_e3b626d2:
@@ -623,12 +671,23 @@ translate tchinese act2_2_4_228e2019:
     # n "The Folio lies open between you. Its next page smells faintly of iron and salt. Nobody reaches for it until the rain changes direction."
     n "書冊攤開在你們之間。下一頁隱約透出鐵與鹽的氣味。直到雨換了方向，才有人伸手去碰它。"
 
+# game/scenes/act2.rpy:264
+translate tchinese act2_2_4_8edd57b9:
+
+    # n "Two students whisper at a window."
+    n "兩個學生在窗邊竊竊私語。"
 
 # game/scenes/act2.rpy:229
 translate tchinese act2_2_4_125652fa:
 
     # student "...a Fatui doctor. Asking about old Irminsul records. Nobody’s seen his face."
     student "……說是愚人眾的一個博士。在打聽世界樹的舊紀錄。誰都沒見過他的臉。"
+
+# game/scenes/act2.rpy:268
+translate tchinese act2_2_4_2634af11:
+
+    # n "The Wanderer stops. His cup taps the sill once; he sets it down before it can slip."
+    n "流浪者停下腳步。茶杯在窗台上輕磕了一下，他趕在脫手之前把它放下了。"
 
 # game/scenes/act2.rpy:231
 translate tchinese act2_2_4_b940f708:
@@ -648,11 +707,23 @@ translate tchinese act2_2_4_56b1592a:
     # wanderer "Then stop repeating it in the corridor."
     wanderer "那就別在走廊裡傳了。"
 
+# game/scenes/act2.rpy:274
+translate tchinese act2_2_4_71f28ab5:
+
+    # n "He walks on before the student can answer. He has not looked at either of you."
+    n "不等學生回答，他就走開了。從頭到尾，他沒有看你們兩個一眼。"
+
 # game/scenes/act2.rpy:243
 translate tchinese act2_2_5_f17cf739:
 
     # nahida "(voice only) This is the second room."
     nahida "（只有聲音）這是第二個房間。"
+
+# game/scenes/act2.rpy:288
+translate tchinese act2_2_5_3e75c4d5:
+
+    # n "Behind you, the Wanderer takes one step across the doorway. Then a second. Then stops."
+    n "在你們身後，流浪者跨過門口，邁出一步。又一步。然後停住了。"
 
 # game/scenes/act2.rpy:245
 translate tchinese act2_2_5_08f010f3:
@@ -678,11 +749,23 @@ translate tchinese act2_2_5_91370bbb:
     # echo "I’m saying it so you don’t have to pretend you’re fine."
     echo "我說出來，是省得你還要裝作沒事。"
 
+# game/scenes/act2.rpy:299
+translate tchinese act2_2_6_f238ee47:
+
+    # n "A man with a tied-back topknot and a worn yoriki’s coat leads a barefoot puppet into the yard. A red feather is stitched into his collar."
+    n "一個束著髮髻、穿著舊與力外褂的男人，領著一個赤腳的人偶走進工場。他的領口縫著一根紅色羽毛。"
+
 # game/scenes/act2.rpy:256
 translate tchinese act2_2_6_45c20a78:
 
     # katsuragi "Found him wandering by the shore. No name, no people. Poor thing doesn’t even know where he’s from."
     katsuragi "在海邊撿到的，一個人到處亂晃。沒名字，也沒親人。可憐的孩子，連自己從哪裡來都不知道。"
+
+# game/scenes/act2.rpy:301
+translate tchinese act2_2_6_4118de79:
+
+    # n "His smile stays in place until the workers turn away."
+    n "直到工人們轉過身去，他臉上的笑才收了起來。"
 
 # game/scenes/act2.rpy:258
 translate tchinese act2_2_6_74aa06b6:
@@ -714,6 +797,12 @@ translate tchinese act2_2_6_f53b7aa8:
     # katsuragi "No. It isn’t."
     katsuragi "是啊。不算。"
 
+# game/scenes/act2.rpy:307
+translate tchinese act2_2_6_dd5268c3:
+
+    # n "The puppet nods. He does not understand. He holds the feather close to his chest."
+    n "人偶點點頭。他並不明白，只是把羽毛緊緊貼在胸口。"
+
 # game/scenes/act2.rpy:270
 translate tchinese act2_2_6_8d8a4a2d:
 
@@ -725,6 +814,12 @@ translate tchinese act2_2_6_507b2685:
 
     # worker2 "Look at the hat. Look at the feet."
     worker2 "瞧那頂帽子。再瞧那雙光腳。"
+
+# game/scenes/act2.rpy:316
+translate tchinese act2_2_6_3941bc02:
+
+    # n "A broad-shouldered smith with a scarred forearm shoves a hammer into the puppet’s hands."
+    n "一個肩膀寬闊、前臂帶疤的鐵匠，把一柄錘子塞進了人偶手裡。"
 
 # game/scenes/act2.rpy:273
 translate tchinese act2_2_6_a5d5fb60:
@@ -774,6 +869,12 @@ translate tchinese act2_2_7_081416de:
     # niwa "(shouting over the music) Kabukimono! Show them how a wanderer dances!"
     niwa "（扯著嗓子壓過樂聲）傾奇者！跳一段，讓他們瞧瞧流浪的人是怎麼跳舞的！"
 
+# game/scenes/act2.rpy:341
+translate tchinese act2_2_7_16311d9a:
+
+    # n "Beside you, the Echo’s foot is tapping the beat. He has not noticed."
+    n "在你身旁，回響的腳正跟著拍子輕點。他自己還沒發覺。"
+
 # game/scenes/act2.rpy:308
 translate tchinese act2_2_7_eaf408a4:
 
@@ -791,6 +892,12 @@ translate tchinese act2_2_7_22973294:
 
     # echo "I was. (He laughs, then doesn’t.) That’s the problem with it."
     echo "是啊。（他笑了一下，又笑不出來了。）問題就出在這裡。"
+
+# game/scenes/act2.rpy:370
+translate tchinese act2_2_7_992bac47:
+
+    # n "He notices. He looks at your foot. He looks away. His own does not stop."
+    n "他發覺了。他看了看你的腳，又移開了目光。他自己的腳卻沒停。"
 
 # game/scenes/act2.rpy:322
 translate tchinese act2_2_8_581aaeb6:
@@ -810,6 +917,12 @@ translate tchinese act2_2_8_41a8bbb4:
     # escher "Skepticism is healthy. Try it first. I’ll stay as long as you like."
     escher "懷疑精神很健康。先試試看。您想讓我待多久，我就待多久。"
 
+# game/scenes/act2.rpy:384
+translate tchinese act2_2_8_0d3c8cd0:
+
+    # n "The Wanderer, two paces inside the door, goes gray."
+    n "流浪者進門才兩步，臉色一下子灰了。"
+
 # game/scenes/act2.rpy:326
 translate tchinese act2_2_8_38f2eaba:
 
@@ -828,11 +941,23 @@ translate tchinese act2_2_8_670b8833:
     # wanderer "Look at his hands. Watch how he takes notes."
     wanderer "看他的手。看他記筆記的樣子。"
 
+# game/scenes/act2.rpy:388
+translate tchinese act2_2_8_67429f5c:
+
+    # n "Escher smiles at a worker. The smile is the exact shape of a man examining a specimen."
+    n "埃舍爾朝一名工人微笑。那笑容，和一個人端詳標本時的神情分毫不差。"
+
 # game/scenes/act2.rpy:340
 translate tchinese act2_2_9_9a7c77ba:
 
     # n "The crystal marrow is the remains of a serpent. It was never going to burn clean."
     n "晶化骨髓是大蛇的遺骸。它從一開始就不可能燒得乾淨。"
+
+# game/scenes/act2.rpy:400
+translate tchinese act2_2_9_dcf91130:
+
+    # n "The puppet runs along the cots, bare feet gone black with soot. He is carrying a bundle of wet cloth."
+    n "人偶在一排排病榻間奔跑，赤著的雙腳被煤煙染得漆黑，懷裡抱著一捆濕布。"
 
 # game/scenes/act2.rpy:342
 translate tchinese act2_2_9_1a99397d:
@@ -869,6 +994,12 @@ translate tchinese act2_2_9_0c9504bd:
 
     # miko "I never lie about help. I only lie about how long it takes."
     miko "幫不幫忙，我從不說謊。我只在「要多久」這件事上說謊。"
+
+# game/scenes/act2.rpy:418
+translate tchinese act2_2_9_2a7b3c4f:
+
+    # n "The Echo, watching, makes a tiny sound that is nearly a laugh."
+    n "一旁看著的回響發出極輕的一聲，差一點就是笑了。"
 
 # game/scenes/act2.rpy:356
 translate tchinese act2_2_9_eb7e1693:
@@ -918,17 +1049,35 @@ translate tchinese act2_2_10_f41fa653:
     # escher "People say a great many things when they want to comfort someone."
     escher "人想安慰別人的時候，什麼話都說得出口。"
 
+# game/scenes/act2.rpy:437
+translate tchinese act2_2_10_20c2fb5c:
+
+    # n "A wooden box is pressed into the puppet’s hands."
+    n "一個木匣被塞進了人偶手裡。"
+
 # game/scenes/act2.rpy:373
 translate tchinese act2_2_10_8cc63f52:
 
     # escher "The furnace needs purging. Take this to the heart of it. You’re the only one who can survive it."
     escher "爐心需要淨化。把這個送到爐心深處去。只有你能活著出來。"
 
+# game/scenes/act2.rpy:444
+translate tchinese act2_2_10_4cb5123c:
+
+    # n "He comes out. He is alive. The box is open. Inside lies a small, withered, human heart."
+    n "他出來了。他還活著。匣子開著，裡面是一顆小小的、乾癟的人心。"
+
 # game/scenes/act2.rpy:380
 translate tchinese act2_2_10_90e72933:
 
     # escher "(softly) From a man Niwa killed. For you. He knew what you wanted."
     escher "（輕聲）丹羽殺了一個人，從他身上取的。給你的。他知道你想要什麼。"
+
+# game/scenes/act2.rpy:446
+translate tchinese act2_2_10_bbd81504:
+
+    # n "The puppet drops the box. He throws the heart as far as he can. Then he runs."
+    n "人偶丟下匣子，用盡全力把那顆心遠遠扔了出去。然後，他逃走了。"
 
 # game/scenes/act2.rpy:382
 translate tchinese act2_2_10_f1345bdd:
@@ -942,11 +1091,23 @@ translate tchinese act2_2_10_9781e710:
     # echo "I have thought about it for five hundred years. He left. He left me a heart in a box and he left."
     echo "這件事，我想了五百年。他走了。他把一顆心裝在匣子裡留給我，然後就走了。"
 
+# game/scenes/act2.rpy:458
+translate tchinese act2_2_11_81b1d38b:
+
+    # n "The red fades. The ink on the page turns white, then silver. The warping stops. Everything is suddenly, painfully clear."
+    n "紅色褪去。書頁上的墨跡變白，又變成銀色。扭曲停止了。一切忽然清晰起來，清晰得令人作痛。"
+
 # game/scenes/act2.rpy:393
 translate tchinese act2_2_11_2ad763c9:
 
     # niwa "(to himself) If I go into the heart of it, I can hold it steady. Long enough. Just long enough."
     niwa "（自言自語）只要我進到爐心裡，就能把它穩住。撐得夠久就行。只要夠久。"
+
+# game/scenes/act2.rpy:462
+translate tchinese act2_2_11_0a9d9fca:
+
+    # n "He sets his hand against the device. A second shadow falls across the floor. Escher, in the doorway, glasses catching the light."
+    n "他把手按在裝置上。第二道影子落在地上。埃舍爾站在門口，鏡片上閃著光。"
 
 # game/scenes/act2.rpy:395
 translate tchinese act2_2_11_ce1d156e:
@@ -954,11 +1115,29 @@ translate tchinese act2_2_11_ce1d156e:
     # escher "That is a very generous plan, Niwa. Unfortunately I need your heart more than your courage."
     escher "真是慷慨的計畫啊，丹羽。可惜，比起您的勇氣，我更需要您的心臟。"
 
+# game/scenes/act2.rpy:464
+translate tchinese act2_2_11_9edba637:
+
+    # n "The light goes out of the room."
+    n "屋裡的光熄滅了。"
+
+# game/scenes/act2.rpy:468
+translate tchinese act2_2_11_3742047e:
+
+    # n "Later. Niwa’s workbench, the hammer still on it. A scrap of paper under the hammer."
+    n "後來。丹羽的工作台，錘子還在上面。錘子底下壓著一張紙片。"
+
 # game/scenes/act2.rpy:403
 translate tchinese act2_2_11_4f17cd7b:
 
     # echo "..."
     echo "……"
+
+# game/scenes/act2.rpy:473
+translate tchinese act2_2_11_3e4e67d1:
+
+    # n "The Echo doesn’t move. He doesn’t speak. The ink at his feet begins to crack."
+    n "回響沒有動，也沒有說話。他腳下的墨跡開始開裂。"
 
 # game/scenes/act2.rpy:405
 translate tchinese act2_2_11_19e16aa0:
@@ -978,11 +1157,23 @@ translate tchinese act2_2_11_831d25e3:
     # echo "I spent five centuries hating a man who was going to give his life and I... I hated him. I hated his family. I broke his bloodline’s school with my own hands."
     echo "那個人本打算捨出自己的命，而我恨了他整整五百年，我……我恨他。恨他的家人。我親手毀了他一脈相傳的流派。"
 
+# game/scenes/act2.rpy:482
+translate tchinese act2_2_11_830d1be6:
+
+    # n "He turns on the Folio. His hand shoots toward the open page, not to touch it. To tear it out."
+    n "他猛地轉向書冊，伸手抓向攤開的那一頁。不是要碰它，而是要把它撕下來。"
+
 # game/scenes/act2.rpy:409
 translate tchinese act2_2_11_3648c784:
 
     # echo "Take it back. Strike it. Strike the whole name. If it’s me, if it’s all me, then take me out of it—"
     echo "收回去。劃掉。把整個名字都劃掉。如果是我，如果全都是我，那就把我從裡面抹掉——"
+
+# game/scenes/act2.rpy:484
+translate tchinese act2_2_11_7d094973:
+
+    # n "The ink around him splits with a sound like a bell cracking."
+    n "他周圍的墨跡驟然裂開，聲如鐘碎。"
 
 # game/scenes/act2.rpy:428
 translate tchinese act2_2_11_3708647f:
@@ -1020,6 +1211,12 @@ translate tchinese act2_2_11_e7e4feb7:
     # echo "You held me still."
     echo "你……把我定住了。"
 
+# game/scenes/act2.rpy:516
+translate tchinese act2_2_11_101a4851:
+
+    # n "You step back. The Wanderer crosses the threshold completely, for the first time."
+    n "你退後一步。流浪者第一次完完全全地跨過了門檻。"
+
 # game/scenes/act2.rpy:439
 translate tchinese act2_2_11_8b4946e3:
 
@@ -1049,6 +1246,12 @@ translate tchinese act2_2_11_ad15cac8:
 
     # wanderer "I don’t know. I’m still looking for that. But I can tell you the answer isn’t going away."
     wanderer "不知道。我還在找。但我可以告訴你：答案不是消失。"
+
+# game/scenes/act2.rpy:528
+translate tchinese act2_2_11_da307600:
+
+    # n "The Echo’s knees go. The Wanderer goes down with him, one hand still around his arm. The ink beneath them steadies."
+    n "回響雙膝一軟。流浪者隨他一起跪倒，一隻手仍抓著他的手臂。他們身下的墨跡漸漸平息。"
 
 # game/scenes/act2.rpy:454
 translate tchinese act2_2_12_a094f93e:
@@ -1104,12 +1307,17 @@ translate tchinese act2_2_12_0ccf539a:
     # mc "Into a furnace, apparently."
     mc "看樣子，火爐我都跟你進過了。"
 
-
 # game/scenes/act2.rpy:489
 translate tchinese act2_2_13_c4a55033:
 
     # nahida "(voice only) The third room is the smallest. I’m sorry for that."
     nahida "（只有聲音）第三個房間最小。這一點，我很抱歉。"
+
+# game/scenes/act2.rpy:582
+translate tchinese act2_2_13_ea90bc32:
+
+    # n "This time the Wanderer does not stop at the door. He walks through and falls into step beside the Echo, not touching him, close enough to."
+    n "這一次，流浪者沒有在門口停下。他徑直走了進來，與回響並肩而行，沒有碰到他，卻近得隨時可以碰到。"
 
 # game/scenes/act2.rpy:491
 translate tchinese act2_2_13_2884e696:
@@ -1135,6 +1343,12 @@ translate tchinese act2_2_13_2b6096a0:
     # wanderer "...Perhaps."
     wanderer "……也許吧。"
 
+# game/scenes/act2.rpy:596
+translate tchinese act2_2_14_2bc9fe82:
+
+    # n "A boy of about eight sits propped against pillows, wrapped in a blanket twice his size. A barefoot puppet is trying, and failing, to cook rice."
+    n "一個八歲左右的男孩靠著枕頭，裹在比他大出一倍的毯子裡。一個赤腳的人偶正在努力煮飯，卻怎麼也煮不好。"
+
 # game/scenes/act2.rpy:503
 translate tchinese act2_2_14_284f1721:
 
@@ -1159,6 +1373,12 @@ translate tchinese act2_2_14_204e78d4:
     # puppet "I thought it would help."
     puppet "我以為多加點會好一些。"
 
+# game/scenes/act2.rpy:601
+translate tchinese act2_2_14_6d7da2c7:
+
+    # n "The boy laughs, and the laugh turns into a cough. The puppet is at his side before it ends."
+    n "男孩笑了，笑聲變成了咳嗽。咳聲還沒停，人偶已經守在他身邊。"
+
 # game/scenes/act2.rpy:508
 translate tchinese act2_2_14_cfa4a838:
 
@@ -1182,6 +1402,12 @@ translate tchinese act2_2_14_0d3b20c9:
 
     # echo "I never corrected him."
     echo "我從沒糾正過他。"
+
+# game/scenes/act2.rpy:612
+translate tchinese act2_2_14_a37ae16b:
+
+    # n "Inside, the boy has stopped coughing. He pulls a crumpled paper from under his pillow and holds it up."
+    n "屋裡，男孩不咳了。他從枕頭底下抽出一張皺巴巴的紙，舉了起來。"
 
 # game/scenes/act2.rpy:513
 translate tchinese act2_2_14_3d9c98a5:
@@ -1219,11 +1445,23 @@ translate tchinese act2_2_14_982f6c6c:
     # boy "You’re doing it right now, Kabu."
     boy "你現在就在當啊，阿傾。"
 
+# game/scenes/act2.rpy:622
+translate tchinese act2_2_14_eedbc854:
+
+    # n "He holds out a small hand, little finger crooked."
+    n "他伸出一隻小手，彎著小指。"
+
 # game/scenes/act2.rpy:523
 translate tchinese act2_2_14_dd0ddd45:
 
     # boy "Promise. We’ll live together. Always."
     boy "打勾勾。我們要一直住在一起。永遠。"
+
+# game/scenes/act2.rpy:624
+translate tchinese act2_2_14_40fdaa85:
+
+    # n "The puppet stares at the finger. After a long moment, he hooks his own around it."
+    n "人偶盯著那根小指。過了許久，他伸出自己的小指，勾了上去。"
 
 # game/scenes/act2.rpy:528
 translate tchinese act2_2_14_39797d30:
@@ -1242,6 +1480,18 @@ translate tchinese act2_2_15_3718289d:
 
     # echo "I came back on the sixth night."
     echo "第六天夜裡，我回來了。"
+
+# game/scenes/act2.rpy:641
+translate tchinese act2_2_15_231610a5:
+
+    # n "The puppet stands in the doorway, holding the satchel. He doesn’t come in."
+    n "人偶站在門口，手裡緊抓著藥草袋。他沒有進來。"
+
+# game/scenes/act2.rpy:645
+translate tchinese act2_2_15_1d132b91:
+
+    # n "The ink around the puppet cracks. Then the ink around the Echo cracks. They are the same crack."
+    n "人偶周圍的墨跡裂開了。接著，回響周圍的墨跡也裂開了。那是同一道裂痕。"
 
 # game/scenes/act2.rpy:546
 translate tchinese act2_2_15_0e14e763:
@@ -1266,6 +1516,12 @@ translate tchinese act2_2_15_ce209c11:
 
     # echo "There was nobody to blame. I looked anyway. I kept looking long after I knew there was no one."
     echo "沒有誰可以怪。我還是去找了。明知道找不到，我還是一直找，找了很久很久。"
+
+# game/scenes/act2.rpy:668
+translate tchinese act2_2_15_771dcb1b:
+
+    # n "You stay. The crack stops at your feet. It does not close, but it stops."
+    n "你留了下來。裂痕在你腳邊停住了。它沒有合攏，但它停住了。"
 
 # game/scenes/act2.rpy:567
 translate tchinese act2_2_15_d11d7275:
@@ -1375,6 +1631,12 @@ translate tchinese act2_2_16_051e24cb:
     # echo "(a pause) ...Plain. Fine. Plain I can believe."
     echo "（停頓）……平實。好。平實的話，我信得過。"
 
+# game/scenes/act2.rpy:723
+translate tchinese act2_2_16_4446732c:
+
+    # n "He looks at the finger the way one looks at a snake, or a gift. He doesn’t take it."
+    n "他看著那根小指，像在看一條蛇，又像在看一份禮物。他沒有勾上去。"
+
 # game/scenes/act2.rpy:611
 translate tchinese act2_2_16_5249998d:
 
@@ -1398,6 +1660,12 @@ translate tchinese act2_2_16_e0f1b977:
 
     # wanderer "...Both of us. Fine."
     wanderer "……我們倆。好。"
+
+# game/scenes/act2.rpy:743
+translate tchinese act2_2_17_32115813:
+
+    # n "The Echo takes the cup. No sugar. He drinks it all the way down."
+    n "回響接過茶杯。沒加糖。他一口氣喝到了底。"
 
 # game/scenes/act2.rpy:626
 translate tchinese act2_2_17_d138a76b:
@@ -1423,6 +1691,24 @@ translate tchinese act2_2_17_9982d95b:
     # echo "It’s... acceptable."
     echo "尚……可入口。"
 
+# game/scenes/act2.rpy:752
+translate tchinese act2_2_17_bb750da6:
+
+    # n "The Wanderer almost smiles. He catches himself. He doesn’t catch himself soon enough."
+    n "流浪者差點笑出來。他趕緊忍住，可惜慢了一拍。"
+
+# game/scenes/act2.rpy:753
+translate tchinese act2_2_17_e711c8c5:
+
+    # n "The Folio lies on the table between the cups. You turn it to the contents page. Three headings in clear ink: The Pavilion. Tatarasuna. The Boy."
+    n "書冊躺在茶杯之間。你把它翻到目錄頁。三個標題，墨色清晰：借景之館。踏韝砂。少年。"
+
+# game/scenes/act2.rpy:754
+translate tchinese act2_2_17_34408417:
+
+    # n "And below them, a fourth line. The ink is pale, almost invisible. There is no title. Just a page number: 30."
+    n "它們下面，還有第四行。墨色極淡，幾乎看不見。沒有標題，只有一個頁碼：30。"
+
 # game/scenes/act2.rpy:633
 translate tchinese act2_2_17_5fb029a9:
 
@@ -1435,12 +1721,17 @@ translate tchinese act2_2_17_4e9e31a3:
     # nahida "I’m afraid that one is not mine to write."
     nahida "恐怕那一頁，不該由我來寫。"
 
+# game/scenes/act2.rpy:761
+translate tchinese act2_2_17_6ee52e4b:
+
+    # n "She looks at you."
+    n "她看向你。"
+
 # game/scenes/act2.rpy:636
 translate tchinese act2_2_17_79cbcb00:
 
     # nahida "And the Doctor is in Sumeru City. He asked for the archive by name."
     nahida "還有，博士已經到了須彌城。他點名要找檔案館。"
-
 
 translate tchinese strings:
 

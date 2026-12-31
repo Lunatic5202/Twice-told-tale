@@ -1,4 +1,10 @@
 ﻿
+# game/scenes/act3.rpy:16
+translate japanese act3_3_1_a6a93d81:
+
+    # n "The Wanderer is walking half a step ahead of you. The Echo is a shade at your shoulder, visible only as a tint in the air where he stands."
+    n "放浪者は半歩先を歩いている。残響は肩のそばの影。立っているあたりの空気がかすかに色づいていることで、そこにいるとわかるだけだ。"
+
 # game/scenes/act3.rpy:13
 translate japanese act3_3_1_487b08ac:
 
@@ -36,6 +42,12 @@ translate japanese act3_3_1_1d369f07:
     echo "あるいは、見つけたと思わせたいか。どちらにせよ、先に入るなよ。"
 
 # game/scenes/act3.rpy:23
+translate japanese act3_3_1_9a35eab8:
+
+    # n "A courier in a gray coat crosses the plaza and presses a small flat case into your hands before you can step away. He is gone into the crowd by the time you look up."
+    n "灰色の外套を着た使いの男が広場を横切り、よける間もなく、小さな平たい箱を手に押しつけてくる。顔を上げたときには、もう人混みに消えていた。"
+
+# game/scenes/act3.rpy:23
 translate japanese act3_3_1_909cd867:
 
     # wanderer "Don’t."
@@ -46,6 +58,12 @@ translate japanese act3_3_1_7b23a23c:
 
     # echo "(softly) Open it."
     echo "（そっと）開けろ。"
+
+# game/scenes/act3.rpy:43
+translate japanese act3_3_1_ce803320:
+
+    # n "You hold it between the three of you. The brass clicks."
+    n "三人のあいだで箱を持つ。真鍮の留め金が、かちりと鳴った。"
 
 # game/scenes/act3.rpy:44
 translate japanese act3_3_1_ade416f1:
@@ -59,12 +77,17 @@ translate japanese act3_3_1_42726767:
     # wanderer "Then we don’t leave it in his hands."
     wanderer "なら、あいつの手に預けておくわけにはいかないな。"
 
-
 # game/scenes/act3.rpy:48
 translate japanese act3_3_1_ed37e38b:
 
     # wanderer "(taking it, surprised) ...Thank you."
     wanderer "（受け取り、驚いたように）……ありがとう。"
+
+# game/scenes/act3.rpy:53
+translate japanese act3_3_1_14b529e7:
+
+    # n "He opens it with two fingers, as one handles something dead."
+    n "彼は二本の指でそれを開ける。死んだものを扱うような手つきで。"
 
 # game/scenes/act3.rpy:54
 translate japanese act3_3_1_ade416f1_1:
@@ -78,6 +101,17 @@ translate japanese act3_3_1_d04d8741:
     # wanderer "I know. I’m not taking it from you."
     wanderer "わかってる。君から取り上げるつもりはない。"
 
+# game/scenes/act3.rpy:65
+translate japanese act3_3_1_ba388630:
+
+    # n "Behind the pillar the latch pops easily. You’re alone with it for four seconds."
+    n "柱の陰で、留め金はあっけなく外れた。四秒間、それとふたりきりになる。"
+
+# game/scenes/act3.rpy:67
+translate japanese act3_3_1_5ea54cb0:
+
+    # n "It is cold, and in the middle of it hangs a tiny captive electric glow."
+    n "冷たい。その真ん中に、囚われた小さな雷の光が浮かんでいる。"
 
 # game/scenes/act3.rpy:62
 translate japanese act3_3_1_7b66b21a:
@@ -97,6 +131,11 @@ translate japanese act3_3_1_6e747790:
     # echo "(a sound that is almost a laugh) Don’t. Don’t make it ours now."
     echo "（笑い声になりかけた音を漏らして）やめろ。今さら『僕たちの』にするな。"
 
+# game/scenes/act3.rpy:78
+translate japanese act3_3_1_574863e0:
+
+    # n "A note lies folded beneath it."
+    n "その下に、畳まれた書き置きがあった。"
 
 # game/scenes/act3.rpy:76
 translate japanese act3_3_2_a50ea3a2:
@@ -139,6 +178,12 @@ translate japanese act3_3_2_7a4d4285:
 
     # nahida "And then he’ll make a thousand of them."
     nahida "それで、同じものを千冊作るわ。"
+
+# game/scenes/act3.rpy:101
+translate japanese act3_3_2_a518fb4a:
+
+    # n "Nobody speaks."
+    n "誰も口をきかない。"
 
 # game/scenes/act3.rpy:84
 translate japanese act3_3_2_30c81ba7:
@@ -205,7 +250,6 @@ translate japanese act3_3_2_9e8d72ea:
 
     # mc "I won’t ask you to be anyone else."
     mc "ほかの誰かになれなんて、言わないから。"
-
 
 # game/scenes/act3.rpy:133
 translate japanese act3_3_2b_5d0e6155:
@@ -357,7 +401,6 @@ translate japanese act3_3_2b_0bb35c82:
     # echo "And yet it sounds like something I would have said."
     echo "なのに、いかにも僕が言いそうな台詞だ。"
 
-
 # game/scenes/act3.rpy:182
 translate japanese act3_3_3_b32da5df:
 
@@ -382,6 +425,11 @@ translate japanese act3_3_3_99fe05d1:
     # dottore "I’m looking at the room. You happen to be the most interesting thing missing from it."
     dottore "部屋を見ているだけですよ。この部屋に欠けているもののうち、たまたまあなたが一番興味深い、というだけで。"
 
+# game/scenes/act3.rpy:220
+translate japanese act3_3_3_0f0209c9:
+
+    # n "He smiles. The smile goes nowhere near his eyes."
+    n "彼は微笑む。その笑みは、目の近くにすら届いていない。"
 
 # game/scenes/act3.rpy:190
 translate japanese act3_3_3_bcba07cd:
@@ -412,6 +460,12 @@ translate japanese act3_3_3_2693c5ce:
 
     # dottore "That does tend to shorten negotiations."
     dottore "ええ。私に会ったことのある方とは、たいてい交渉が短く済みます。"
+
+# game/scenes/act3.rpy:228
+translate japanese act3_3_3_5766d882:
+
+    # n "He takes a slim vial from his pocket and sets it on the glass table. It glows a pale gold."
+    n "彼はポケットから細い小瓶を取り出し、ガラスのテーブルに置く。中身は淡い金色に光っている。"
 
 # game/scenes/act3.rpy:196
 translate japanese act3_3_3_56bbc9c9:
@@ -485,6 +539,18 @@ translate japanese act3_3_3_75c15bbf:
     # echo "I understand you want me to stop answering back."
     echo "わかったのは、僕に口答えをやめさせたいってことだけだ。"
 
+# game/scenes/act3.rpy:244
+translate japanese act3_3_3_52b99481:
+
+    # n "The Echo’s voice has gone thin. The Wanderer’s hand has tightened on his own sleeve."
+    n "残響の声は、か細くなっていた。放浪者の手が、自分の袖を握りしめている。"
+
+# game/scenes/act3.rpy:245
+translate japanese act3_3_3_4916b5cf:
+
+    # n "They both look at you."
+    n "ふたりとも、こちらを見る。"
+
 # game/scenes/act3.rpy:234
 translate japanese act3_3_3_58d284fe:
 
@@ -514,6 +580,12 @@ translate japanese act3_3_3_d87c1f29:
 
     # echo "(a long beat) ...And I’d like to keep my seat at the table. Small as it is."
     echo "（長い沈黙のあと）……それと、僕はこの食卓の席を手放す気はない。小さな席でもね。"
+
+# game/scenes/act3.rpy:277
+translate japanese act3_3_3_86a127fa:
+
+    # n "The vial is warm against your palm. The Doctor’s smile deepens."
+    n "小瓶は手のひらに温かい。博士の笑みが深くなる。"
 
 # game/scenes/act3.rpy:245
 translate japanese act3_3_3_dc91d539:
@@ -587,7 +659,6 @@ translate japanese act3_3_4_68ec10d7:
     # mc "I don't."
     mc "させない。"
 
-
 # game/scenes/act3.rpy:275
 translate japanese act3_3_4_b87f1ef1:
 
@@ -642,11 +713,23 @@ translate japanese act3_3_4_37e48ed7:
     # echo "I know what he does. I remember the part he leaves out when he tells the story."
     echo "あいつのやり口は知ってる。あいつが話すとき、いつも省く部分を、僕は覚えてるんだ。"
 
+# game/scenes/act3.rpy:319
+translate japanese act3_3_4_91bad136:
+
+    # n "The glass cube’s walls begin to hum."
+    n "ガラスの立方体の壁が、低く唸りはじめた。"
+
 # game/scenes/act3.rpy:306
 translate japanese act3_3_4_d436e537:
 
     # dottore "Then we wait. I’m very good at waiting. It is, I believe, the one trait the two of us share."
     dottore "では、待ちましょう。待つのは得意でしてね。私とあなたが共有する、おそらく唯一の性分です。"
+
+# game/scenes/act3.rpy:349
+translate japanese act3_3_4_e431b23f:
+
+    # n "Dottore examines the page against the light for four full seconds."
+    n "ドットーレは、そのページをたっぷり四秒かけて光に透かし、検分した。"
 
 # game/scenes/act3.rpy:309
 translate japanese act3_3_4_b209b00d:
@@ -654,11 +737,23 @@ translate japanese act3_3_4_b209b00d:
     # dottore "(with something like admiration) ...Clever. Not enough. But clever."
     dottore "（感嘆に近い声で）……お見事。足りませんが、お見事です。"
 
+# game/scenes/act3.rpy:352
+translate japanese act3_3_4_d3a485c5:
+
+    # n "The word flares; hairline cracks race across the glass, then stop at the frame."
+    n "言葉が燃え上がる。細いひびがガラスじゅうを駆け巡り、枠のところで止まった。"
+
 # game/scenes/act3.rpy:315
 translate japanese act3_3_4_5f5751be:
 
     # dottore "A lovely attempt. The glass is still stronger than one word. For now."
     dottore "素敵な試みでした。ですが、ガラスはまだ一語よりも強い。今のところは。"
+
+# game/scenes/act3.rpy:363
+translate japanese act3_3_4_0994a1e2:
+
+    # n "The Folio slides through the slot. The Doctor takes it, but keeps it within sight."
+    n "フォリオが投入口を滑り抜ける。博士はそれを手に取ったが、こちらから見えるところに置いたままにした。"
 
 # game/scenes/act3.rpy:319
 translate japanese act3_3_4_f4d5eab4:
@@ -702,6 +797,24 @@ translate japanese act3_3_5_ef6831c5:
     # n "The Echo stares at him through the glass. Then he puts his palm against it, fingers spread. The Wanderer matches him from the other side."
     n "残響はガラス越しに彼を見つめる。それから指を広げ、手のひらをガラスに押し当てた。向こう側から、放浪者が同じように手を重ねる。"
 
+# game/scenes/act3.rpy:386
+translate japanese act3_3_5_7be24416:
+
+    # n "The glass cube falls in a cascade of bright dust."
+    n "ガラスの立方体が、輝く塵の滝となって崩れ落ちる。"
+
+# game/scenes/act3.rpy:391
+translate japanese act3_3_5_3416a85f:
+
+    # n "And in the dust, for the first time, the two of them are standing side by side in the same room: the Wanderer’s body, and the Echo, visible and solid, to every eye in the laboratory."
+    n "その塵の中に、初めて、ふたりが同じ部屋で並んで立っていた。放浪者の体と、そして残響。研究室にいる誰の目にも見える、確かな姿で。"
+
+# game/scenes/act3.rpy:392
+translate japanese act3_3_5_366f854e:
+
+    # n "It lasts four seconds. It looks like both of them are about to fall over."
+    n "それは四秒続いた。ふたりとも、今にも倒れそうに見えた。"
+
 # game/scenes/act3.rpy:339
 translate japanese act3_3_5_7a1a87f2:
 
@@ -713,6 +826,12 @@ translate japanese act3_3_5_c7dbf1d6:
 
     # dottore "Thank you. Truly. That’s the data I needed."
     dottore "ありがとうございます。心から。それこそ私が欲しかったデータです。"
+
+# game/scenes/act3.rpy:399
+translate japanese act3_3_5_7fc65a29:
+
+    # n "He steps back through a door that wasn’t there a moment ago. It closes. A lock turns."
+    n "彼は後ずさり、ついさっきまでなかった扉をくぐる。扉が閉まる。錠が回った。"
 
 # game/scenes/act3.rpy:342
 translate japanese act3_3_5_1ee8b36d:
@@ -732,11 +851,29 @@ translate japanese act3_3_5_770b4822:
     # echo "The book!"
     echo "本が！"
 
+# game/scenes/act3.rpy:407
+translate japanese act3_3_5_c60e3c9b:
+
+    # n "The Echo pulls the Folio back through the broken slot. The Wanderer catches it as it skids across the floor."
+    n "残響が、割れた投入口からフォリオを引き戻す。床を滑ってきたそれを、放浪者がつかんだ。"
+
 # game/scenes/act3.rpy:348
 translate japanese act3_3_5_5318294a:
 
     # wanderer "Got it."
     wanderer "取った。"
+
+# game/scenes/act3.rpy:413
+translate japanese act3_3_5_bb95c6d3:
+
+    # n "On the floor, in the glittering dust, lies a small velvet case. It is open. The Gnosis is gone."
+    n "きらめく塵にまみれた床に、小さなビロードの箱が落ちている。開いていた。神の心は、ない。"
+
+# game/scenes/act3.rpy:414
+translate japanese act3_3_5_78142239:
+
+    # n "Beside it lie a torn corner of the Folio and a single line of the Doctor’s handwriting."
+    n "そのそばに、フォリオの破れた角がひとつと、博士の筆跡で書かれた一行。"
 
 # game/scenes/act3.rpy:352
 translate japanese act3_3_5_bb21fafd:
@@ -756,6 +893,18 @@ translate japanese act3_3_5_1cda7883:
     # note "Day 30. The old dawn. I’ll collect the rest then. —D."
     note "30日目。古き夜明けに。残りはそのとき頂きに参ります。――D"
 
+# game/scenes/act3.rpy:418
+translate japanese act3_3_5_2bcb6e66:
+
+    # n "The Wanderer picks up the empty case and carries it back to the annex."
+    n "放浪者は空の箱を拾い上げ、別館まで持ち帰った。"
+
+# game/scenes/act3.rpy:430
+translate japanese act3_3_6_720ecdeb:
+
+    # n "The Echo is solid, and cannot stop looking at his own hands."
+    n "残響には確かな体がある。彼は、自分の手から目を離せずにいる。"
+
 # game/scenes/act3.rpy:364
 translate japanese act3_3_6_c0131ccb:
 
@@ -773,6 +922,12 @@ translate japanese act3_3_6_0980fcd5:
 
     # echo "Both can be true."
     echo "どっちも本当だ。"
+
+# game/scenes/act3.rpy:436
+translate japanese act3_3_6_752efa78:
+
+    # n "The Wanderer lowers himself to the floor and leans his back against the table. The Echo does the same, a foot away. For a long moment neither speaks."
+    n "放浪者が床に腰を下ろし、テーブルに背を預ける。残響も同じようにする。ほんの少し離れて。しばらく、どちらも口をきかなかった。"
 
 # game/scenes/act3.rpy:369
 translate japanese act3_3_6_74255e17:
@@ -810,6 +965,12 @@ translate japanese act3_3_6_d4016b56:
     # echo "Then don’t say anything."
     echo "なら、何も言うな。"
 
+# game/scenes/act3.rpy:445
+translate japanese act3_3_6_550154ce:
+
+    # n "He pulls his knees up. He looks younger than he ever has."
+    n "彼は膝を抱え込む。これまででいちばん、幼く見えた。"
+
 # game/scenes/act3.rpy:376
 translate japanese act3_3_6_46fe1fe0:
 
@@ -839,6 +1000,54 @@ translate japanese act3_3_6_f593d61d:
 
     # n "The Wanderer looks as surprised by the word as the Echo does. Neither of them knows what to do with it, so the Echo leans his head back against the table and closes his eyes."
     n "その言葉に、放浪者自身も残響と同じくらい驚いた顔をしている。どちらもそれをどう扱えばいいかわからない。だから残響は、テーブルに頭をもたせかけて目を閉じた。"
+
+# game/scenes/act3.rpy:456
+translate japanese act3_3_6_e8093ca7:
+
+    # n "The two of them laugh, once, at the same time."
+    n "ふたりが笑う。一度だけ、同時に。"
+
+# game/scenes/act3.rpy:475
+translate japanese act3_3_6_f48268c3:
+
+    # n "You sit down between them. Nobody asks you to explain yourself."
+    n "ふたりのあいだに座る。わけを聞く者はいない。"
+
+# game/scenes/act3.rpy:476
+translate japanese act3_3_6_2cc8160f:
+
+    # n "After a while, the Echo’s shoulder comes to rest against yours. The Wanderer sees it and, for once, says nothing."
+    n "しばらくして、残響の肩がこちらの肩にもたれかかる。放浪者はそれを見て、今度ばかりは何も言わなかった。"
+
+# game/scenes/act3.rpy:478
+translate japanese act3_3_6_f1d730f7:
+
+    # n "You make tea. Three cups. The Echo opens one eye at the smell."
+    n "お茶を淹れる。カップは三つ。香りに気づいて、残響が片目を開けた。"
+
+# game/scenes/act3.rpy:479
+translate japanese act3_3_6_dabb701a:
+
+    # echo "Is it bitter?"
+    echo "苦いのか？"
+
+# game/scenes/act3.rpy:480
+translate japanese act3_3_6_f996696d:
+
+    # mc "Very."
+    mc "すっごく。"
+
+# game/scenes/act3.rpy:481
+translate japanese act3_3_6_8a125a21:
+
+    # echo "Of course it is."
+    echo "だろうね。"
+
+# game/scenes/act3.rpy:482
+translate japanese act3_3_6_e9ee9b81:
+
+    # n "He holds out his hand for it anyway."
+    n "それでも、彼は手を差し出した。"
 
 # game/scenes/act3.rpy:400
 translate japanese act3_3_6_902e5f21:
@@ -1092,6 +1301,18 @@ translate japanese act3_3_6b_6b687564:
     # echo "No. But we do have to be here when it comes."
     echo "ああ。でも、それが来るときには、ここにいなきゃならない。"
 
+# game/scenes/act3.rpy:580
+translate japanese act3_3_7_7e4a25fb:
+
+    # n "The Folio has three pages left that aren’t torn or inked, and the Doctor’s torn corner is stitched onto the margin with a thread of his own cold handwriting. The thread is shaped like a clean signature."
+    n "フォリオに残った、破れても書かれてもいないページは三枚。博士が破った角は余白に縫いつけられている。糸は、博士自身の冷たい筆跡でできていた。整った署名のような形をして。"
+
+# game/scenes/act3.rpy:583
+translate japanese act3_3_7_8ed69ee6:
+
+    # n "Nahida appears at the stair door, very small against the dark."
+    n "階段の扉のところに、ナヒーダが現れる。闇を背にすると、とても小さく見えた。"
+
 # game/scenes/act3.rpy:477
 translate japanese act3_3_7_e04d1719:
 
@@ -1116,11 +1337,23 @@ translate japanese act3_3_7_afba980b:
     # nahida "Who gets to hold the pen."
     nahida "誰がペンを握るのか。"
 
+# game/scenes/act3.rpy:588
+translate japanese act3_3_7_d09a69c3:
+
+    # n "She looks at the sky."
+    n "彼女は空を見上げる。"
+
 # game/scenes/act3.rpy:482
 translate japanese act3_3_7_d6cff59f:
 
     # nahida "One of them, or neither, or both. I won’t tell you which is right. I’m the God of Wisdom; I know that’s a lie that people mostly want to be told."
     nahida "ふたりのどちらかか、どちらでもないか、両方か。どれが正しいかは言わないわ。わたしは知恵の神だけど――『神様は正解を知っている』というのは、人がたいてい聞きたがる嘘だから。"
+
+# game/scenes/act3.rpy:592
+translate japanese act3_3_7_fa1e494c:
+
+    # n "She smiles, small and tired, and goes back down."
+    n "彼女は微笑む。小さく、疲れた笑みだった。そして階段を下りていく。"
 
 # game/scenes/act3.rpy:485
 translate japanese act3_3_7_749acb38:
@@ -1133,7 +1366,6 @@ translate japanese act3_3_7_f57df91d:
 
     # echo "He’s already writing."
     echo "あいつはもう書き始めてる。"
-
 
 translate japanese strings:
 

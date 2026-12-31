@@ -73,3 +73,12 @@ The English inconsistencies once listed here were fixed in the English and in ev
 - 笠っち is the official Japanese nickname, so it is used for the music title too. Say if you'd prefer a plainer title for the track.
 - Ending A 「彼女が記した名」: confirm that “Her Name” means the name she writes (not the heroine's own name).
 - Tea vessels: カップ/ティーポット follow acts 1–3. If you picture the Wanderer's tea as Inazuman green tea, 湯呑み/急須 would need to change in every act.
+
+## Restored story text (second pass)
+
+185 lines added from the script comments, in the same voice as the rest of the narration. Adapted lines:
+
+- **4.3**: “It was never a pen. It is the quill you mended page eleven with.” → “それは最初から、ペンなどではなかった。十一ページを繕った、あの羽ペンだ。” — the ペン / 羽ペン payoff is now shown to players.
+- **1.7**: “The scribbler has a spine.” → “物書きにも度胸があったとはね。” — 度胸 for "spine".
+- **1.7**: “So much for one more night.” → “一晩待った甲斐があったな。” — said as sarcasm: "worth the wait".
+- **4.3**: “The street is empty. Then it isn’t.” → “通りには誰もいない。と思った次の瞬間、いた。” — the beat falls on the last word.

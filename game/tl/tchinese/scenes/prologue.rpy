@@ -41,6 +41,12 @@ translate tchinese prologue_0_1_dcae45c9:
     # mc "One word. It needs an ending."
     mc "就寫一個詞。它還缺個結尾。"
 
+# game/scenes/prologue.rpy:40
+translate tchinese prologue_0_1_6e4abd1c:
+
+    # n "The ink does not dry. It rises."
+    n "墨跡沒有乾。它浮了起來。"
+
 # game/scenes/prologue.rpy:45
 translate tchinese prologue_0_1_7a105ab9:
 
@@ -89,6 +95,12 @@ translate tchinese prologue_0_1_5b87769e:
     # echo "I came out of a book, apparently. Don’t look so pleased with yourself, scribbler."
     echo "看來，我是從一本書裡出來的。別擺出一副得意的樣子，寫字的。"
 
+# game/scenes/prologue.rpy:65
+translate tchinese prologue_0_1_c9944d47:
+
+    # n "He turns a full circle. His hand goes to his chest, to the gold feather there, and stays."
+    n "他原地轉了一整圈。手抬到胸前，碰到那根金羽毛，便停在了那裡。"
+
 # game/scenes/prologue.rpy:68
 translate tchinese prologue_0_1_c802efcf:
 
@@ -124,6 +136,12 @@ translate tchinese prologue_0_1_887813e5:
 
     # echo "I was dragged out of the dark by a typo."
     echo "我是被一個錯字從黑暗裡拖出來的。"
+
+# game/scenes/prologue.rpy:77
+translate tchinese prologue_0_1_ab1624f6:
+
+    # n "He laughs. It is the laugh of someone who has run out of other options."
+    n "他笑了。那是一個人用盡了所有別的辦法之後，才會有的笑。"
 
 # game/scenes/prologue.rpy:80
 translate tchinese prologue_0_1_9939ccc8:
@@ -161,6 +179,12 @@ translate tchinese prologue_0_1_70d8b7b0:
     # echo "I didn’t ask what your mother called you. It’s what I’m calling you until this gets less ridiculous."
     echo "我沒問你母親怎麼叫你。在這樁荒唐事變得像樣一點之前，你就叫羽筆。"
 
+# game/scenes/prologue.rpy:93
+translate tchinese prologue_0_1_3050b55f:
+
+    # n "He strides toward the archive door. At the threshold he stops as if he has walked into glass."
+    n "他大步走向檔案館的門，卻在門檻前猛地停住，像是一頭撞上了玻璃。"
+
 # game/scenes/prologue.rpy:101
 translate tchinese prologue_0_1_06df5927:
 
@@ -178,6 +202,12 @@ translate tchinese prologue_0_1_f2bb9a4b:
 
     # mc "I don’t know! I didn’t know it could do anything!"
     mc "我不知道！我根本不知道它還有這種本事！"
+
+# game/scenes/prologue.rpy:105
+translate tchinese prologue_0_1_0ba737a4:
+
+    # n "You lift the Folio. He takes one step toward you. The threshold lets him cross. He steps back. It stops him."
+    n "你拿起書冊。他朝你邁了一步，門檻放他過去了。他退回一步，門檻又把他攔住了。"
 
 # game/scenes/prologue.rpy:110
 translate tchinese prologue_0_1_1b0614f2:
@@ -299,11 +329,23 @@ translate tchinese prologue_0_2_ac95ba79:
     # echo "And?"
     echo "所以呢？"
 
+# game/scenes/prologue.rpy:145
+translate tchinese prologue_0_2_adf1de07:
+
+    # n "You turn the Folio toward the light. A new line has appeared at the bottom of page eleven, in a hand you do not know."
+    n "你把書冊轉向光亮處。第十一頁的底部多出了一行字，是你不認得的筆跡。"
+
 # game/scenes/prologue.rpy:151
 translate tchinese prologue_0_2_1e1acd73:
 
     # mc "“Thirty pages. One name will remain.”"
     mc "「三十頁。只會留下一個名字。」"
+
+# game/scenes/prologue.rpy:151
+translate tchinese prologue_0_2_fd15e040:
+
+    # n "The first light touches the window. The top corner of page one begins to curl, and a fine line of ash drifts up from it."
+    n "第一縷晨光觸到窗子。第一頁的上角開始捲曲，一縷細細的灰燼從中飄起。"
 
 # game/scenes/prologue.rpy:163
 translate tchinese prologue_0_2_20dd67bf:
@@ -317,11 +359,23 @@ translate tchinese prologue_0_2_c30c36ff:
     # mc "Something is. I think it just started."
     mc "是在倒數。我想，它才剛開始。"
 
+# game/scenes/prologue.rpy:165
+translate tchinese prologue_0_2_38085edb:
+
+    # n "The door at the far end of the archive opens. Someone stands in it, holding a cup of tea, mid-sip. He is wearing a hat."
+    n "檔案館盡頭的門開了。有人站在門口，手裡端著一杯茶，正喝到一半。他戴著一頂帽子。"
+
 # game/scenes/prologue.rpy:182
 translate tchinese prologue_0_2_f056a0e5:
 
     # wanderer "..."
     wanderer "……"
+
+# game/scenes/prologue.rpy:179
+translate tchinese prologue_0_2_e0e7d275:
+
+    # n "The cup stops halfway to his mouth."
+    n "茶杯停在了送往唇邊的半途。"
 
 translate tchinese strings:
 

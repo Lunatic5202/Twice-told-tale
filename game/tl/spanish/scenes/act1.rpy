@@ -34,6 +34,12 @@ translate spanish act1_1_1_2002d441:
     # wanderer "Hmph. I’m leaving."
     wanderer "Hmph. Me voy."
 
+# game/scenes/act1.rpy:27
+translate spanish act1_1_1_1658da30:
+
+    # n "He turns on his heel. The air in the doorway ripples green. Something small steps through it, as if the door had been waiting for her."
+    n "Da media vuelta. El aire de la puerta se ondula, verde. Alguien muy pequeño lo atraviesa, como si la puerta la hubiera estado esperando."
+
 # game/scenes/act1.rpy:30
 translate spanish act1_1_1_d0ebef88:
 
@@ -69,6 +75,12 @@ translate spanish act1_1_1_66b84578:
 
     # nahida "I don’t know how it happened. I know the book has been changed, and I know you’re both here."
     nahida "No sé cómo pasó. Sé que el libro cambió, y sé que los dos están aquí."
+
+# game/scenes/act1.rpy:50
+translate spanish act1_1_1_76e4b7f1:
+
+    # n "She looks at you. Both men look at you."
+    n "Ella te mira. Los dos hombres te miran."
 
 # game/scenes/act1.rpy:53
 translate spanish act1_1_1_053645ac:
@@ -172,6 +184,12 @@ translate spanish act1_1_1_a3d4a782:
     # echo "Drafts are where the truth is."
     echo "En los borradores está la verdad."
 
+# game/scenes/act1.rpy:78
+translate spanish act1_1_1_4a3ea4c0:
+
+    # n "They stare at each other the way two people stare into a mirror that talks back."
+    n "Se miran fijamente, como quien se mira en un espejo que le contesta."
+
 # game/scenes/act1.rpy:82
 translate spanish act1_1_1_5fea5b8a:
 
@@ -195,6 +213,12 @@ translate spanish act1_1_1_96acad5e:
 
     # nahida "I considered it. If I burn the book, he burns with it."
     nahida "Lo consideré. Si quemo el libro, él arde también."
+
+# game/scenes/act1.rpy:87
+translate spanish act1_1_1_a325448a:
+
+    # n "The Wanderer’s jaw tightens. He says nothing."
+    n "El Trotamundos aprieta la mandíbula. No dice nada."
 
 # game/scenes/act1.rpy:91
 translate spanish act1_1_1_9ac2f331:
@@ -231,6 +255,12 @@ translate spanish act1_1_1_a9fc006f:
 
     # nahida "And no one outside this room learns that there are two. Not yet. The Doctor reads Irminsul the way you read menus."
     nahida "Y nadie fuera de esta sala debe saber que son dos. Todavía no. El Doctor lee Irminsul como tú lees un menú."
+
+# game/scenes/act1.rpy:97
+translate spanish act1_1_1_11c42778:
+
+    # n "The Wanderer’s hat tilts. Only slightly."
+    n "El sombrero del Trotamundos se inclina. Apenas un poco."
 
 # game/scenes/act1.rpy:107
 translate spanish choice_1_1_bd3aa390:
@@ -292,6 +322,12 @@ translate spanish act1_1_2_53f28f13:
     # wanderer "So do some students, if you ask the wrong professor."
     wanderer "Está defendiendo su tesis. Según el profesor, viene a ser lo mismo."
 
+# game/scenes/act1.rpy:137
+translate spanish act1_1_2_a6b4eb90:
+
+    # n "Two familiar silhouettes cross the courtyard. Tighnari first, ears up. Cyno behind him with a card deck."
+    n "Dos siluetas conocidas cruzan el patio. Primero Tighnari, con las orejas en alto. Detrás, Cyno, con un mazo de cartas."
+
 # game/scenes/act1.rpy:144
 translate spanish act1_1_2_65c3fdb8:
 
@@ -327,6 +363,18 @@ translate spanish act1_1_2_c44dac88:
 
     # cyno "It needed a little more time."
     cyno "Le faltó un poco de horno."
+
+# game/scenes/act1.rpy:153
+translate spanish act1_1_2_a9401866:
+
+    # n "Tighnari’s eyes pass over the Echo. Nothing. No flicker. He does not know him at all."
+    n "La mirada de Tighnari pasa por encima del Eco. Nada. Ni un parpadeo. No lo conoce en absoluto."
+
+# game/scenes/act1.rpy:154
+translate spanish act1_1_2_68edf57a:
+
+    # n "The Echo’s smile slips for half a second."
+    n "La sonrisa del Eco flaquea medio segundo."
 
 # game/scenes/act1.rpy:160
 translate spanish act1_1_2_4ebf7cd9:
@@ -424,6 +472,12 @@ translate spanish act1_1_3_4fbacefe:
     # n "The Wanderer has no use for dinner. He says this whenever someone offers him food, which is often enough that people have stopped asking. Still, he keeps looking at the empty place across from him."
     n "El Trotamundos no necesita cenar. Lo dice cada vez que alguien le ofrece comida, tan seguido que ya nadie le ofrece. Aun así, no deja de mirar el lugar vacío frente a él."
 
+# game/scenes/act1.rpy:217
+translate spanish act1_1_3_3fa4afc5:
+
+    # n "You set two places. Then, after a moment, a third."
+    n "Pones dos lugares en la mesa. Luego, tras un momento, un tercero."
+
 # game/scenes/act1.rpy:223
 translate spanish act1_1_3_bef71277:
 
@@ -441,6 +495,12 @@ translate spanish act1_1_3_f3703018:
 
     # mc "I know. Sit anyway."
     mc "Lo sé. Siéntate igual."
+
+# game/scenes/act1.rpy:225
+translate spanish act1_1_3_2e9f40f1:
+
+    # n "He sits. The Echo, after a long, theatrical sigh, sits across from him."
+    n "Él se sienta. El Eco, después de un suspiro largo y teatral, se sienta enfrente."
 
 # game/scenes/act1.rpy:233
 translate spanish act1_1_3_458c521e:
@@ -496,6 +556,12 @@ translate spanish act1_1_3_320fd817:
     # echo "Spoken like someone who has made peace with swallowing things."
     echo "Palabras de alguien que ya aprendió a tragarse las cosas."
 
+# game/scenes/act1.rpy:244
+translate spanish act1_1_3_dfc6f7e5:
+
+    # n "Silence. The Wanderer looks into his cup."
+    n "Silencio. El Trotamundos mira el fondo de su taza."
+
 # game/scenes/act1.rpy:255
 translate spanish choice_1_3_8a4aaa0f:
 
@@ -544,6 +610,12 @@ translate spanish choice_1_3_cdc83a28:
     # wanderer "(almost a smile) That’s how it starts."
     wanderer "(casi sonríe) Así se empieza."
 
+# game/scenes/act1.rpy:281
+translate spanish act1_1_4_cae5fe31:
+
+    # n "The Echo sits against a bookcase, one hand pressed over his ear. The Wanderer stands over him with a small velvet roll of tools."
+    n "El Eco está sentado contra un estante, con una mano apretada sobre la oreja. El Trotamundos está de pie junto a él, con un pequeño rollo de terciopelo lleno de herramientas."
+
 # game/scenes/act1.rpy:287
 translate spanish act1_1_4_21679492:
 
@@ -573,6 +645,12 @@ translate spanish act1_1_4_ba111d3c:
 
     # wanderer "You need a very small screwdriver and someone patient. I’m neither. So."
     wanderer "Necesitas un destornillador muy pequeño y alguien con paciencia. No soy ninguna de las dos cosas. Así que…"
+
+# game/scenes/act1.rpy:292
+translate spanish act1_1_4_874151a7:
+
+    # n "He looks at you. You are already holding the Pen."
+    n "Él te mira. Ya tienes la Pluma en la mano."
 
 # game/scenes/act1.rpy:304
 translate spanish choice_1_4_46ca3016:
@@ -633,6 +711,12 @@ translate spanish act1_1_5_2833fdde:
 
     # echo "You can."
     echo "Tú sí puedes."
+
+# game/scenes/act1.rpy:338
+translate spanish act1_1_5_a6f82442:
+
+    # n "The Wanderer shuts the Folio with a flat hand."
+    n "El Trotamundos cierra el Folio con la palma de la mano."
 
 # game/scenes/act1.rpy:344
 translate spanish act1_1_5_dc88cade:
@@ -988,6 +1072,12 @@ translate spanish act1_1_6_16304571:
     # wanderer "I was the only thing missing."
     wanderer "Lo único que faltaba era yo."
 
+# game/scenes/act1.rpy:475
+translate spanish act1_1_6_d0fbbe8a:
+
+    # n "He turns his cup in his hands."
+    n "Hace girar la taza entre las manos."
+
 # game/scenes/act1.rpy:481
 translate spanish act1_1_6_dce09604:
 
@@ -1023,6 +1113,18 @@ translate spanish choice_1_6_1c08894b:
 
     # wanderer "(long silence) I think I’d like not to have to answer that tonight."
     wanderer "(tras un largo silencio) Creo que preferiría no tener que responder eso esta noche."
+
+# game/scenes/act1.rpy:499
+translate spanish choice_1_6_f17852bb:
+
+    # n "A foot on the roof stairs below. A pause. Then the stairs again, quickly."
+    n "Una pisada en la escalera de la azotea, más abajo. Una pausa. Luego otra vez la escalera, de prisa."
+
+# game/scenes/act1.rpy:501
+translate spanish choice_1_6_b66f694e:
+
+    # n "He leans over the stairwell. The Echo’s hat is just visible, disappearing down the dark."
+    n "Se asoma al hueco de la escalera. Apenas se alcanza a ver el sombrero del Eco, que se pierde en la oscuridad."
 
 # game/scenes/act1.rpy:508
 translate spanish choice_1_6_3088f924:
@@ -1066,6 +1168,12 @@ translate spanish act1_1_7_680b3ab8:
     # nahida "Three doors, three rooms. Three betrayals. You’ve been carrying them for a long time. I’d rather you didn’t carry them alone anymore."
     nahida "Tres puertas, tres habitaciones. Tres traiciones. Llevas mucho tiempo cargándolas. Preferiría que ya no las cargaras solo."
 
+# game/scenes/act1.rpy:531
+translate spanish act1_1_7_84c1b09c:
+
+    # n "At the back of the annex, the shelves shift. A small door opens in the margin of the world."
+    n "Al fondo del anexo, los estantes se mueven. En el margen del mundo se abre una puerta pequeña."
+
 # game/scenes/act1.rpy:549
 translate spanish act1_1_7_8cf73137:
 
@@ -1083,6 +1191,48 @@ translate spanish act1_1_7_240d908f:
 
     # echo "Then I will regret it with my eyes open."
     echo "Entonces me arrepentiré con los ojos abiertos."
+
+# game/scenes/act1.rpy:554
+translate spanish choice_1_7_b427aeb5:
+
+    # echo "How touching. Try not to hold my hand."
+    echo "Qué conmovedor. Ni se te ocurra tomarme de la mano."
+
+# game/scenes/act1.rpy:555
+translate spanish choice_1_7_71e34e26:
+
+    # wanderer "I wasn’t going to."
+    wanderer "No pensaba hacerlo."
+
+# game/scenes/act1.rpy:560
+translate spanish choice_1_7_c2c87f2a:
+
+    # n "A page burns anyway."
+    n "De todos modos, arde una página."
+
+# game/scenes/act1.rpy:561
+translate spanish choice_1_7_09fde4ea:
+
+    # echo "So much for one more night."
+    echo "Y para eso esperamos una noche más."
+
+# game/scenes/act1.rpy:562
+translate spanish choice_1_7_09c6a9fe:
+
+    # wanderer "(quietly) It was worth asking."
+    wanderer "(en voz baja) Valía la pena pedirlo."
+
+# game/scenes/act1.rpy:566
+translate spanish choice_1_7_f5173122:
+
+    # echo "(delighted) Well. The scribbler has a spine."
+    echo "(encantado) Vaya. La garabateadora tiene agallas."
+
+# game/scenes/act1.rpy:567
+translate spanish choice_1_7_6af56854:
+
+    # wanderer "Don’t sound so pleased. Go after her."
+    wanderer "No te alegres tanto. Ve tras ella."
 
 translate spanish strings:
 

@@ -378,6 +378,8 @@ label act1_1_5b:
     scene bg annex_night
     with soft_dissolve
     play music audio.what_he_can_t_read fadein 1.5
+    show echo cold at at_left with soft_dissolve
+    show wanderer guarded at at_right with soft_dissolve
 
     n "The argument should have ended there. Instead, it leaves a shape in the room, like a chair pulled out and nobody willing to sit in it."
 

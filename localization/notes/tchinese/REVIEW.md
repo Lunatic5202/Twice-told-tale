@@ -72,3 +72,12 @@ Scope: every file in `game/tl/tchinese/`, read in story order with the English a
 
 - Tatarasuna: the Traditional Chinese glossary row gives 踏韝砂 and the text follows it. Please confirm it against the official Traditional Chinese client text; the Simplified table uses 踏鞴砂 (鞴, bellows).
 - Ending C “The Passenger” → 同舟人, kept from Simplified; 同行者 is the plainer alternative.
+
+## Restored story text (second pass)
+
+185 lines added from the script comments, in the same voice as the rest of the narration. Adapted lines:
+
+- **4.3**: “It was never a pen. It is the quill…” → “它從來就不是什麼筆。它是你修補第十一頁時用的那支羽筆。” — 筆 / 羽筆 payoff.
+- **1.7**: “The scribbler has a spine.” → “寫字的還蠻有膽量的。” — Taiwan 蠻…的.
+- **1.7**: “So much for one more night.” → “這一晚還真是沒白等。” — said as sarcasm.
+- **endings G**: “It is worse: recognition.” → “比憤怒更糟的：早知如此。” — as in Simplified.

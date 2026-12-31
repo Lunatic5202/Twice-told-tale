@@ -149,6 +149,12 @@ translate tchinese act4_4_1_9f811124:
     # wanderer "I’m sorry I left you there."
     wanderer "對不起，把你一個人丟在了那裡。"
 
+# game/scenes/act4.rpy:67
+translate tchinese act4_4_1_5d31534a:
+
+    # n "The room holds its breath. Nobody speaks. It’s the kindest thing you could have done."
+    n "整個房間都屏住了呼吸。沒有人說話。這是你能做的最溫柔的事。"
+
 # game/scenes/act4.rpy:63
 translate tchinese act4_4_1_945e115f:
 
@@ -323,6 +329,12 @@ translate tchinese act4_4_2_ac2c564a:
     # echo "I just don’t know if the true version is the whole of me."
     echo "我只是不知道，真實的那個版本，是不是就是我的全部。"
 
+# game/scenes/act4.rpy:148
+translate tchinese act4_4_2_f3ea79c8:
+
+    # n "He says nothing for a long, long time. Then, abruptly:"
+    n "他很久、很久沒有說話。然後，突然冒出一句："
+
 # game/scenes/act4.rpy:125
 translate tchinese act4_4_2_e8bff24e:
 
@@ -358,6 +370,18 @@ translate tchinese act4_4_2_bc478d92:
 
     # echo "(turning away) I’m aware. I’m saying it anyway."
     echo "（轉過身去）我知道。我還是要說。"
+
+# game/scenes/act4.rpy:171
+translate tchinese act4_4_3_02e3b7b6:
+
+    # n "You stand at the door. The Folio is under your arm. Behind you, the Wanderer and the Echo stand shoulder to shoulder, in the same weak light."
+    n "你站在門前，臂彎裡夾著書冊。身後，流浪者與回響並肩而立，沐著同一片微弱的光。"
+
+# game/scenes/act4.rpy:172
+translate tchinese act4_4_3_d8ef58e6:
+
+    # n "The street is empty. Then it isn’t."
+    n "街上空無一人。下一刻，就不是了。"
 
 # game/scenes/act4.rpy:145
 translate tchinese act4_4_3_c091c1b8:
@@ -407,6 +431,18 @@ translate tchinese act4_4_3_41d639a1:
     # echo "(at the same time) For once, I agree with him."
     echo "（幾乎同時）就這一次，我同意他的話。"
 
+# game/scenes/act4.rpy:189
+translate tchinese act4_4_3_adada812:
+
+    # n "They look at each other. A flicker of something almost comic crosses both their faces. Then it’s gone."
+    n "他們對視一眼。兩張臉上同時閃過一絲近乎滑稽的神情，轉瞬就不見了。"
+
+# game/scenes/act4.rpy:190
+translate tchinese act4_4_3_949e3b45:
+
+    # n "The air splits. Green light rolls across the street. The Folio flares in your arms, and the white pages turn themselves, one by one."
+    n "空氣裂開。綠光席捲長街。書冊在你懷中光芒大盛，空白的書頁自行翻動，一頁，又一頁。"
+
 # game/scenes/act4.rpy:157
 translate tchinese act4_4_3_5162f6a3:
 
@@ -430,6 +466,18 @@ translate tchinese act4_4_3_366b5afe:
 
     # nahida "But you can still choose what you write into it."
     nahida "不過，往裡面寫什麼，你依然可以選擇。"
+
+# game/scenes/act4.rpy:200
+translate tchinese act4_4_3_42d2eb9c:
+
+    # n "The pen appears in your hand. It was never a pen. It is the quill you mended page eleven with."
+    n "筆出現在你手中。它從來就不是什麼筆。它是你修補第十一頁時用的那支羽筆。"
+
+# game/scenes/act4.rpy:212
+translate tchinese act4_4_4_df15317d:
+
+    # n "Several lines wait on the page, unsigned. They are the ways the tale can end."
+    n "幾行字在紙上等著，都沒有署名。它們是這個故事可以有的結局。"
 
 translate tchinese strings:
 

@@ -34,6 +34,12 @@ translate portuguese act1_1_1_2002d441:
     # wanderer "Hmph. I’m leaving."
     wanderer "Hmpf. Vou embora."
 
+# game/scenes/act1.rpy:27
+translate portuguese act1_1_1_1658da30:
+
+    # n "He turns on his heel. The air in the doorway ripples green. Something small steps through it, as if the door had been waiting for her."
+    n "Ele dá meia-volta. O ar na porta ondula em verde. Alguém bem pequeno passa por ele, como se a porta estivesse à espera dela."
+
 # game/scenes/act1.rpy:30
 translate portuguese act1_1_1_d0ebef88:
 
@@ -69,6 +75,12 @@ translate portuguese act1_1_1_66b84578:
 
     # nahida "I don’t know how it happened. I know the book has been changed, and I know you’re both here."
     nahida "Não sei como aconteceu. Sei que o livro foi alterado, e sei que vocês dois estão aqui."
+
+# game/scenes/act1.rpy:50
+translate portuguese act1_1_1_76e4b7f1:
+
+    # n "She looks at you. Both men look at you."
+    n "Ela olha para você. Os dois homens olham para você."
 
 # game/scenes/act1.rpy:53
 translate portuguese act1_1_1_053645ac:
@@ -172,6 +184,12 @@ translate portuguese act1_1_1_a3d4a782:
     # echo "Drafts are where the truth is."
     echo "É no rascunho que fica a verdade."
 
+# game/scenes/act1.rpy:78
+translate portuguese act1_1_1_4a3ea4c0:
+
+    # n "They stare at each other the way two people stare into a mirror that talks back."
+    n "Eles se encaram como quem encara um espelho que responde."
+
 # game/scenes/act1.rpy:82
 translate portuguese act1_1_1_5fea5b8a:
 
@@ -195,6 +213,12 @@ translate portuguese act1_1_1_96acad5e:
 
     # nahida "I considered it. If I burn the book, he burns with it."
     nahida "Pensei nisso. Se eu queimar o livro, ele queima junto."
+
+# game/scenes/act1.rpy:87
+translate portuguese act1_1_1_a325448a:
+
+    # n "The Wanderer’s jaw tightens. He says nothing."
+    n "O Andarilho trava o maxilar. Não diz nada."
 
 # game/scenes/act1.rpy:91
 translate portuguese act1_1_1_9ac2f331:
@@ -231,6 +255,12 @@ translate portuguese act1_1_1_a9fc006f:
 
     # nahida "And no one outside this room learns that there are two. Not yet. The Doctor reads Irminsul the way you read menus."
     nahida "E ninguém fora desta sala fica sabendo que são dois. Por enquanto, não. O Doutor lê Irminsul como você lê um cardápio."
+
+# game/scenes/act1.rpy:97
+translate portuguese act1_1_1_11c42778:
+
+    # n "The Wanderer’s hat tilts. Only slightly."
+    n "O chapéu do Andarilho se inclina. Só um pouco."
 
 # game/scenes/act1.rpy:107
 translate portuguese choice_1_1_bd3aa390:
@@ -292,6 +322,12 @@ translate portuguese act1_1_2_53f28f13:
     # wanderer "So do some students, if you ask the wrong professor."
     wanderer "Todo estudante vive de bico."
 
+# game/scenes/act1.rpy:137
+translate portuguese act1_1_2_a6b4eb90:
+
+    # n "Two familiar silhouettes cross the courtyard. Tighnari first, ears up. Cyno behind him with a card deck."
+    n "Duas silhuetas conhecidas atravessam o pátio. Primeiro Tighnari, de orelhas em pé. Atrás dele, Cyno, com um baralho na mão."
+
 # game/scenes/act1.rpy:144
 translate portuguese act1_1_2_65c3fdb8:
 
@@ -327,6 +363,18 @@ translate portuguese act1_1_2_c44dac88:
 
     # cyno "It needed a little more time."
     cyno "É. Ainda estava meio cru."
+
+# game/scenes/act1.rpy:153
+translate portuguese act1_1_2_a9401866:
+
+    # n "Tighnari’s eyes pass over the Echo. Nothing. No flicker. He does not know him at all."
+    n "Os olhos de Tighnari passam pelo Eco. Nada. Nem uma hesitação. Ele não o conhece de lugar nenhum."
+
+# game/scenes/act1.rpy:154
+translate portuguese act1_1_2_68edf57a:
+
+    # n "The Echo’s smile slips for half a second."
+    n "O sorriso do Eco vacila por meio segundo."
 
 # game/scenes/act1.rpy:160
 translate portuguese act1_1_2_4ebf7cd9:
@@ -424,6 +472,12 @@ translate portuguese act1_1_3_4fbacefe:
     # n "The Wanderer has no use for dinner. He says this whenever someone offers him food, which is often enough that people have stopped asking. Still, he keeps looking at the empty place across from him."
     n "O Andarilho não precisa jantar. Ele diz isso sempre que alguém lhe oferece comida, o que acontece tanto que as pessoas pararam de oferecer. Mesmo assim, ele continua olhando para o lugar vazio à sua frente."
 
+# game/scenes/act1.rpy:217
+translate portuguese act1_1_3_3fa4afc5:
+
+    # n "You set two places. Then, after a moment, a third."
+    n "Você põe dois lugares à mesa. Depois de um instante, um terceiro."
+
 # game/scenes/act1.rpy:223
 translate portuguese act1_1_3_bef71277:
 
@@ -441,6 +495,12 @@ translate portuguese act1_1_3_f3703018:
 
     # mc "I know. Sit anyway."
     mc "Eu sei. Senta mesmo assim."
+
+# game/scenes/act1.rpy:225
+translate portuguese act1_1_3_2e9f40f1:
+
+    # n "He sits. The Echo, after a long, theatrical sigh, sits across from him."
+    n "Ele se senta. O Eco, depois de um suspiro longo e teatral, senta-se à frente dele."
 
 # game/scenes/act1.rpy:233
 translate portuguese act1_1_3_458c521e:
@@ -496,6 +556,12 @@ translate portuguese act1_1_3_320fd817:
     # echo "Spoken like someone who has made peace with swallowing things."
     echo "Falou como quem já fez as pazes com engolir sapos."
 
+# game/scenes/act1.rpy:244
+translate portuguese act1_1_3_dfc6f7e5:
+
+    # n "Silence. The Wanderer looks into his cup."
+    n "Silêncio. O Andarilho olha para dentro da xícara."
+
 # game/scenes/act1.rpy:255
 translate portuguese choice_1_3_8a4aaa0f:
 
@@ -544,6 +610,12 @@ translate portuguese choice_1_3_cdc83a28:
     # wanderer "(almost a smile) That’s how it starts."
     wanderer "(quase sorrindo) É assim que começa."
 
+# game/scenes/act1.rpy:281
+translate portuguese act1_1_4_cae5fe31:
+
+    # n "The Echo sits against a bookcase, one hand pressed over his ear. The Wanderer stands over him with a small velvet roll of tools."
+    n "O Eco está sentado contra uma estante, com a mão apertada sobre o ouvido. O Andarilho está de pé ao lado dele, com um rolinho de veludo cheio de ferramentas."
+
 # game/scenes/act1.rpy:287
 translate portuguese act1_1_4_21679492:
 
@@ -573,6 +645,12 @@ translate portuguese act1_1_4_ba111d3c:
 
     # wanderer "You need a very small screwdriver and someone patient. I’m neither. So."
     wanderer "Você precisa de uma chave de fenda bem pequena e de alguém paciente. Não sou nenhum dos dois. Então."
+
+# game/scenes/act1.rpy:292
+translate portuguese act1_1_4_874151a7:
+
+    # n "He looks at you. You are already holding the Pen."
+    n "Ele olha para você. A Pena já está na sua mão."
 
 # game/scenes/act1.rpy:304
 translate portuguese choice_1_4_46ca3016:
@@ -633,6 +711,12 @@ translate portuguese act1_1_5_2833fdde:
 
     # echo "You can."
     echo "Você consegue."
+
+# game/scenes/act1.rpy:338
+translate portuguese act1_1_5_a6f82442:
+
+    # n "The Wanderer shuts the Folio with a flat hand."
+    n "O Andarilho fecha o Fólio com a palma da mão."
 
 # game/scenes/act1.rpy:344
 translate portuguese act1_1_5_dc88cade:
@@ -988,6 +1072,12 @@ translate portuguese act1_1_6_16304571:
     # wanderer "I was the only thing missing."
     wanderer "A única coisa que faltava era eu."
 
+# game/scenes/act1.rpy:475
+translate portuguese act1_1_6_d0fbbe8a:
+
+    # n "He turns his cup in his hands."
+    n "Ele gira a xícara entre as mãos."
+
 # game/scenes/act1.rpy:481
 translate portuguese act1_1_6_dce09604:
 
@@ -1023,6 +1113,18 @@ translate portuguese choice_1_6_1c08894b:
 
     # wanderer "(long silence) I think I’d like not to have to answer that tonight."
     wanderer "(um longo silêncio) Acho que eu preferia não ter que responder isso hoje."
+
+# game/scenes/act1.rpy:499
+translate portuguese choice_1_6_f17852bb:
+
+    # n "A foot on the roof stairs below. A pause. Then the stairs again, quickly."
+    n "Um passo na escada do terraço, lá embaixo. Uma pausa. Depois a escada de novo, depressa."
+
+# game/scenes/act1.rpy:501
+translate portuguese choice_1_6_b66f694e:
+
+    # n "He leans over the stairwell. The Echo’s hat is just visible, disappearing down the dark."
+    n "Ele se debruça sobre o vão da escada. Mal dá para ver o chapéu do Eco, sumindo na escuridão."
 
 # game/scenes/act1.rpy:508
 translate portuguese choice_1_6_3088f924:
@@ -1066,6 +1168,12 @@ translate portuguese act1_1_7_680b3ab8:
     # nahida "Three doors, three rooms. Three betrayals. You’ve been carrying them for a long time. I’d rather you didn’t carry them alone anymore."
     nahida "Três portas, três cômodos. Três traições. Você as carrega há muito tempo. Eu preferia que não as carregasse mais sozinho."
 
+# game/scenes/act1.rpy:531
+translate portuguese act1_1_7_84c1b09c:
+
+    # n "At the back of the annex, the shelves shift. A small door opens in the margin of the world."
+    n "No fundo do anexo, as estantes se movem. Uma portinha se abre na margem do mundo."
+
 # game/scenes/act1.rpy:549
 translate portuguese act1_1_7_8cf73137:
 
@@ -1083,6 +1191,48 @@ translate portuguese act1_1_7_240d908f:
 
     # echo "Then I will regret it with my eyes open."
     echo "Então vou me arrepender de olhos abertos."
+
+# game/scenes/act1.rpy:554
+translate portuguese choice_1_7_b427aeb5:
+
+    # echo "How touching. Try not to hold my hand."
+    echo "Que comovente. Só não invente de segurar minha mão."
+
+# game/scenes/act1.rpy:555
+translate portuguese choice_1_7_71e34e26:
+
+    # wanderer "I wasn’t going to."
+    wanderer "Eu não ia."
+
+# game/scenes/act1.rpy:560
+translate portuguese choice_1_7_c2c87f2a:
+
+    # n "A page burns anyway."
+    n "Uma página queima mesmo assim."
+
+# game/scenes/act1.rpy:561
+translate portuguese choice_1_7_09fde4ea:
+
+    # echo "So much for one more night."
+    echo "Valeu muito a pena esperar mais uma noite."
+
+# game/scenes/act1.rpy:562
+translate portuguese choice_1_7_09c6a9fe:
+
+    # wanderer "(quietly) It was worth asking."
+    wanderer "(baixinho) Não custava pedir."
+
+# game/scenes/act1.rpy:566
+translate portuguese choice_1_7_f5173122:
+
+    # echo "(delighted) Well. The scribbler has a spine."
+    echo "(encantado) Ora. A rabiscadora tem coragem."
+
+# game/scenes/act1.rpy:567
+translate portuguese choice_1_7_6af56854:
+
+    # wanderer "Don’t sound so pleased. Go after her."
+    wanderer "Não fique tão contente. Vá atrás dela."
 
 translate portuguese strings:
 

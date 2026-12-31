@@ -41,6 +41,12 @@ translate korean prologue_0_1_dcae45c9:
     # mc "One word. It needs an ending."
     mc "딱 한 단어야. 끝맺음은 있어야지."
 
+# game/scenes/prologue.rpy:40
+translate korean prologue_0_1_6e4abd1c:
+
+    # n "The ink does not dry. It rises."
+    n "잉크가 마르지 않는다. 솟아오른다."
+
 # game/scenes/prologue.rpy:45
 translate korean prologue_0_1_7a105ab9:
 
@@ -89,6 +95,12 @@ translate korean prologue_0_1_5b87769e:
     # echo "I came out of a book, apparently. Don’t look so pleased with yourself, scribbler."
     echo "보아하니 책에서 나왔나 보군. 무슨 대단한 일이라도 해낸 얼굴 하지 마, 글쟁이."
 
+# game/scenes/prologue.rpy:65
+translate korean prologue_0_1_c9944d47:
+
+    # n "He turns a full circle. His hand goes to his chest, to the gold feather there, and stays."
+    n "그가 제자리에서 한 바퀴 돈다. 손이 가슴께로, 거기 달린 금빛 깃털로 향하더니 그대로 머문다."
+
 # game/scenes/prologue.rpy:68
 translate korean prologue_0_1_c802efcf:
 
@@ -124,6 +136,12 @@ translate korean prologue_0_1_887813e5:
 
     # echo "I was dragged out of the dark by a typo."
     echo "오타 하나 때문에 어둠 속에서 끌려 나왔다는 건가."
+
+# game/scenes/prologue.rpy:77
+translate korean prologue_0_1_ab1624f6:
+
+    # n "He laughs. It is the laugh of someone who has run out of other options."
+    n "그가 웃는다. 다른 선택지를 모조리 써 버린 사람의 웃음이다."
 
 # game/scenes/prologue.rpy:80
 translate korean prologue_0_1_9939ccc8:
@@ -161,6 +179,12 @@ translate korean prologue_0_1_70d8b7b0:
     # echo "I didn’t ask what your mother called you. It’s what I’m calling you until this gets less ridiculous."
     echo "네 어머니가 널 뭐라고 불렀는지는 안 물었어. 이 우스운 꼴이 좀 나아질 때까진 그렇게 부를 거다."
 
+# game/scenes/prologue.rpy:93
+translate korean prologue_0_1_3050b55f:
+
+    # n "He strides toward the archive door. At the threshold he stops as if he has walked into glass."
+    n "그가 성큼성큼 문으로 걸어간다. 그러다 문턱에서, 유리에 부딪힌 사람처럼 멈춰 선다."
+
 # game/scenes/prologue.rpy:101
 translate korean prologue_0_1_06df5927:
 
@@ -178,6 +202,12 @@ translate korean prologue_0_1_f2bb9a4b:
 
     # mc "I don’t know! I didn’t know it could do anything!"
     mc "나도 몰라! 이게 뭘 할 수 있는 줄도 몰랐다고!"
+
+# game/scenes/prologue.rpy:105
+translate korean prologue_0_1_0ba737a4:
+
+    # n "You lift the Folio. He takes one step toward you. The threshold lets him cross. He steps back. It stops him."
+    n "폴리오를 들어 올린다. 그가 이쪽으로 한 걸음 다가온다. 문턱이 그를 통과시킨다. 그가 뒤로 한 걸음 물러난다. 문턱이 그를 막는다."
 
 # game/scenes/prologue.rpy:110
 translate korean prologue_0_1_1b0614f2:
@@ -299,11 +329,23 @@ translate korean prologue_0_2_ac95ba79:
     # echo "And?"
     echo "그래서?"
 
+# game/scenes/prologue.rpy:145
+translate korean prologue_0_2_adf1de07:
+
+    # n "You turn the Folio toward the light. A new line has appeared at the bottom of page eleven, in a hand you do not know."
+    n "폴리오를 빛 쪽으로 돌린다. 11페이지 맨 아래에 새로운 한 줄이 나타나 있다. 모르는 필체다."
+
 # game/scenes/prologue.rpy:151
 translate korean prologue_0_2_1e1acd73:
 
     # mc "“Thirty pages. One name will remain.”"
     mc "“서른 페이지. 이름은 하나만 남으리라.”"
+
+# game/scenes/prologue.rpy:151
+translate korean prologue_0_2_fd15e040:
+
+    # n "The first light touches the window. The top corner of page one begins to curl, and a fine line of ash drifts up from it."
+    n "첫 햇살이 창에 닿는다. 첫 페이지의 위쪽 귀퉁이가 말려 들기 시작하고, 가느다란 재 한 줄기가 피어오른다."
 
 # game/scenes/prologue.rpy:163
 translate korean prologue_0_2_20dd67bf:
@@ -317,11 +359,23 @@ translate korean prologue_0_2_c30c36ff:
     # mc "Something is. I think it just started."
     mc "그러게. 방금 시작된 것 같아."
 
+# game/scenes/prologue.rpy:165
+translate korean prologue_0_2_38085edb:
+
+    # n "The door at the far end of the archive opens. Someone stands in it, holding a cup of tea, mid-sip. He is wearing a hat."
+    n "기록 보관소 저편의 문이 열린다. 누군가 서 있다. 찻잔을 들고, 막 한 모금 마시던 참이다. 머리에는 모자를 쓰고 있다."
+
 # game/scenes/prologue.rpy:182
 translate korean prologue_0_2_f056a0e5:
 
     # wanderer "..."
     wanderer "……"
+
+# game/scenes/prologue.rpy:179
+translate korean prologue_0_2_e0e7d275:
+
+    # n "The cup stops halfway to his mouth."
+    n "찻잔이 입으로 가던 도중에 멈춘다."
 
 translate korean strings:
 

@@ -363,6 +363,8 @@ label act3_3_4:
         n "The Folio slides through the slot. The Doctor takes it, but keeps it within sight."
         play sound audio.sfx_page
         dottore "Thank you. I’ll keep it safe until we’re finished."
+        show echo grieving at at_left, echo_shade
+        with soft_dissolve
         echo "He has the book. Don’t let him keep it."
 
 label act3_3_5:

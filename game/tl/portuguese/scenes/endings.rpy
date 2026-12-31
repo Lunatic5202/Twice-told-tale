@@ -22,6 +22,12 @@ translate portuguese ending_shared_beat_bddba00a:
     # nahida "And you never thought anyone else might answer back."
     nahida "E nunca pensou que alguém pudesse responder à altura."
 
+# game/scenes/endings.rpy:18
+translate portuguese ending_shared_beat_d7ae6390:
+
+    # n "The Wanderer and the Echo press their palms to the open page. The Folio answers with their joined mark; Dottore’s ink peels away from the margin."
+    n "O Andarilho e o Eco encostam as palmas na página aberta. O Fólio responde com a marca unida dos dois; a tinta de Dottore se descola da margem."
+
 # game/scenes/endings.rpy:25
 translate portuguese ending_shared_beat_b661488c:
 
@@ -39,6 +45,30 @@ translate portuguese ending_shared_beat_40d5aed3:
 
     # dottore "(softly) Fascinating."
     dottore "(baixinho) Fascinante."
+
+# game/scenes/endings.rpy:36
+translate portuguese ending_shared_beat_28e9e0c8:
+
+    # n "His false door folds shut. The gray masks scatter into the morning, leaving the street and the Folio in your hands."
+    n "A porta falsa dele se dobra e se fecha. As máscaras cinzentas se dispersam na manhã, e a rua e o Fólio ficam nas suas mãos."
+
+# game/scenes/endings.rpy:50
+translate portuguese ending_wanderer_2807214f:
+
+    # n "You write the Wanderer’s name on the last line, in full. The ink holds."
+    n "Você escreve o nome do Andarilho na última linha, por inteiro. A tinta resiste."
+
+# game/scenes/endings.rpy:51
+translate portuguese ending_wanderer_b33f1dce:
+
+    # n "The air goes quiet. Beside the Wanderer, the shimmer of the Echo thins to a breath, then to a light, then to a mark on the page."
+    n "O ar se aquieta. Ao lado do Andarilho, o brilho do Eco se afina até virar um sopro, depois uma luz, depois uma marca na página."
+
+# game/scenes/endings.rpy:55
+translate portuguese ending_wanderer_dbf11137:
+
+    # n "The Echo steps back, not erased but settled. He smiles. It isn’t unkind."
+    n "O Eco dá um passo para trás: não apagado, mas em paz. Ele sorri. Não é um sorriso cruel."
 
 # game/scenes/endings.rpy:41
 translate portuguese ending_wanderer_10762294:
@@ -94,17 +124,47 @@ translate portuguese ending_wanderer_4441959b:
     # echo "Constantly."
     echo "Sem parar."
 
+# game/scenes/endings.rpy:70
+translate portuguese ending_wanderer_5e5c633a:
+
+    # n "Weeks later, the Wanderer sits alone at the annex table. He has made two cups of tea. He drinks one. He leaves the other, steaming, on the other side."
+    n "Semanas depois, o Andarilho está sentado sozinho à mesa do anexo. Ele fez duas xícaras de chá. Bebe uma. Deixa a outra, fumegante, do outro lado."
+
 # game/scenes/endings.rpy:54
 translate portuguese ending_wanderer_4df98583:
 
     # wanderer "(to the empty chair) ...It’s not sugary."
     wanderer "(para a cadeira vazia) …Está sem açúcar."
 
+# game/scenes/endings.rpy:72
+translate portuguese ending_wanderer_760d7fdb:
+
+    # n "The cup is empty when he looks back. Neither of them is surprised."
+    n "Quando ele olha de novo, a xícara está vazia. Nenhum dos dois se surpreende."
+
+# game/scenes/endings.rpy:73
+translate portuguese ending_wanderer_239dba26:
+
+    # n "He puts on his hat. He steps into the sunlight. Behind him, the Folio closes of its own accord, and the cover reads:"
+    n "Ele põe o chapéu. Sai para a luz do sol. Atrás dele, o Fólio se fecha sozinho, e na capa se lê:"
+
 # game/scenes/endings.rpy:57
 translate portuguese ending_wanderer_1384d69a:
 
     # n "A Tale Told Once, and Well."
     n "Um conto contado uma só vez, e bem contado."
+
+# game/scenes/endings.rpy:97
+translate portuguese ending_scaramouche_8cc650fc:
+
+    # n "You write the Echo’s name. His real one. The one he gave you in the dark, in the first week, and told you to forget."
+    n "Você escreve o nome do Eco. O verdadeiro. Aquele que ele lhe deu no escuro, na primeira semana, e mandou você esquecer."
+
+# game/scenes/endings.rpy:100
+translate portuguese ending_scaramouche_4e9fa5a8:
+
+    # n "The Wanderer’s shoulders drop. For a heartbeat he looks frightened, as someone does before a door they chose to walk through. Then he exhales."
+    n "Os ombros do Andarilho caem. Por um instante ele parece assustado, como quem está diante de uma porta que escolheu atravessar. Então solta o ar."
 
 # game/scenes/endings.rpy:79
 translate portuguese ending_scaramouche_ef78d36a:
@@ -148,6 +208,12 @@ translate portuguese ending_scaramouche_792576a2:
     # wanderer "I know. I just needed to hear you say it."
     wanderer "Eu sei. Só precisava ouvir você dizer."
 
+# game/scenes/endings.rpy:117
+translate portuguese ending_scaramouche_6197c06e:
+
+    # n "The Wanderer passes the hat to him. It is the only goodbye he knows how to give."
+    n "O Andarilho entrega o chapéu a ele. É o único adeus que ele sabe dar."
+
 # game/scenes/endings.rpy:90
 translate portuguese ending_scaramouche_9fd9d384:
 
@@ -172,11 +238,41 @@ translate portuguese ending_scaramouche_555cf390:
     # wanderer "I know."
     wanderer "Eu sei."
 
+# game/scenes/endings.rpy:123
+translate portuguese ending_scaramouche_8d496aa9:
+
+    # n "Time passes. The Echo, now whole, keeps the archive. He lights the lamps. He labels the shelves in an angry, beautiful hand."
+    n "O tempo passa. O Eco, agora inteiro, cuida do arquivo. Acende as lamparinas. Etiqueta as estantes numa letra raivosa e bonita."
+
+# game/scenes/endings.rpy:124
+translate portuguese ending_scaramouche_12e71469:
+
+    # n "He is not kind to scholars. He is very kind to the ones who forget their umbrellas."
+    n "Não é gentil com os estudiosos. É muito gentil com quem esquece o guarda-chuva."
+
+# game/scenes/endings.rpy:125
+translate portuguese ending_scaramouche_caa9cc37:
+
+    # n "On the first day of each month, the Folio opens on the table, and a new line appears in the margin, in a hand like his own, but softer."
+    n "No primeiro dia de cada mês, o Fólio se abre sobre a mesa, e uma linha nova aparece na margem, numa letra como a dele, só que mais suave."
+
 # game/scenes/endings.rpy:97
 translate portuguese ending_scaramouche_13fc649e:
 
     # margin "Tea’s getting cold. Come to bed."
     margin "O chá está esfriando. Vem dormir."
+
+# game/scenes/endings.rpy:127
+translate portuguese ending_scaramouche_ca60c7ba:
+
+    # n "He smiles at it, as if he’d written it himself. Maybe he did."
+    n "Ele sorri para ela, como se a tivesse escrito. Talvez tenha mesmo."
+
+# game/scenes/endings.rpy:150
+translate portuguese ending_true_0226e5cd:
+
+    # n "You set the pen down on the page."
+    n "Você pousa a Pena sobre a página."
 
 # game/scenes/endings.rpy:119
 translate portuguese ending_true_c788d20b:
@@ -226,6 +322,18 @@ translate portuguese ending_true_a7504fb4:
     # echo "You’ve been explaining. I’ve been shouting. You keep calling that a conversation."
     echo "Você explica. Eu grito. E você insiste em chamar isso de conversa."
 
+# game/scenes/endings.rpy:167
+translate portuguese ending_true_1b2044dd:
+
+    # n "A pause. Then both of them, at the same time, begin to laugh, helplessly, the way two people do at the end of a very long funeral."
+    n "Uma pausa. Então os dois, ao mesmo tempo, começam a rir, sem conseguir parar, como se ri no fim de um funeral muito longo."
+
+# game/scenes/endings.rpy:171
+translate portuguese ending_true_9691bc8e:
+
+    # n "They pick it up together. Two hands on one pen. They write."
+    n "Eles a pegam juntos. Duas mãos numa só Pena. Eles escrevem."
+
 # game/scenes/endings.rpy:133
 translate portuguese ending_true_e367a51e:
 
@@ -261,6 +369,24 @@ translate portuguese ending_true_46d09573:
 
     # wanderer "He came back. And he had to learn what to do next."
     wanderer "Ele voltou. E teve que aprender o que fazer depois."
+
+# game/scenes/endings.rpy:179
+translate portuguese ending_true_8e5f9c23:
+
+    # n "The page fills itself. The words rise from white into gold. When it is done, the Folio snaps shut with a sound like a door closing in a house that is, at last, warm."
+    n "A página se preenche sozinha. As palavras sobem do branco para o dourado. Quando termina, o Fólio se fecha com um estalo, como uma porta se fechando numa casa que está, enfim, aquecida."
+
+# game/scenes/endings.rpy:186
+translate portuguese ending_true_eace5546:
+
+    # n "The Wanderer and the Echo sit on either side of you. They have, somehow, begun to share the body: the Echo steps out for an hour each evening, for tea, and steps back in for the night."
+    n "O Andarilho e o Eco estão sentados um de cada lado seu. De algum jeito, começaram a dividir o corpo: o Eco sai por uma hora toda noitinha, para o chá, e volta para dentro na hora de dormir."
+
+# game/scenes/endings.rpy:187
+translate portuguese ending_true_c66a2108:
+
+    # n "The arrangement is not elegant. It is theirs."
+    n "O arranjo não é elegante. É deles."
 
 # game/scenes/endings.rpy:144
 translate portuguese ending_true_f1088bab:
@@ -376,6 +502,12 @@ translate portuguese ending_gnosis_box_ababf560:
     # mc "I don’t know. Every time I try to describe it, I remember a different room."
     mc "Não sei. Toda vez que tento descrever, me lembro de uma sala diferente."
 
+# game/scenes/endings.rpy:237
+translate portuguese ending_gnosis_box_1de62578:
+
+    # n "The Wanderer reaches for the case. The Echo catches his wrist. For once, neither makes a joke."
+    n "O Andarilho estende a mão para a caixa. O Eco segura o pulso dele. Pela primeira vez, nenhum dos dois faz piada."
+
 # game/scenes/endings.rpy:187
 translate portuguese ending_gnosis_box_92d6a9bb:
 
@@ -406,6 +538,12 @@ translate portuguese ending_gnosis_box_241da3bf:
     # echo "The part where you convince yourself that knowing a thing and surviving it are the same achievement."
     echo "A parte em que você se convence de que saber uma coisa e sobreviver a ela são a mesma conquista."
 
+# game/scenes/endings.rpy:245
+translate portuguese ending_gnosis_box_c1b2b373:
+
+    # n "A thin violet line appears between the lid and the case. It does not brighten. It does not fade."
+    n "Uma linha fina e violeta aparece entre a tampa e a caixa. Não fica mais forte. Não some."
+
 # game/scenes/endings.rpy:193
 translate portuguese ending_gnosis_box_a9dbabae:
 
@@ -430,17 +568,35 @@ translate portuguese ending_gnosis_box_15521111:
     # mc "Which version?"
     mc "Qual das versões?"
 
+# game/scenes/endings.rpy:250
+translate portuguese ending_gnosis_box_f298b23f:
+
+    # n "Silence. The case gives a small, dry click from the inside. Nobody touches it."
+    n "Silêncio. A caixa dá um estalo pequeno e seco, por dentro. Ninguém encosta nela."
+
 # game/scenes/endings.rpy:198
 translate portuguese ending_gnosis_box_084678ba:
 
     # echo "Put it away, Quill. Not because it’s harmless. Because you don’t know what question you asked it."
     echo "Guarde a caixa, Peninha. Não porque seja inofensiva. Porque você não sabe que pergunta fez a ela."
 
+# game/scenes/endings.rpy:252
+translate portuguese ending_gnosis_box_b2234bce:
+
+    # n "You close the cabinet around the case. The violet line remains visible through the keyhole."
+    n "Você fecha a caixa no armário. A linha violeta continua visível pelo buraco da fechadura."
+
 # game/scenes/endings.rpy:200
 translate portuguese ending_gnosis_box_52102821:
 
     # n "You wanted to know what was inside. You never asked what opening it would make of you."
     n "Você queria saber o que havia dentro. Nunca perguntou o que abri-lo faria de você."
+
+# game/scenes/endings.rpy:276
+translate portuguese ending_burned_pages_5e369b52:
+
+    # n "You turn toward the Margin Door. It is the way out. The way back to the archive. The way you promised you would come."
+    n "Você se vira para a Porta da Margem. É a saída. O caminho de volta ao arquivo. O caminho por onde você prometeu voltar."
 
 # game/scenes/endings.rpy:221
 translate portuguese ending_burned_pages_d0b5c770:
@@ -472,17 +628,47 @@ translate portuguese ending_burned_pages_e1d123e5:
     # echo "You promised you’d be at the door. You are. Look at it. You’re standing in front of it and still looking for somewhere else to run."
     echo "Você prometeu que estaria na porta. E está. Olhe para ela. Está parada bem na frente dela e ainda procurando outro lugar para fugir."
 
+# game/scenes/endings.rpy:284
+translate portuguese ending_burned_pages_b8f1e31e:
+
+    # n "The Margin Door opens. Beyond it is the Archive Annex, warm lamplight and the familiar low table. The distance is only a few steps."
+    n "A Porta da Margem se abre. Do outro lado está o Anexo do Arquivo, com a luz quente da lamparina e a mesa baixa de sempre. São só alguns passos."
+
 # game/scenes/endings.rpy:227
 translate portuguese ending_burned_pages_854a073c:
 
     # wanderer "Then come back. We’ll do it together."
     wanderer "Então volte. A gente faz isso junto."
 
+# game/scenes/endings.rpy:290
+translate portuguese ending_burned_pages_8f1920a1:
+
+    # n "The Pen grows hot in your hand. A burning line travels from the nib across the page, toward the two figures."
+    n "A Pena esquenta na sua mão. Uma linha em brasa avança da ponta pela página, na direção das duas figuras."
+
+# game/scenes/endings.rpy:291
+translate portuguese ending_burned_pages_1bc228fe:
+
+    # n "The door is open. The choice is not whether you can reach it. It is whether you will leave them to finish the page without you."
+    n "A porta está aberta. A questão não é se você consegue alcançá-la. É se vai deixar que eles terminem a página sem você."
+
 # game/scenes/endings.rpy:229
 translate portuguese ending_burned_pages_11b1f5e8:
 
     # mc "I’m sorry."
     mc "Desculpa."
+
+# game/scenes/endings.rpy:296
+translate portuguese ending_burned_pages_bed84bd4:
+
+    # n "You step through the Margin Door. It shuts like a book. On the other side, the room is empty. The tea is cold. The Folio is open to a page with no words on it."
+    n "Você atravessa a Porta da Margem. Ela se fecha como um livro. Do outro lado, a sala está vazia. O chá está frio. O Fólio está aberto numa página sem palavra nenhuma."
+
+# game/scenes/endings.rpy:302
+translate portuguese ending_burned_pages_d1de20de:
+
+    # n "The archive door at dawn. The Wanderer and the Echo stand where you left them. The last page burns between them, but neither lets go."
+    n "A porta do arquivo, ao amanhecer. O Andarilho e o Eco estão onde você os deixou. A última página queima entre os dois, mas nenhum deles solta."
 
 # game/scenes/endings.rpy:232
 translate portuguese ending_burned_pages_454d4768:
@@ -508,17 +694,41 @@ translate portuguese ending_burned_pages_7814aeae_1:
     # echo "I know."
     echo "Eu sei."
 
+# game/scenes/endings.rpy:309
+translate portuguese ending_burned_pages_b4ad9243:
+
+    # n "The Echo looks toward the empty street. His expression is not anger. It is worse: recognition."
+    n "O Eco olha para a rua vazia. O que há no rosto dele não é raiva. É pior: ele já esperava por isso."
+
 # game/scenes/endings.rpy:237
 translate portuguese ending_burned_pages_912b8c6f:
 
     # echo "I believed her."
     echo "Eu acreditei nela."
 
+# game/scenes/endings.rpy:311
+translate portuguese ending_burned_pages_6fb4d1e7:
+
+    # n "The page folds inward. The two names remain legible for one last second, side by side. Then the ink goes gray."
+    n "A página se dobra para dentro. Os dois nomes continuam legíveis por um último segundo, lado a lado. Então a tinta fica cinza."
+
+# game/scenes/endings.rpy:316
+translate portuguese ending_burned_pages_6d273642:
+
+    # n "Later, you reach for the Pen to rewrite the page. The nib will not touch the paper. The Wanderer, appearing in the doorway, gently closes the Folio."
+    n "Mais tarde, você estende a mão para a Pena, para reescrever a página. A ponta se recusa a tocar o papel. O Andarilho surge na porta e fecha o Fólio com delicadeza."
+
 # game/scenes/endings.rpy:240
 translate portuguese ending_burned_pages_7559944d:
 
     # wanderer "Don’t. You don’t get to take it back just because you regret it."
     wanderer "Não faça isso. Você não pode voltar atrás só porque se arrependeu."
+
+# game/scenes/endings.rpy:320
+translate portuguese ending_burned_pages_43689760:
+
+    # n "He leaves the book with you. No one writes on the page again."
+    n "Ele deixa o livro com você. Ninguém nunca mais escreve naquela página."
 
 # game/scenes/endings.rpy:242
 translate portuguese ending_burned_pages_e87504ab:
@@ -531,6 +741,12 @@ translate portuguese ending_blank_page_bfd31ea2:
 
     # dottore "How interesting. You have learned to fear the Pen. Tell me, Archivist: if the corrector is wrong, who corrects the corrector?"
     dottore "Que interessante. A senhora aprendeu a temer a Pena. Diga-me, Arquivista: se o revisor erra, quem revisa o revisor?"
+
+# game/scenes/endings.rpy:346
+translate portuguese ending_blank_page_95096eb0:
+
+    # n "You look down. The nib is black. Your fingers are clean."
+    n "Você olha para baixo. A ponta está preta. Seus dedos estão limpos."
 
 # game/scenes/endings.rpy:266
 translate portuguese ending_blank_page_f5db71b9:
@@ -549,6 +765,12 @@ translate portuguese ending_blank_page_fb282334:
 
     # dottore "And does it belong to you?"
     dottore "E por acaso é sua?"
+
+# game/scenes/endings.rpy:354
+translate portuguese ending_blank_page_48847782:
+
+    # n "The two figures stand on either side of you. Their outlines tremble, not like ink running, but like a drawing waiting for its artist to decide whether it should remain."
+    n "As duas figuras estão de pé, uma de cada lado seu. Os contornos tremem, não como tinta escorrendo, mas como um desenho à espera de que o artista decida se ele deve ficar."
 
 # game/scenes/endings.rpy:270
 translate portuguese ending_blank_page_7cbb11dd:
@@ -574,6 +796,12 @@ translate portuguese ending_blank_page_0624f880:
     # wanderer "Sometimes they do. Sometimes you have to ask what someone needs first."
     wanderer "Às vezes ajudam. Às vezes é preciso perguntar primeiro do que a pessoa precisa."
 
+# game/scenes/endings.rpy:359
+translate portuguese ending_blank_page_b34b430e:
+
+    # n "The Echo looks at the last line. There is room for his name. Room for the Wanderer’s. Room for both. The page waits, patient and terrible."
+    n "O Eco olha para a última linha. Há espaço para o nome dele. Espaço para o do Andarilho. Espaço para os dois. A página espera, paciente e terrível."
+
 # game/scenes/endings.rpy:275
 translate portuguese ending_blank_page_320cd7cd:
 
@@ -598,11 +826,41 @@ translate portuguese ending_blank_page_bcabd07e:
     # wanderer "And if you write nothing, don’t call it mercy on our behalf. Let it be your choice—and let us be more than the thing you leave blank."
     wanderer "E, se não escrever nada, não chame isso de misericórdia em nosso nome. Que seja escolha sua — e que a gente seja mais do que aquilo que você deixa em branco."
 
+# game/scenes/endings.rpy:364
+translate portuguese ending_blank_page_98103ee7:
+
+    # n "The Pen lowers. Its tip hovers above the paper. A drop of ink gathers, perfectly round."
+    n "A Pena desce. A ponta paira sobre o papel. Uma gota de tinta se forma, perfeitamente redonda."
+
+# game/scenes/endings.rpy:367
+translate portuguese ending_blank_page_32e12ba8:
+
+    # n "It falls. For a moment, the dot is the only mark in the world."
+    n "Ela cai. Por um momento, o ponto é a única marca no mundo."
+
+# game/scenes/endings.rpy:370
+translate portuguese ending_blank_page_8423d5d1:
+
+    # n "The dot vanishes. Nothing is written."
+    n "O ponto desaparece. Nada foi escrito."
+
+# game/scenes/endings.rpy:371
+translate portuguese ending_blank_page_8d3d68ed:
+
+    # n "The page remains. The figures are not visible; the page may simply be too white to show them. There is no sound of a door closing. There is no sound of a book closing."
+    n "A página permanece. As figuras não estão visíveis; talvez a página só seja branca demais para mostrá-las. Não há som de porta se fechando. Não há som de livro se fechando."
+
 # game/scenes/endings.rpy:283
 translate portuguese ending_blank_page_abb6a13e:
 
     # n "The story does not tell you what happened. For once, it does not pretend that silence is an answer."
     n "A história não conta o que aconteceu. Pela primeira vez, não finge que o silêncio é uma resposta."
+
+# game/scenes/endings.rpy:395
+translate portuguese ending_neutral_5bf4972e:
+
+    # n "The Echo steps forward and takes the pen from your hand, gently. It’s the first time he has ever touched something of yours without being asked."
+    n "O Eco dá um passo à frente e tira a Pena da sua mão, com cuidado. É a primeira vez que ele toca em algo seu sem que lhe peçam."
 
 # game/scenes/endings.rpy:304
 translate portuguese ending_neutral_d3e669c5:
@@ -646,6 +904,12 @@ translate portuguese ending_neutral_4b73708e:
     # echo "It’s an honest one. You can improve it tomorrow."
     echo "É um começo honesto. Você pode melhorar amanhã."
 
+# game/scenes/endings.rpy:409
+translate portuguese ending_neutral_446e7331:
+
+    # n "Weeks later, their arguments still fill the annex. This time, neither mistakes an argument for a goodbye."
+    n "Semanas depois, as discussões deles ainda enchem o anexo. Desta vez, nenhum dos dois confunde uma discussão com um adeus."
+
 # game/scenes/endings.rpy:316
 translate portuguese ending_neutral_05047b20:
 
@@ -688,11 +952,23 @@ translate portuguese ending_neutral_000ff509:
     # n "They do not forgive each other today. They do not leave, either. The page stays open."
     n "Hoje eles não se perdoam. Também não vão embora. A página continua aberta."
 
+# game/scenes/endings.rpy:445
+translate portuguese ending_archivist_46abdd3d:
+
+    # n "The Doctor takes the pen without a word. He doesn’t gloat. That is the worst thing about it."
+    n "O Doutor pega a Pena sem dizer uma palavra. Ele não se gaba. Isso é o pior de tudo."
+
 # game/scenes/endings.rpy:344
 translate portuguese ending_archivist_a8d7ff8c:
 
     # dottore "Thank you. I’ll be fair. A very small fee. One page."
     dottore "Obrigado. Serei justo. Uma taxa módica: uma página."
+
+# game/scenes/endings.rpy:450
+translate portuguese ending_archivist_1c16ac53:
+
+    # n "He writes. The Echo’s name goes first, then the Wanderer’s. Then, last, yours."
+    n "Ele escreve. O nome do Eco some primeiro, depois o do Andarilho. Então, por último, o seu."
 
 # game/scenes/endings.rpy:346
 translate portuguese ending_archivist_5bfea997:
@@ -706,6 +982,18 @@ translate portuguese ending_archivist_e3df521c:
     # echo "(almost kind) You’re not stupid. You were frightened. That’s different."
     echo "(quase gentil) Você não é burra. Estava com medo. É diferente."
 
+# game/scenes/endings.rpy:456
+translate portuguese ending_archivist_663180a8:
+
+    # n "The street is empty. The lamp outside the archive is out."
+    n "A rua está vazia. A lamparina do lado de fora do arquivo está apagada."
+
+# game/scenes/endings.rpy:479
+translate portuguese ending_burn_it_down_6e4bd82d:
+
+    # n "You pull the Folio apart. The paper screams."
+    n "Você rasga o Fólio ao meio. O papel grita."
+
 # game/scenes/endings.rpy:372
 translate portuguese ending_burn_it_down_bbb25c5d:
 
@@ -717,6 +1005,12 @@ translate portuguese ending_burn_it_down_944d88a1:
 
     # echo "(laughing, high and cracked) You broke it. You broke the only place we were both real."
     echo "(rindo, agudo, com a voz falhando) Você quebrou. Quebrou o único lugar onde nós dois éramos reais."
+
+# game/scenes/endings.rpy:482
+translate portuguese ending_burn_it_down_801a89c4:
+
+    # n "The Echo steps back into the flame. The Wanderer reaches for him. The page between their hands goes gray, and then goes out."
+    n "O Eco recua para dentro das chamas. O Andarilho tenta alcançá-lo. A página entre as mãos deles fica cinza e depois se apaga."
 
 # game/scenes/endings.rpy:397
 translate portuguese ending_quiet_page_1ed5272b:
@@ -742,6 +1036,18 @@ translate portuguese ending_quiet_page_9cbd11aa:
     # echo "Then don’t write. Just stay with us."
     echo "Então não escreva. Só fique conosco."
 
+# game/scenes/endings.rpy:512
+translate portuguese ending_quiet_page_a63d68da:
+
+    # n "The Echo waits at the door. The street fills with light. You are not there."
+    n "O Eco espera na porta. A rua se enche de luz. Você não está lá."
+
+# game/scenes/endings.rpy:517
+translate portuguese ending_quiet_page_3599aafe:
+
+    # n "The Wanderer is the one who finally comes to find you, hat in his hand and eyes red."
+    n "É o Andarilho quem enfim vai procurar você, de chapéu na mão e olhos vermelhos."
+
 # game/scenes/endings.rpy:404
 translate portuguese ending_quiet_page_12d11161:
 
@@ -754,15 +1060,32 @@ translate portuguese ending_quiet_page_8aaf925d:
     # wanderer "He wasn’t angry. That’s what I can’t forgive."
     wanderer "Ele não estava com raiva. É isso que eu não consigo perdoar."
 
+# game/scenes/endings.rpy:540
+translate portuguese ending_epilogue_62e82052:
+
+    # n "The Folio, open on a shelf in a library you’ve never seen. A hand, which might be anyone’s, turns the page."
+    n "O Fólio, aberto numa estante de uma biblioteca que você nunca viu. Uma mão, que poderia ser de qualquer pessoa, vira a página."
+
+# game/scenes/endings.rpy:541
+translate portuguese ending_epilogue_4afe5ec5:
+
+    # n "There is one more line below the last one, in a hand that isn’t the Wanderer’s or the Echo’s or yours."
+    n "Há mais uma linha abaixo da última, numa letra que não é a do Andarilho, nem a do Eco, nem a sua."
+
 # game/scenes/endings.rpy:427
 translate portuguese ending_epilogue_cfe7f243:
 
     # newline_char "And if you find this book, mend it gently. It’s been through a lot."
     newline_char "E, se você encontrar este livro, remende-o com cuidado. Ele já passou por muita coisa."
 
+# game/scenes/endings.rpy:543
+translate portuguese ending_epilogue_72b359a6:
+
+    # n "The hand closes the cover."
+    n "A mão fecha a capa."
+
 # game/scenes/endings.rpy:429
 translate portuguese ending_epilogue_87039d56:
 
     # n "TWICE-TOLD TALE"
     n "TWICE-TOLD TALE"
-

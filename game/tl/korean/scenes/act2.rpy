@@ -23,6 +23,12 @@ translate korean act2_2_1_8c5f7d0b:
     # nahida "If the ink cracks, stop. It means someone is being hurt. I cannot always tell who."
     nahida "잉크에 금이 가면 멈춰. 누군가 상처 입고 있다는 뜻이야. 그게 누군지는 나도 늘 알 수 있는 건 아니야."
 
+# game/scenes/act2.rpy:21
+translate korean act2_2_1_194f955f:
+
+    # n "Ahead, a wooden veranda emerges from the mist. A hidden mansion, half swallowed by moss and ferns. A single lantern burns inside."
+    n "저 앞, 안개 속에서 나무 툇마루가 모습을 드러낸다. 이끼와 고사리에 반쯤 삼켜진, 숨겨진 저택이다. 안에 등불 하나가 켜져 있다."
+
 # game/scenes/act2.rpy:19
 translate korean act2_2_1_4cd73b04:
 
@@ -59,6 +65,12 @@ translate korean act2_2_1_be6093e8:
     # echo "I had time."
     echo "시간은 남아돌았으니까."
 
+# game/scenes/act2.rpy:32
+translate korean act2_2_1_05a6dccc:
+
+    # n "The Wanderer stops at the last step of the veranda. He does not cross the threshold. His hand rests on the doorframe, white-knuckled."
+    n "방랑자가 툇마루의 마지막 계단에서 멈춘다. 문턱은 넘지 않는다. 문틀을 짚은 손의 마디가 하얗다."
+
 # game/scenes/act2.rpy:26
 translate korean act2_2_1_fc9f6659:
 
@@ -89,11 +101,23 @@ translate korean act2_2_1_09822279:
     # n "The Wanderer looks down, as if the step has personally betrayed him."
     n "방랑자가 발밑을 내려다본다. 마치 디딤돌이 몸소 자신을 배신하기라도 했다는 듯이."
 
+# game/scenes/act2.rpy:40
+translate korean act2_2_1_d2143ae8:
+
+    # n "The Echo walks in. You follow."
+    n "잔향이 안으로 들어간다. 그 뒤를 따른다."
+
 # game/scenes/act2.rpy:42
 translate korean act2_2_2_7a6c7140:
 
     # echo "(very quiet) Hm. They made me smaller than I remember."
     echo "(아주 조용히) 흠. 기억보다 작게 만들었군."
+
+# game/scenes/act2.rpy:52
+translate korean act2_2_2_b48f523f:
+
+    # n "Footsteps. The screens slide open. Two women enter. One in purple and silver, her expression a grief held very still. The other in white and red, ears forward, a small curve to her mouth."
+    n "발소리. 장지문이 열리고 두 여인이 들어온다. 한 사람은 보랏빛과 은빛 차림이다. 슬픔을 꼼짝 못 하게 붙들어 둔 표정이다. 다른 한 사람은 희고 붉은 차림이다. 귀를 앞으로 세운 채, 입가에 옅은 미소를 걸고 있다."
 
 # game/scenes/act2.rpy:48
 translate korean act2_2_2_15948a3e:
@@ -136,6 +160,12 @@ translate korean act2_2_2_4ef084ad:
 
     # miko "No. But it will be his problem if you leave him here."
     miko "그렇죠. 하지만 여기 두고 가면 이 아이가 떠안을 문제가 될 거예요."
+
+# game/scenes/act2.rpy:69
+translate korean act2_2_2_e878318c:
+
+    # n "Ei kneels. Her hand hovers over the puppet’s face and does not touch it."
+    n "에이가 무릎을 꿇는다. 손이 인형의 얼굴 위를 맴돌 뿐, 닿지는 않는다."
 
 # game/scenes/act2.rpy:61
 translate korean act2_2_2_603e02cd:
@@ -185,6 +215,12 @@ translate korean act2_2_2_260fc443:
     # ei "(a long breath) Then he will have rest."
     ei "(길게 숨을 내쉬며) 그렇다면 안식을 얻겠지."
 
+# game/scenes/act2.rpy:80
+translate korean act2_2_2_d7855142:
+
+    # n "She takes a small gold feather from her sleeve and presses it into the sleeper’s hand. His fingers curl around it without waking."
+    n "그녀가 소매에서 작은 금빛 깃털을 꺼내 잠든 이의 손에 쥐여 준다. 깨지도 않은 채, 손가락이 깃털을 감싸 쥔다."
+
 # game/scenes/act2.rpy:72
 translate korean act2_2_2_777f4fee:
 
@@ -208,6 +244,12 @@ translate korean act2_2_2_b41ea8b2:
 
     # ei "I hope he never has to wonder."
     ei "그런 의문을 품을 일이 없기를 바라오."
+
+# game/scenes/act2.rpy:90
+translate korean act2_2_2_4ced1ceb:
+
+    # n "The ink on the floor splits: a hairline crack running toward the Echo’s feet."
+    n "바닥의 잉크가 갈라진다. 실금 하나가 잔향의 발치로 뻗어 간다."
 
 # game/scenes/act2.rpy:82
 translate korean act2_2_2_43f9afba:
@@ -334,6 +376,12 @@ translate korean act2_2_3_ccfc98a7:
 
     # wanderer "It made me angrier. Then it made me feel stupid for being angry. Neither was fair to him."
     wanderer "더 화가 났어. 그다음엔 화내는 내가 한심해졌고. 어느 쪽도 그 녀석한텐 공평하지 않았지."
+
+# game/scenes/act2.rpy:145
+translate korean act2_2_3_9ec64891:
+
+    # n "He finally steps inside, one pace, and then stops."
+    n "그가 마침내 안으로 발을 들인다. 딱 한 걸음. 그리고 멈춘다."
 
 # game/scenes/act2.rpy:129
 translate korean act2_2_3_e3b626d2:
@@ -623,12 +671,23 @@ translate korean act2_2_4_228e2019:
     # n "The Folio lies open between you. Its next page smells faintly of iron and salt. Nobody reaches for it until the rain changes direction."
     n "폴리오가 모두의 사이에 펼쳐져 있다. 다음 페이지에서 쇠와 소금 냄새가 희미하게 풍긴다. 빗줄기가 방향을 바꿀 때까지, 아무도 그쪽으로 손을 뻗지 않는다."
 
+# game/scenes/act2.rpy:264
+translate korean act2_2_4_8edd57b9:
+
+    # n "Two students whisper at a window."
+    n "학생 둘이 창가에서 수군거린다."
 
 # game/scenes/act2.rpy:229
 translate korean act2_2_4_125652fa:
 
     # student "...a Fatui doctor. Asking about old Irminsul records. Nobody’s seen his face."
     student "……우인단 소속 박사래. 옛 세계수 기록을 캐묻고 다닌대. 얼굴 본 사람은 아무도 없고."
+
+# game/scenes/act2.rpy:268
+translate korean act2_2_4_2634af11:
+
+    # n "The Wanderer stops. His cup taps the sill once; he sets it down before it can slip."
+    n "방랑자가 걸음을 멈춘다. 찻잔이 창턱에 한 번, 달칵 부딪친다. 그는 손에서 미끄러지기 전에 찻잔을 내려놓는다."
 
 # game/scenes/act2.rpy:231
 translate korean act2_2_4_b940f708:
@@ -648,11 +707,23 @@ translate korean act2_2_4_56b1592a:
     # wanderer "Then stop repeating it in the corridor."
     wanderer "그럼 복도에서 그 얘기 그만 옮기고 다녀."
 
+# game/scenes/act2.rpy:274
+translate korean act2_2_4_71f28ab5:
+
+    # n "He walks on before the student can answer. He has not looked at either of you."
+    n "그는 학생이 대답하기도 전에 걸어가 버린다. 이쪽 두 사람은 한 번도 보지 않았다."
+
 # game/scenes/act2.rpy:243
 translate korean act2_2_5_f17cf739:
 
     # nahida "(voice only) This is the second room."
     nahida "(목소리만) 여기가 두 번째 방이야."
+
+# game/scenes/act2.rpy:288
+translate korean act2_2_5_3e75c4d5:
+
+    # n "Behind you, the Wanderer takes one step across the doorway. Then a second. Then stops."
+    n "뒤에서 방랑자가 문간 너머로 한 걸음 내딛는다. 그리고 두 걸음. 그리고 멈춘다."
 
 # game/scenes/act2.rpy:245
 translate korean act2_2_5_08f010f3:
@@ -678,11 +749,23 @@ translate korean act2_2_5_91370bbb:
     # echo "I’m saying it so you don’t have to pretend you’re fine."
     echo "괜찮은 척 안 해도 되게, 미리 말해 두는 거야."
 
+# game/scenes/act2.rpy:299
+translate korean act2_2_6_f238ee47:
+
+    # n "A man with a tied-back topknot and a worn yoriki’s coat leads a barefoot puppet into the yard. A red feather is stitched into his collar."
+    n "머리를 뒤로 묶어 올리고 낡은 요리키 겉옷을 걸친 남자가 맨발의 인형을 마당으로 데려온다. 옷깃에는 붉은 깃털이 꿰매어져 있다."
+
 # game/scenes/act2.rpy:256
 translate korean act2_2_6_45c20a78:
 
     # katsuragi "Found him wandering by the shore. No name, no people. Poor thing doesn’t even know where he’s from."
     katsuragi "바닷가에서 헤매고 있길래 데려왔네. 이름도 없고 식구도 없어. 가엾게도 제가 어디서 왔는지도 모른다지 뭔가."
+
+# game/scenes/act2.rpy:301
+translate korean act2_2_6_4118de79:
+
+    # n "His smile stays in place until the workers turn away."
+    n "일꾼들이 돌아설 때까지 그의 미소는 그대로다."
 
 # game/scenes/act2.rpy:258
 translate korean act2_2_6_74aa06b6:
@@ -714,6 +797,12 @@ translate korean act2_2_6_f53b7aa8:
     # katsuragi "No. It isn’t."
     katsuragi "그래. 이유는 아니지."
 
+# game/scenes/act2.rpy:307
+translate korean act2_2_6_dd5268c3:
+
+    # n "The puppet nods. He does not understand. He holds the feather close to his chest."
+    n "인형이 고개를 끄덕인다. 이해하지는 못한다. 그저 깃털을 가슴에 꼭 끌어안는다."
+
 # game/scenes/act2.rpy:270
 translate korean act2_2_6_8d8a4a2d:
 
@@ -725,6 +814,12 @@ translate korean act2_2_6_507b2685:
 
     # worker2 "Look at the hat. Look at the feet."
     worker2 "모자 좀 봐. 발은 또 어떻고."
+
+# game/scenes/act2.rpy:316
+translate korean act2_2_6_3941bc02:
+
+    # n "A broad-shouldered smith with a scarred forearm shoves a hammer into the puppet’s hands."
+    n "팔뚝에 흉터가 있는 떡 벌어진 대장장이가 인형의 손에 망치를 떠안긴다."
 
 # game/scenes/act2.rpy:273
 translate korean act2_2_6_a5d5fb60:
@@ -774,6 +869,12 @@ translate korean act2_2_7_081416de:
     # niwa "(shouting over the music) Kabukimono! Show them how a wanderer dances!"
     niwa "(음악 소리 너머로 외치며) 카부키모노! 방랑자의 춤이 뭔지 보여 줘라!"
 
+# game/scenes/act2.rpy:341
+translate korean act2_2_7_16311d9a:
+
+    # n "Beside you, the Echo’s foot is tapping the beat. He has not noticed."
+    n "옆에서 잔향의 발이 박자를 맞추고 있다. 본인은 모르고 있다."
+
 # game/scenes/act2.rpy:308
 translate korean act2_2_7_eaf408a4:
 
@@ -791,6 +892,12 @@ translate korean act2_2_7_22973294:
 
     # echo "I was. (He laughs, then doesn’t.) That’s the problem with it."
     echo "행복했지. (웃다가, 웃음을 거둔다.) 그게 문제야."
+
+# game/scenes/act2.rpy:370
+translate korean act2_2_7_992bac47:
+
+    # n "He notices. He looks at your foot. He looks away. His own does not stop."
+    n "그가 알아챈다. 이쪽 발을 본다. 눈길을 돌린다. 그의 발은 멈추지 않는다."
 
 # game/scenes/act2.rpy:322
 translate korean act2_2_8_581aaeb6:
@@ -810,6 +917,12 @@ translate korean act2_2_8_41a8bbb4:
     # escher "Skepticism is healthy. Try it first. I’ll stay as long as you like."
     escher "의심은 건강한 겁니다. 우선 써 보시지요. 원하시는 만큼 머물겠습니다."
 
+# game/scenes/act2.rpy:384
+translate korean act2_2_8_0d3c8cd0:
+
+    # n "The Wanderer, two paces inside the door, goes gray."
+    n "문 안쪽으로 두 걸음 들어선 방랑자의 얼굴이 잿빛이 된다."
+
 # game/scenes/act2.rpy:326
 translate korean act2_2_8_38f2eaba:
 
@@ -828,11 +941,23 @@ translate korean act2_2_8_670b8833:
     # wanderer "Look at his hands. Watch how he takes notes."
     wanderer "손을 봐. 메모하는 꼴을 봐."
 
+# game/scenes/act2.rpy:388
+translate korean act2_2_8_67429f5c:
+
+    # n "Escher smiles at a worker. The smile is the exact shape of a man examining a specimen."
+    n "에셔가 일꾼에게 미소 짓는다. 표본을 살피는 사람의 얼굴과 한 치도 다르지 않은 미소다."
+
 # game/scenes/act2.rpy:340
 translate korean act2_2_9_9a7c77ba:
 
     # n "The crystal marrow is the remains of a serpent. It was never going to burn clean."
     n "수정 골수는 뱀의 유해다. 애초에 깨끗하게 탈 리가 없었다."
+
+# game/scenes/act2.rpy:400
+translate korean act2_2_9_dcf91130:
+
+    # n "The puppet runs along the cots, bare feet gone black with soot. He is carrying a bundle of wet cloth."
+    n "인형이 병상 사이를 뛰어다닌다. 맨발은 그을음으로 새까맣다. 품에는 젖은 천 뭉치를 안고 있다."
 
 # game/scenes/act2.rpy:342
 translate korean act2_2_9_1a99397d:
@@ -869,6 +994,12 @@ translate korean act2_2_9_0c9504bd:
 
     # miko "I never lie about help. I only lie about how long it takes."
     miko "도움을 보낸다는 말은 거짓말 아니에요. 얼마나 걸릴지가 거짓말일 뿐이죠."
+
+# game/scenes/act2.rpy:418
+translate korean act2_2_9_2a7b3c4f:
+
+    # n "The Echo, watching, makes a tiny sound that is nearly a laugh."
+    n "지켜보던 잔향이 작은 소리를 흘린다. 하마터면 웃음이 될 뻔한 소리다."
 
 # game/scenes/act2.rpy:356
 translate korean act2_2_9_eb7e1693:
@@ -918,17 +1049,35 @@ translate korean act2_2_10_f41fa653:
     # escher "People say a great many things when they want to comfort someone."
     escher "누군가를 달래고 싶을 때, 사람은 온갖 말을 하는 법이지요."
 
+# game/scenes/act2.rpy:437
+translate korean act2_2_10_20c2fb5c:
+
+    # n "A wooden box is pressed into the puppet’s hands."
+    n "나무 상자 하나가 인형의 손에 쥐어진다."
+
 # game/scenes/act2.rpy:373
 translate korean act2_2_10_8cc63f52:
 
     # escher "The furnace needs purging. Take this to the heart of it. You’re the only one who can survive it."
     escher "용광로를 정화해야 합니다. 이걸 그 심장부까지 가져가 주십시오. 거기서 살아 나올 수 있는 건 당신뿐이니까요."
 
+# game/scenes/act2.rpy:444
+translate korean act2_2_10_4cb5123c:
+
+    # n "He comes out. He is alive. The box is open. Inside lies a small, withered, human heart."
+    n "그가 나온다. 살아 있다. 상자는 열려 있다. 안에는 작게 쪼그라든, 사람의 심장이 들어 있다."
+
 # game/scenes/act2.rpy:380
 translate korean act2_2_10_90e72933:
 
     # escher "(softly) From a man Niwa killed. For you. He knew what you wanted."
     escher "(부드럽게) 니와가 죽인 남자의 것입니다. 당신에게 주라더군요. 당신이 뭘 원하는지 알고 있었던 거지요."
+
+# game/scenes/act2.rpy:446
+translate korean act2_2_10_bbd81504:
+
+    # n "The puppet drops the box. He throws the heart as far as he can. Then he runs."
+    n "인형이 상자를 떨어뜨린다. 심장을 있는 힘껏 멀리 던져 버린다. 그리고 달아난다."
 
 # game/scenes/act2.rpy:382
 translate korean act2_2_10_f1345bdd:
@@ -942,11 +1091,23 @@ translate korean act2_2_10_9781e710:
     # echo "I have thought about it for five hundred years. He left. He left me a heart in a box and he left."
     echo "오백 년 동안 그 생각만 했어. 그 사람은 떠났어. 상자에 심장 하나 남겨 두고, 떠났다고."
 
+# game/scenes/act2.rpy:458
+translate korean act2_2_11_81b1d38b:
+
+    # n "The red fades. The ink on the page turns white, then silver. The warping stops. Everything is suddenly, painfully clear."
+    n "붉은빛이 가신다. 페이지의 잉크가 하얗게, 이어서 은빛으로 변한다. 일그러짐이 멈춘다. 모든 것이 갑자기, 아플 만큼 선명해진다."
+
 # game/scenes/act2.rpy:393
 translate korean act2_2_11_2ad763c9:
 
     # niwa "(to himself) If I go into the heart of it, I can hold it steady. Long enough. Just long enough."
     niwa "(혼잣말로) 내가 심장부로 들어가면 버틸 수 있어. 충분히 오래. 딱 충분할 만큼만."
+
+# game/scenes/act2.rpy:462
+translate korean act2_2_11_0a9d9fca:
+
+    # n "He sets his hand against the device. A second shadow falls across the floor. Escher, in the doorway, glasses catching the light."
+    n "그가 장치에 손을 얹는다. 바닥에 두 번째 그림자가 드리운다. 문간에 에셔가 서 있다. 안경알이 빛을 튕겨 낸다."
 
 # game/scenes/act2.rpy:395
 translate korean act2_2_11_ce1d156e:
@@ -954,11 +1115,29 @@ translate korean act2_2_11_ce1d156e:
     # escher "That is a very generous plan, Niwa. Unfortunately I need your heart more than your courage."
     escher "참으로 갸륵한 계획이군요, 니와. 유감스럽게도 제게 필요한 건 당신의 용기가 아니라 심장입니다."
 
+# game/scenes/act2.rpy:464
+translate korean act2_2_11_9edba637:
+
+    # n "The light goes out of the room."
+    n "방에서 빛이 꺼진다."
+
+# game/scenes/act2.rpy:468
+translate korean act2_2_11_3742047e:
+
+    # n "Later. Niwa’s workbench, the hammer still on it. A scrap of paper under the hammer."
+    n "그 후. 니와의 작업대. 망치는 아직 그 위에 있다. 망치 밑에 종잇조각 하나가 깔려 있다."
+
 # game/scenes/act2.rpy:403
 translate korean act2_2_11_4f17cd7b:
 
     # echo "..."
     echo "……"
+
+# game/scenes/act2.rpy:473
+translate korean act2_2_11_3e4e67d1:
+
+    # n "The Echo doesn’t move. He doesn’t speak. The ink at his feet begins to crack."
+    n "잔향은 움직이지 않는다. 말하지도 않는다. 발치의 잉크에 금이 가기 시작한다."
 
 # game/scenes/act2.rpy:405
 translate korean act2_2_11_19e16aa0:
@@ -978,11 +1157,23 @@ translate korean act2_2_11_831d25e3:
     # echo "I spent five centuries hating a man who was going to give his life and I... I hated him. I hated his family. I broke his bloodline’s school with my own hands."
     echo "오백 년을 미워했어. 목숨을 내놓으려던 사람을, 나는…… 미워했어. 그 가족도 미워했고. 그 핏줄이 이어 온 유파를 내 손으로 무너뜨렸어."
 
+# game/scenes/act2.rpy:482
+translate korean act2_2_11_830d1be6:
+
+    # n "He turns on the Folio. His hand shoots toward the open page, not to touch it. To tear it out."
+    n "그가 폴리오 쪽으로 홱 돌아선다. 펼쳐진 페이지로 손이 뻗어 나간다. 만지려는 게 아니다. 찢어 내려는 것이다."
+
 # game/scenes/act2.rpy:409
 translate korean act2_2_11_3648c784:
 
     # echo "Take it back. Strike it. Strike the whole name. If it’s me, if it’s all me, then take me out of it—"
     echo "되돌려. 지워. 이름째로 전부 그어 버려. 나라면, 전부 나 때문이라면, 날 빼 버리라고―"
+
+# game/scenes/act2.rpy:484
+translate korean act2_2_11_7d094973:
+
+    # n "The ink around him splits with a sound like a bell cracking."
+    n "종이 깨지는 듯한 소리를 내며 그의 주위에서 잉크가 갈라진다."
 
 # game/scenes/act2.rpy:428
 translate korean act2_2_11_3708647f:
@@ -1020,6 +1211,12 @@ translate korean act2_2_11_e7e4feb7:
     # echo "You held me still."
     echo "네가, 날 붙들어 세웠어."
 
+# game/scenes/act2.rpy:516
+translate korean act2_2_11_101a4851:
+
+    # n "You step back. The Wanderer crosses the threshold completely, for the first time."
+    n "뒤로 물러선다. 방랑자가 처음으로, 문턱을 완전히 넘는다."
+
 # game/scenes/act2.rpy:439
 translate korean act2_2_11_8b4946e3:
 
@@ -1049,6 +1246,12 @@ translate korean act2_2_11_ad15cac8:
 
     # wanderer "I don’t know. I’m still looking for that. But I can tell you the answer isn’t going away."
     wanderer "모르겠어. 아직 찾는 중이야. 그래도 이건 말해 줄 수 있어. 답은 사라지는 데 있지 않아."
+
+# game/scenes/act2.rpy:528
+translate korean act2_2_11_da307600:
+
+    # n "The Echo’s knees go. The Wanderer goes down with him, one hand still around his arm. The ink beneath them steadies."
+    n "잔향의 무릎이 꺾인다. 방랑자도 한 손으로 그의 팔을 붙든 채 함께 주저앉는다. 두 사람 아래에서 잉크가 잠잠해진다."
 
 # game/scenes/act2.rpy:454
 translate korean act2_2_12_a094f93e:
@@ -1104,12 +1307,17 @@ translate korean act2_2_12_0ccf539a:
     # mc "Into a furnace, apparently."
     mc "보다시피 용광로 속까지도."
 
-
 # game/scenes/act2.rpy:489
 translate korean act2_2_13_c4a55033:
 
     # nahida "(voice only) The third room is the smallest. I’m sorry for that."
     nahida "(목소리만) 세 번째 방이 가장 작아. 미안해."
+
+# game/scenes/act2.rpy:582
+translate korean act2_2_13_ea90bc32:
+
+    # n "This time the Wanderer does not stop at the door. He walks through and falls into step beside the Echo, not touching him, close enough to."
+    n "이번에는 방랑자도 문 앞에서 멈추지 않는다. 그대로 걸어 들어와 잔향과 나란히 걷는다. 닿지는 않는다. 닿을 만큼 가까울 뿐."
 
 # game/scenes/act2.rpy:491
 translate korean act2_2_13_2884e696:
@@ -1135,6 +1343,12 @@ translate korean act2_2_13_2b6096a0:
     # wanderer "...Perhaps."
     wanderer "……그럴지도."
 
+# game/scenes/act2.rpy:596
+translate korean act2_2_14_2bc9fe82:
+
+    # n "A boy of about eight sits propped against pillows, wrapped in a blanket twice his size. A barefoot puppet is trying, and failing, to cook rice."
+    n "여덟 살쯤 된 소년이 제 몸 두 배는 되는 담요를 두르고 베개에 기대앉아 있다. 맨발의 인형이 밥을 지으려 애쓰지만, 잘되지 않는다."
+
 # game/scenes/act2.rpy:503
 translate korean act2_2_14_284f1721:
 
@@ -1159,6 +1373,12 @@ translate korean act2_2_14_204e78d4:
     # puppet "I thought it would help."
     puppet "그러면 나아질 줄 알았어."
 
+# game/scenes/act2.rpy:601
+translate korean act2_2_14_6d7da2c7:
+
+    # n "The boy laughs, and the laugh turns into a cough. The puppet is at his side before it ends."
+    n "소년이 웃는다. 웃음이 기침으로 변한다. 기침이 끝나기도 전에 인형은 벌써 곁에 와 있다."
+
 # game/scenes/act2.rpy:508
 translate korean act2_2_14_cfa4a838:
 
@@ -1182,6 +1402,12 @@ translate korean act2_2_14_0d3b20c9:
 
     # echo "I never corrected him."
     echo "한 번도 고쳐 주지 않았어."
+
+# game/scenes/act2.rpy:612
+translate korean act2_2_14_a37ae16b:
+
+    # n "Inside, the boy has stopped coughing. He pulls a crumpled paper from under his pillow and holds it up."
+    n "집 안에서 소년의 기침이 멎는다. 소년은 베개 밑에서 구겨진 종이를 꺼내 들어 보인다."
 
 # game/scenes/act2.rpy:513
 translate korean act2_2_14_3d9c98a5:
@@ -1219,11 +1445,23 @@ translate korean act2_2_14_982f6c6c:
     # boy "You’re doing it right now, Kabu."
     boy "지금 하고 있잖아, 카부."
 
+# game/scenes/act2.rpy:622
+translate korean act2_2_14_eedbc854:
+
+    # n "He holds out a small hand, little finger crooked."
+    n "소년이 작은 손을 내민다. 새끼손가락을 구부린 채."
+
 # game/scenes/act2.rpy:523
 translate korean act2_2_14_dd0ddd45:
 
     # boy "Promise. We’ll live together. Always."
     boy "약속해. 우리 같이 살자. 언제까지나."
+
+# game/scenes/act2.rpy:624
+translate korean act2_2_14_40fdaa85:
+
+    # n "The puppet stares at the finger. After a long moment, he hooks his own around it."
+    n "인형이 그 손가락을 빤히 본다. 한참 만에, 제 새끼손가락을 건다."
 
 # game/scenes/act2.rpy:528
 translate korean act2_2_14_39797d30:
@@ -1242,6 +1480,18 @@ translate korean act2_2_15_3718289d:
 
     # echo "I came back on the sixth night."
     echo "엿새째 밤에 돌아왔어."
+
+# game/scenes/act2.rpy:641
+translate korean act2_2_15_231610a5:
+
+    # n "The puppet stands in the doorway, holding the satchel. He doesn’t come in."
+    n "인형이 약초 주머니를 든 채 문간에 서 있다. 안으로 들어오지 않는다."
+
+# game/scenes/act2.rpy:645
+translate korean act2_2_15_1d132b91:
+
+    # n "The ink around the puppet cracks. Then the ink around the Echo cracks. They are the same crack."
+    n "인형을 둘러싼 잉크에 금이 간다. 이어서 잔향을 둘러싼 잉크에도 금이 간다. 똑같은, 하나의 금이다."
 
 # game/scenes/act2.rpy:546
 translate korean act2_2_15_0e14e763:
@@ -1266,6 +1516,12 @@ translate korean act2_2_15_ce209c11:
 
     # echo "There was nobody to blame. I looked anyway. I kept looking long after I knew there was no one."
     echo "탓할 사람은 없었어. 그래도 찾았어. 아무도 없다는 걸 안 뒤로도, 한참을 계속 찾았지."
+
+# game/scenes/act2.rpy:668
+translate korean act2_2_15_771dcb1b:
+
+    # n "You stay. The crack stops at your feet. It does not close, but it stops."
+    n "곁에 남는다. 금이 발치에서 멈춘다. 아물지는 않는다. 그래도 멈춘다."
 
 # game/scenes/act2.rpy:567
 translate korean act2_2_15_d11d7275:
@@ -1375,6 +1631,12 @@ translate korean act2_2_16_051e24cb:
     # echo "(a pause) ...Plain. Fine. Plain I can believe."
     echo "(잠시 뒤) ……꾸밈이 없군. 좋아. 꾸밈없는 말이라면 믿어 주지."
 
+# game/scenes/act2.rpy:723
+translate korean act2_2_16_4446732c:
+
+    # n "He looks at the finger the way one looks at a snake, or a gift. He doesn’t take it."
+    n "그가 손가락을 바라본다. 뱀이라도 보듯, 혹은 선물이라도 보듯. 잡지는 않는다."
+
 # game/scenes/act2.rpy:611
 translate korean act2_2_16_5249998d:
 
@@ -1398,6 +1660,12 @@ translate korean act2_2_16_e0f1b977:
 
     # wanderer "...Both of us. Fine."
     wanderer "……우리 둘 다. 좋아."
+
+# game/scenes/act2.rpy:743
+translate korean act2_2_17_32115813:
+
+    # n "The Echo takes the cup. No sugar. He drinks it all the way down."
+    n "잔향이 찻잔을 받는다. 설탕은 없다. 그는 끝까지 다 마신다."
 
 # game/scenes/act2.rpy:626
 translate korean act2_2_17_d138a76b:
@@ -1423,6 +1691,24 @@ translate korean act2_2_17_9982d95b:
     # echo "It’s... acceptable."
     echo "그럭저럭…… 봐줄 만해."
 
+# game/scenes/act2.rpy:752
+translate korean act2_2_17_bb750da6:
+
+    # n "The Wanderer almost smiles. He catches himself. He doesn’t catch himself soon enough."
+    n "방랑자가 웃을 뻔한다. 아차 하고 표정을 거둔다. 조금 늦었다."
+
+# game/scenes/act2.rpy:753
+translate korean act2_2_17_e711c8c5:
+
+    # n "The Folio lies on the table between the cups. You turn it to the contents page. Three headings in clear ink: The Pavilion. Tatarasuna. The Boy."
+    n "찻잔들 사이에 폴리오가 놓여 있다. 차례가 적힌 페이지를 편다. 또렷한 잉크로 쓴 제목이 셋. 정자. 타타라스나. 소년."
+
+# game/scenes/act2.rpy:754
+translate korean act2_2_17_34408417:
+
+    # n "And below them, a fourth line. The ink is pale, almost invisible. There is no title. Just a page number: 30."
+    n "그리고 그 아래, 네 번째 줄. 잉크가 옅어서 거의 보이지 않는다. 제목은 없다. 페이지 번호뿐이다. 30."
+
 # game/scenes/act2.rpy:633
 translate korean act2_2_17_5fb029a9:
 
@@ -1435,12 +1721,17 @@ translate korean act2_2_17_4e9e31a3:
     # nahida "I’m afraid that one is not mine to write."
     nahida "아쉽지만 네 번째는 내가 쓸 몫이 아니야."
 
+# game/scenes/act2.rpy:761
+translate korean act2_2_17_6ee52e4b:
+
+    # n "She looks at you."
+    n "그녀가 이쪽을 본다."
+
 # game/scenes/act2.rpy:636
 translate korean act2_2_17_79cbcb00:
 
     # nahida "And the Doctor is in Sumeru City. He asked for the archive by name."
     nahida "그리고 박사가 수메르 시티에 왔어. 기록 보관소를 콕 집어서 찾았대."
-
 
 translate korean strings:
 

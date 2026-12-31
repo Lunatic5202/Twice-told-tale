@@ -40,6 +40,12 @@ translate spanish prologue_0_1_dcae45c9:
     # mc "One word. It needs an ending."
     mc "Una palabra. Le hace falta un final."
 
+# game/scenes/prologue.rpy:40
+translate spanish prologue_0_1_6e4abd1c:
+
+    # n "The ink does not dry. It rises."
+    n "La tinta no se seca. Se levanta."
+
 # game/scenes/prologue.rpy:45
 translate spanish prologue_0_1_7a105ab9:
 
@@ -88,6 +94,12 @@ translate spanish prologue_0_1_5b87769e:
     # echo "I came out of a book, apparently. Don’t look so pleased with yourself, scribbler."
     echo "Salí de un libro, al parecer. No pongas esa cara de satisfecha, garabateadora."
 
+# game/scenes/prologue.rpy:65
+translate spanish prologue_0_1_c9944d47:
+
+    # n "He turns a full circle. His hand goes to his chest, to the gold feather there, and stays."
+    n "Da una vuelta completa sobre sí mismo. Se lleva la mano al pecho, a la pluma dorada que lleva ahí, y ahí la deja."
+
 # game/scenes/prologue.rpy:68
 translate spanish prologue_0_1_c802efcf:
 
@@ -123,6 +135,12 @@ translate spanish prologue_0_1_887813e5:
 
     # echo "I was dragged out of the dark by a typo."
     echo "Una errata me sacó a rastras de la oscuridad."
+
+# game/scenes/prologue.rpy:77
+translate spanish prologue_0_1_ab1624f6:
+
+    # n "He laughs. It is the laugh of someone who has run out of other options."
+    n "Se ríe. Es la risa de alguien que ya agotó todas las demás opciones."
 
 # game/scenes/prologue.rpy:80
 translate spanish prologue_0_1_9939ccc8:
@@ -160,6 +178,12 @@ translate spanish prologue_0_1_70d8b7b0:
     # echo "I didn’t ask what your mother called you. It’s what I’m calling you until this gets less ridiculous."
     echo "No te pregunté cómo te llamaba tu madre. Así te voy a llamar yo hasta que esto sea menos ridículo."
 
+# game/scenes/prologue.rpy:93
+translate spanish prologue_0_1_3050b55f:
+
+    # n "He strides toward the archive door. At the threshold he stops as if he has walked into glass."
+    n "Va a grandes pasos hacia la puerta del archivo. En el umbral se detiene en seco, como si hubiera chocado contra un cristal."
+
 # game/scenes/prologue.rpy:101
 translate spanish prologue_0_1_06df5927:
 
@@ -177,6 +201,12 @@ translate spanish prologue_0_1_f2bb9a4b:
 
     # mc "I don’t know! I didn’t know it could do anything!"
     mc "¡No lo sé! ¡Ni sabía que podía hacer algo!"
+
+# game/scenes/prologue.rpy:105
+translate spanish prologue_0_1_0ba737a4:
+
+    # n "You lift the Folio. He takes one step toward you. The threshold lets him cross. He steps back. It stops him."
+    n "Levantas el Folio. Él da un paso hacia ti. El umbral lo deja cruzar. Da un paso atrás. El umbral lo detiene."
 
 # game/scenes/prologue.rpy:110
 translate spanish prologue_0_1_1b0614f2:
@@ -298,11 +328,23 @@ translate spanish prologue_0_2_ac95ba79:
     # echo "And?"
     echo "¿Y?"
 
+# game/scenes/prologue.rpy:145
+translate spanish prologue_0_2_adf1de07:
+
+    # n "You turn the Folio toward the light. A new line has appeared at the bottom of page eleven, in a hand you do not know."
+    n "Vuelves el Folio hacia la luz. Al pie de la página once ha aparecido una línea nueva, con una letra que no conoces."
+
 # game/scenes/prologue.rpy:151
 translate spanish prologue_0_2_1e1acd73:
 
     # mc "“Thirty pages. One name will remain.”"
     mc "«Treinta páginas. Quedará un solo nombre»."
+
+# game/scenes/prologue.rpy:151
+translate spanish prologue_0_2_fd15e040:
+
+    # n "The first light touches the window. The top corner of page one begins to curl, and a fine line of ash drifts up from it."
+    n "La primera luz toca la ventana. La esquina superior de la página uno empieza a enroscarse, y de ella se eleva un hilo de ceniza."
 
 # game/scenes/prologue.rpy:163
 translate spanish prologue_0_2_20dd67bf:
@@ -316,11 +358,23 @@ translate spanish prologue_0_2_c30c36ff:
     # mc "Something is. I think it just started."
     mc "Algo, sí. Creo que acaba de empezar."
 
+# game/scenes/prologue.rpy:165
+translate spanish prologue_0_2_38085edb:
+
+    # n "The door at the far end of the archive opens. Someone stands in it, holding a cup of tea, mid-sip. He is wearing a hat."
+    n "Se abre la puerta al fondo del archivo. Hay alguien en el umbral, con una taza de té en la mano, a medio sorbo. Lleva sombrero."
+
 # game/scenes/prologue.rpy:182
 translate spanish prologue_0_2_f056a0e5:
 
     # wanderer "..."
     wanderer "…"
+
+# game/scenes/prologue.rpy:179
+translate spanish prologue_0_2_e0e7d275:
+
+    # n "The cup stops halfway to his mouth."
+    n "La taza se queda a medio camino de su boca."
 
 translate spanish strings:
 
