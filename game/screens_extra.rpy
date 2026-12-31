@@ -212,6 +212,22 @@ transform at_far_right_crowd:
         repeat
 
 
+## Layered over a slot (`at at_left, echo_shade`) while the Echo is still "a tint
+## in the air" in Act 3. He is a little clearer by 3.2B, and solid from 3.5 on.
+## The endings reuse these when a figure fades from the page.
+##
+## The slot already sizes and places the sprite. A sprite that fades while it is
+## on screen hands its current zoom to this layer too, so reset it to 1.0 here;
+## otherwise the figure shrinks.
+transform echo_shade:
+    zoom 1.0 xzoom 1.0 yzoom 1.0 xoffset 0 yoffset 0
+    alpha 0.45
+
+transform echo_clearer:
+    zoom 1.0 xzoom 1.0 yzoom 1.0 xoffset 0 yoffset 0
+    alpha 0.7
+
+
 ## ----------------------------------------------------------------------------
 ## Stat-change toast
 ## ----------------------------------------------------------------------------

@@ -9,6 +9,9 @@ label act4_4_1:
     $ show_act("IV", _("The Doctor's Hour"))
     $ show_title(_("DAY 28 · SCENE 4.1\nThe Archive Annex · Evening"))
     play music audio.what_i_never_said fadein 2.0  # “What I Never Said”: solo piano, slow, one hand.
+    show echo cold at at_left
+    show wanderer tired at at_right
+    with soft_dissolve
     if pen >= 3:
         # The Folio's warning is part of the story; no unimplemented stat penalty is implied.
         n "The margins of the Folio smolder, a thin orange line eating inward. The ink moves in a clean, cold hand that isn’t yours."
@@ -26,11 +29,15 @@ label act4_4_1:
     wanderer "I did. That’s why I kept moving."
     n "The Echo’s arms loosen. He looks furious about it."
     wanderer "For five hundred years, I was relieved nobody could ask me why I’d left you. I told myself I’d survived. I didn’t ask what survival had cost you."
+    show echo grieving
+    with quick_dissolve
     echo "(quietly) I asked you. Every night."
     wanderer "I heard you."
     echo "..." 
     wanderer "I turned up the wind until I couldn’t hear you anymore."
     n "The room goes quiet. The kettle ticks as it cools."
+    show wanderer hurt
+    with quick_dissolve
     wanderer "I’m sorry."
     echo "That’s it?"
     wanderer "That’s what I have. I’m not going to dress it up."
@@ -57,16 +64,27 @@ label act4_4_1:
             $ bump('w', 2)
 
     if _sel_13 == 'A':
-        # The room holds its breath. Nobody speaks. It’s the kindest thing you could have
-        pass
+        n "The room holds its breath. Nobody speaks. It’s the kindest thing you could have done."
     elif _sel_13 == 'B':
+        scene bg annex_evening
+        show echo shy at at_left
+        show wanderer soft at at_right
+        with soft_dissolve
         echo "(thick) ...You already made tea. You’re a menace."
         n "He takes the cup with both hands. He waits for the Wanderer to look at him before he drinks."
     elif _sel_13 == 'C':
+        scene bg annex_evening
+        show echo grieving at at_left
+        show wanderer hurt at at_right
+        with soft_dissolve
         echo "(without looking up) Not now."
         n "You start to draw your hand back. The Echo catches your sleeve with two fingers."
         echo "Stay, though."
     elif _sel_13 == 'D':
+        scene bg annex_evening
+        show echo grieving at at_left
+        show wanderer flustered at at_right
+        with soft_dissolve
         wanderer "(a shaky breath) Thanks."
         n "He looks embarrassed by the word, as if it has come out in the wrong voice."
 
@@ -77,6 +95,8 @@ label act4_4_2:
     scene bg rooftop_night
     with scene_fade
     play music audio.the_last_evening fadein 2.0  # “The Last Evening”: the lullaby from Act 2, now in a major key. It is almost unbearable.
+    show echo cold at at_center
+    with soft_dissolve
     echo "My turn."
     echo "I have a lie to unravel, and I want you to be the one who hears it. Not him. You."
     mc "I’ll hear it."
@@ -88,6 +108,8 @@ label act4_4_2:
     n "He picks at a loose thread on his sleeve. It comes free. He winds it around one finger."
     echo "I broke the Futsu. I helped scatter the Hyakume. I was there when the Senju fell. I did it because I wanted them to hurt the way I’d been hurt."
     mc "Do you regret it?"
+    show echo grieving
+    with quick_dissolve
     echo "Of course I regret it. I also remember how it felt to win."
     n "He looks up, daring you to flinch."
     echo "The book says someone else did it. Part of me is glad. Part of me hates that I’m glad."
@@ -118,17 +140,23 @@ label act4_4_2:
         n "He says it again under his breath, as if checking whether the word changes the facts."
         echo "I don’t know if I can believe that yet."
     elif _sel_14 == 'C':
+        show echo cold
+        with quick_dissolve
         echo "(sharp) Don’t excuse me. I did it. I don’t want a kinder version of the story."
         echo "I just don’t know if the true version is the whole of me."
     elif _sel_14 == 'D':
-        # He says nothing for a long, long time. Then, abruptly:
+        n "He says nothing for a long, long time. Then, abruptly:"
         echo "Idiot."
         n "He says it without looking at you. For once, he doesn’t take it back."
-        play sound audio.sfx_bell  # A distant bell. Midnight.
-        echo "Tomorrow the Doctor comes. Tomorrow the book ends. Tomorrow I find out whether any of this was real."
-        echo "I’m... asking you not to leave before then."
-        mc "I promised."
-        echo "(turning away) I’m aware. I’m saying it anyway."
+
+    # Midnight comes whichever answer you gave.
+    play sound audio.sfx_bell  # A distant bell. Midnight.
+    show echo shy
+    with quick_dissolve
+    echo "Tomorrow the Doctor comes. Tomorrow the book ends. Tomorrow I find out whether any of this was real."
+    echo "I’m... asking you not to leave before then."
+    mc "I promised."
+    echo "(turning away) I’m aware. I’m saying it anyway."
 
 label act4_4_3:
     # DAY 30 · SCENE 4.3 · The Archive Door · Dawn
@@ -137,8 +165,11 @@ label act4_4_3:
     scene bg annex_dawn
     with scene_fade
     play music audio.the_old_dawn fadein 2.0  # “The Old Dawn”: strings rising from nothing, a drumbeat, soft, in the distance.
-    # You stand at the door. The Folio is under your arm. Behind you, the Wanderer and the Echo stand shoulder to shoulder, in the same weak light.
-    # The street is empty. Then it isn’t.
+    show echo cold at at_left
+    show wanderer guarded at at_right
+    with soft_dissolve
+    n "You stand at the door. The Folio is under your arm. Behind you, the Wanderer and the Echo stand shoulder to shoulder, in the same weak light."
+    n "The street is empty. Then it isn’t."
     $ show_cg_achievement("doctor_lane")
     scene cg doctor_lane
     with door_blinds
@@ -146,19 +177,27 @@ label act4_4_3:
     mc "You said you’d meet us here."
     dottore "I said I would be here. I made no promises about the terms."
     dottore "The Folio. The last page. The Echo’s seal. Give me those, and the Wanderer walks away. The Echo will be returned to the record."
+    scene bg annex_dawn
+    show echo cold at at_left
+    show dottore pleasant at at_center
+    show wanderer guarded at at_right
+    with soft_dissolve
     echo "You mean erased."
     dottore "I mean I won’t have to keep explaining the difference."
     wanderer "(stepping forward) Don’t come any closer."
     echo "(at the same time) For once, I agree with him."
-    # They look at each other. A flicker of something almost comic crosses both their faces. Then it’s gone.
-    # The air splits. Green light rolls across the street. The Folio flares in your arms, and the three white pages turn themselves, one by one.
+    n "They look at each other. A flicker of something almost comic crosses both their faces. Then it’s gone."
+    n "The air splits. Green light rolls across the street. The Folio flares in your arms, and the white pages turn themselves, one by one."
     play sound audio.sfx_page  # Pages, turning. A choir, far off.
     with quake
+    hide dottore
+    show nahida serious at at_center
+    with soft_dissolve
     nahida "(arriving at the end of the lane, breathless) He’s forced the last page open."
     mc "Can we close it?"
     nahida "Not now. The story is moving on its own."
     nahida "But you can still choose what you write into it."
-    # The pen appears in your hand. It was never a pen. It is the quill you mended page eleven with.
+    n "The pen appears in your hand. It was never a pen. It is the quill you mended page eleven with."
 
 label act4_4_4:
     # SCENE 4.4 · The Last Page · The Choice
@@ -167,7 +206,10 @@ label act4_4_4:
     with scene_fade
     play music audio.the_old_dawn fadein 2.0
     play sound audio.sfx_bell  # A distant bell. The first light, spilling.
-    # Several lines wait on the page, unsigned. They are the ways the tale can end.
+    show echo cold at at_left
+    show wanderer guarded at at_right
+    with soft_dissolve
+    n "Several lines wait on the page, unsigned. They are the ways the tale can end."
     # THE LAST CHOICE. Gate checks are hidden and applied automatically, unless noted.
 
     menu:
